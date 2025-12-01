@@ -1,0 +1,41 @@
+{
+  "active": true,
+  "showOnlyOneTime": true,
+  "chatMessage": false,
+  "showCreator": true,
+  "customStructureName": {
+    "minecraft:swamp_hut": "a_cat:cat_hut"
+  },
+  "dontShowAll": [
+    "minecraft:",
+    "dimdungeons:"
+  ],
+  "dontShow": [
+    "minecraft:plains_village",
+    "minecraft:desert_village",
+    "bakery:bakery",
+    "graveyard:small_grave",
+    "additionalstructures:stone_rock_3",
+    "spectrum:excavation_site",
+    "betteroceanmonuments:ocean_monument",
+    "betterarcheology:light_temple",
+    "biomeswevegone:ironwood_gour_plateau",
+    "spectrum:preservation_ruins",
+    "betterarcheology:desert_obelisk",
+    "tide:fishing_boat",
+    "additionalstructures:pyramid_1",
+    "wabi_sabi_structures:concrete_mill_ruins_desert",
+    "hopo:underwater_small_ruins",
+    "additionalstructures:fallen_palm_tree_1",
+    "additionalstructures:palm_3",
+    "additionalstructures:sandstone_rock_2",
+    "additionalstructures:temple_1",
+    "additionalstructures:pyramid_dungeon",
+    "additionalstructures:villager_house_2",
+    "additionalstructures:obsidian_pillar_2",
+    "additionalstructures:obsidian_tree_4",
+    "medievalend:house",
+    "wabi_sabi_structures:chorus_orchard",
+    "soulsweapons:champions_graves"
+  ]
+}

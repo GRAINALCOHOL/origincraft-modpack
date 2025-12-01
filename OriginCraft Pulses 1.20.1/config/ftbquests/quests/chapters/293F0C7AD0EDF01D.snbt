@@ -1,0 +1,632 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "293F0C7AD0EDF01D"
+	group: ""
+	icon: "origins:orb_of_origin"
+	id: "293F0C7AD0EDF01D"
+	images: [{
+		height: 10.0d
+		image: "oco:textures/ftb/logo.png"
+		rotation: 0.0d
+		width: 10.0d
+		x: 0.0d
+		y: -4.5d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"欢迎来到&eOriginCraft&r！这是一款基于模组&dOrigins&r的&b原生整合包&r，每个玩家都可以选择&a不同的种族、职业和祝福等&r。整合包的主题是&d冒险和剧情&r，计划在之后的完善更新中&e大修游戏流程&r，并将剧情内容&e实现到游戏中&r"
+				""
+				"相比于过去的版本，&bV3000Pulses&r做了&e较多的取舍&r，在尽量不影响玩法的情况下使&b性能表现更好&r，沉浸感依旧"
+				""
+				"整合包内自带&e百余款Mod汉化&r的资源包，&e专为Origins适配各个Mod&r的数据包，以及基于&d梧桐加减法&r(By:药水棒冰)和&dFadeUI&r的材质包"
+				""
+				"出于&eOriginCraft&r的主题，整合包倾向于轻RPG风格，没有多少科技元素，玩家只要&d战斗爽&r就好了，不要来这里遭罪；当然，如果想要自行加入一些科技Mod也是可以的，&b基本上都是完美兼容的&r"
+			]
+			icon: "mighty_mail:post_box"
+			id: "1727C3B9F6C1429B"
+			rewards: [
+				{
+					id: "30736278C35EA1F5"
+					item: "origins:orb_of_origin"
+					only_one: true
+					title: "&d或许你并不满意刚才的选择"
+					type: "item"
+				}
+				{
+					id: "044400D204378251"
+					item: {
+						Count: 1
+						id: "minecraft:golden_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "&e占山为王"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 2.0d
+			subtitle: "Welcome~"
+			tasks: [{
+				id: "3E0A3B4AE853855A"
+				type: "checkmark"
+			}]
+			title: "&aOriginCraft简介"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1727C3B9F6C1429B"]
+			description: [
+				"想必你已经选择好&a种族和职业&r了！无论选择的是什么只要是喜欢就是最好哒！"
+				""
+				"为了避免整合包出现意外问题导致&c数据丢失等问题&r，游玩之余不要忘记&d备份存档&r哦！"
+				""
+				"顺带一提，&dOriginCraft公益服&r在日后(详见KOOK)会免费对所有&e正版玩家&r开放，是一个不错的&b联机交友&r的平台哦！"
+				""
+				"那么废话少说...&a开始属于你的起源之旅吧！&r"
+			]
+			hide: true
+			icon: "minecraft:blue_orchid"
+			id: "49363334E6795ED7"
+			rewards: [
+				{
+					command: "/say 欢迎来到OriginCraft！@p！"
+					icon: "minecraft:command_block"
+					id: "43D0E8958BDB7A4A"
+					title: "&eWelcome..."
+					type: "command"
+				}
+				{
+					id: "282621ECF37045B8"
+					item: "relicex:tome"
+					type: "item"
+				}
+				{
+					id: "03EDF15964783F33"
+					item: {
+						Count: 1
+						id: "minecraft:splash_potion"
+						tag: {
+							CustomPotionColor: 2303224
+							CustomPotionEffects: [{
+								Ambient: 1b
+								Duration: 40
+								Id: 798
+								ShowIcon: 1b
+								ShowParticles: 1b
+							}]
+							Potion: "spectrum:pigment_potion"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "36155486D0BD4B1C"
+					item: {
+						Count: 1
+						id: "minecraft:lingering_potion"
+						tag: {
+							CustomPotionColor: 3092271
+							CustomPotionEffects: [{
+								Ambient: 1b
+								Amplifier: 0b
+								Duration: 70
+								Id: 798
+								ShowIcon: 1b
+								ShowParticles: 1b
+							}]
+							Potion: "spectrum:pigment_potion"
+							spectrum_unidentifiable: 1b
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.7d
+			subtitle: "Lucky~"
+			tasks: [{
+				id: "3C8E010D5E4180E3"
+				title: "如下"
+				type: "checkmark"
+			}]
+			title: "&b&l在这里继续"
+			x: 3.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1727C3B9F6C1429B"]
+			description: [
+				"&eSpace&r - FTBQ界面回到中心点"
+				"&dG，H ，J，K&r - 起源技能"
+				"&bY&r - 打开属性加点界面"
+				"&bB&r - 打开旅行者背包"
+				"&bO&r - 查看你的起源"
+				"&bINS，DEL&r - 切换喷气背包飞行模式"
+				"&bC&r - 放大"
+				"&bM&r - 打开世界地图"
+				"&bTab&r - 在地图上标识生物"
+				""
+				"&c&n类魂mod中的武器拥有一套独立的键位，默认全部不启用，如有需要请自行修改&r"
+			]
+			hide: true
+			icon: {
+				Count: 1
+				id: "additionaladditions:wrench"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0413739D5D7F667F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4FC7A6B6429A4FB1"
+				table_id: 7917419210954454747L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.7d
+			subtitle: "默认值"
+			tasks: [{
+				id: "0AA8125347B88D86"
+				title: "如下"
+				type: "checkmark"
+			}]
+			title: "&e按键绑定"
+			x: -3.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1727C3B9F6C1429B"]
+			description: [
+				"使用者需遵循以下条款："
+				""
+				"分发限制：不得在任何平台以任何形式分发本整合包，包括但不限于懒人包、导入包等（私人好友间的非商业分享不在此限）"
+				""
+				"反盈利：不得将本整合包用于任何盈利或商业目的，包括但不限于直接售卖、设置附加产品等，其中赞助后发放、付费群下载、充值服务器等行为也视为盈利目的"
+				""
+				"禁止冒名：不得声称自己是本整合包的作者或所有者，公开使用本整合包时需注明指向本整合包的链接"
+				""
+				"二次创作："
+				"1.允许玩家根据个人需求修改或发布本整合包，但公开发布修改版本前必须获得原作者的书面许可"
+				"2.修改版本的发布页面必须包含指向原整合包的链接"
+				"3.修改版本产生的问题与原作者及原整合包无关"
+				""
+				"知识产权：除上述条款外，本整合包适用ARR（保留所有权利），且自制内容（如模组、本地化、数据包、贴图和文案等）禁止单独提取或用于其它项目"
+				""
+				"&d另外剧情部分采用CC BY-NC 4.0协议&r"
+			]
+			hide: true
+			icon: "minecraft:writable_book"
+			id: "660EE101010AC094"
+			rewards: [
+				{
+					id: "7E1B2A0D9E043514"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "790C20DE7E5D7FF1"
+					table_id: 7917419210954454747L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "内容待更新，酌情考量"
+			tasks: [{
+				id: "7B1D2CBC9D193431"
+				title: "如下"
+				type: "checkmark"
+			}]
+			title: "&d协议条款"
+			x: 2.55d
+			y: 2.55d
+		}
+		{
+			dependencies: ["1727C3B9F6C1429B"]
+			description: [
+				"&eQ&r：为什么要做这个整合包？"
+				"&bA&r：我喜欢，那咋了"
+				""
+				"&eQ&r：&e&l剧情&r的实现方法？"
+				"&bA&r：&a已经确认&r将使用&d模组&r实现，敬请期待"
+				""
+				"&eQ&r：为什么FTB Quest里面这么空？"
+				"&bA&r：部分任务前置完成前隐藏，请确保你点完所有任务"
+				""
+				"&eQ&r：我怎么感觉有些起源不见了？"
+				"&bA&r：确实，我禁用了"
+				""
+				"&eQ&r：未来的打算？"
+				"&bA&r：做一步看一步吧，&e能力有限&r，饼太大容易撑死"
+				""
+				"&eQ&r：怎么联机崩溃报错了？"
+				"1.在制作&a服务端&r或进行&a局域网联机&r时，如果发现形如"
+				"&eInternal Exception: java.lang.RuntimeException: Mixin transformation of net.minecraft.class_2532 failed&r"
+				"的报错，请删除&d&n服务端或局域网主机上&r的模组&a\"bugjump\""
+			]
+			hide: true
+			icon: "fwaystones:waystone_debugger"
+			id: "59A20FD8AB17E768"
+			rewards: [
+				{
+					id: "566073BEF96760BC"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "511AB9EB4EAA0709"
+					table_id: 7917419210954454747L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			size: 1.7d
+			subtitle: "FAQ"
+			tasks: [{
+				id: "1F78AD3A8971F7D5"
+				title: "如下"
+				type: "checkmark"
+			}]
+			title: "&b&l其他问题"
+			x: -2.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["1727C3B9F6C1429B"]
+			description: [
+				"&d致命性错误&r"
+				""
+				"1.&b种族&r：巨魔；&c原因未知，但曾多次遭反馈&r"
+				""
+				"2.游玩过程中可能发现&c某一区域无法靠近&r，否则会导致&c游戏崩溃并回档&r，目前&c只能确定是实体渲染问题且无法解决&r，请自行绕开"
+				""
+				"{@pagebreak}"
+				"&6非致命性错误，但会影响游戏：&r"
+				""
+				"1.&e在使用mod内容进行跨维度传送(或其他未知原因)后，可能导致传送前后的&d两个区块内&e产生与经验有关的&cBUG&e，包括但不限于: &a经验值&c归零&e、无法生成&a经验球&a(entity)&e等&r"
+				""
+				"2.&e整合包内含有多种存储&a经验值&e的方式，但在&d非致命错误1&e产生(或其他未知原因)后，除&b光谱世界(mod)(spectrum)&e内的&d知识宝石(item)&e外所有的存储&a经验&e的物品都将变得无法使用，目前原因未知&r"
+				""
+				"3.&e部分右键有技能的武器会因为魔法书模组而&4失灵&e，目前没有解决办法"
+				""
+				"4.&e在游戏中收集过多的传送石碑点位时可能导致&4传送点丢失&e，可能造成您的&4资源丢失&e，请留意保存坐标资源，目前原因未知"
+				""
+				"{@pagebreak}"
+				"&a误解性错误，需注意："
+				""
+				"1.&b你所见到的99%的&e名字为乱码的物品&b均为模组&e光谱世界(spectrum)&b所致，其具有&d自定义阶段机制&b，您需要完成&e一定的内容&b才可以&a解锁&b模组内容(也就是将乱码物品重新变得可读)"
+				""
+				"2.&d拆解台已禁用，保管护符已禁用(与墓碑冲突)&b，已禁用内容不会出现在游戏中"
+				""
+				"{@pagebreak}"
+				"&b不是问题，但胜似问题"
+				""
+				"NULL"
+			]
+			hide: true
+			icon: "minecraft:barrier"
+			id: "0C282B0600D739B5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4799EC2A8AC8620D"
+				table_id: 7917419210954454747L
+				type: "loot"
+			}]
+			size: 1.5d
+			subtitle: "内容待更新，酌情考量"
+			tasks: [{
+				id: "351646BD31FBFABC"
+				title: "注意！！"
+				type: "checkmark"
+			}]
+			title: "&cERROWS"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1727C3B9F6C1429B"]
+			description: [
+				"&9作为一个社恐享受者(bushi)，不知道如何组建团队或是寻求大佬帮助，也没有多少经济实力......能获得这些网友的帮助和支持是我最大的荣幸，无论各位是否已经离开这里，都感谢各位辛勤的付出，酒精一定不会辜负各位的汗水！&r"
+				""
+				"&l&6以下列表仅展示网络昵称&r"
+				""
+				"&dtianhao&r--世界观/剧情构建"
+				"&d午白、星辰&r--美术"
+				"&d药水棒冰&r--资源包“梧桐加减法”"
+				"&d耀星&r--服务端构建/维护"
+				"&d天宇、天子笑&r--任务系统构建"
+				"&dSinkingEndlessly、天子笑、地狱骗子、新兵SinBing、浅风&r--汉化"
+				"&d地狱骗子&r--数据包构建"
+				"&d柠檬、LEO、block-137&r--模组构建"
+				"&dSurisen&r--光影包汉化"
+				"&d芷&r--群闹钟"
+				"&d浅风&r--技术顾问"
+				"&d会把你头拧下来的反派、决心就职顾问、隐伞、赤音水含、星辞、赫桑、股肉GruO&r--可爱"
+				""
+				"&btianhao、羊羊君、Катюша、浅风、元宵Yumis&r--策划组"
+				"&btianhao、地狱骗子、武神白羊、天子笑、欧MUYANG、决心就职顾问、隐伞&r--内测组"
+				""
+				"&a地狱骗子、股肉GurO、灰、tianhao、ivyXXI、星辞 等数名不愿意透露名字的网友&r--为爱发电"
+				""
+				"额外：&cVanilla Tweaks、Stay True、Stay True Moded Compats、TieredZ、梧桐加减法"
+			]
+			hide: true
+			icon: "victus:bundle_heart_aspect"
+			id: "3DE8C93E9E03F0B3"
+			rewards: [{
+				id: "002F03980C14B1B5"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "heart"
+			size: 1.5d
+			subtitle: "Thanks"
+			tasks: [{
+				id: "16E092C8FFC598BE"
+				title: "感谢各位帮助"
+				type: "checkmark"
+			}]
+			title: "&c鸣谢列表"
+			x: 2.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["1727C3B9F6C1429B"]
+			description: [
+				"酒精在此诚招各路大佬参与OriginCraft的开发！"
+				"有意者&6+Q3208301509"
+				""
+				"&d&n可参与的项目包括："
+				"&a任务开发、&d模组开发&a、特效开发、策划组、优化组、&d魔改内容开发（仅kubejs）"
+			]
+			hide: true
+			icon: "minecraft:command_block"
+			id: "4F4B46197F14F54B"
+			rewards: [
+				{
+					id: "73CF3BEA4B6CA32D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C2DC259704E0DE2"
+					table_id: 7917419210954454747L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.7d
+			tasks: [{
+				id: "2EC3DBC48B747054"
+				title: "&a诚招！"
+				type: "checkmark"
+			}]
+			title: "&a参与开发&ror&d我会JVAV"
+			x: -2.55d
+			y: 2.55d
+		}
+		{
+			dependencies: ["5FCF2DE4730FD157"]
+			description: ["文案还在准备中……"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:netherite_scrap"
+			id: "1B493352C0374A90"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "65CE2028C2A4440A"
+				table_id: 7917419210954454747L
+				type: "loot"
+			}]
+			subtitle: "数据包支持"
+			tasks: [{
+				id: "2AE8B0AD2EFE6E4C"
+				title: "&a起源：维什戴尔"
+				type: "checkmark"
+			}]
+			x: -2.278571428571425d
+			y: 5.800000000000015d
+		}
+		{
+			dependencies: ["5FCF2DE4730FD157"]
+			description: ["文案还在准备中……"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "minecraft:golden_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1C6B054D49A1CE6D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6439ED7868FAE7BD"
+				table_id: 7917419210954454747L
+				type: "loot"
+			}]
+			subtitle: "模组支持"
+			tasks: [{
+				id: "07CA0A6D0A41806A"
+				title: "&a起源：维娜·维多利亚"
+				type: "checkmark"
+			}]
+			x: 0.7214285714285751d
+			y: 4.300000000000015d
+		}
+		{
+			dependencies: ["5FCF2DE4730FD157"]
+			description: ["文案还在准备中……"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:sea_lantern"
+			id: "7B4B05DD514747FF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "496701418920D305"
+				table_id: 7917419210954454747L
+				type: "loot"
+			}]
+			subtitle: "数据包支持"
+			tasks: [{
+				id: "4D79AC4F800D3900"
+				title: "&a起源：深海猎人"
+				type: "checkmark"
+			}]
+			x: -0.7785714285714249d
+			y: 5.800000000000015d
+		}
+		{
+			dependencies: ["5FCF2DE4730FD157"]
+			description: ["模组正在构建中..."]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:sunflower"
+			id: "033BF5363AA41D02"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4FFB6785241D0AAC"
+				table_id: 7917419210954454747L
+				type: "loot"
+			}]
+			subtitle: "敬请期待..."
+			tasks: [{
+				id: "352AB09F203C8507"
+				title: "&6起源：「齐响诗班」神主日"
+				type: "checkmark"
+			}]
+			x: 2.221428571428575d
+			y: 5.800000000000015d
+		}
+		{
+			dependencies: ["5FCF2DE4730FD157"]
+			description: ["文案正在准备中……"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:prismarine_shard"
+			id: "72A3D0C0AC1C4FA2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "16FBABCB2949B18E"
+				table_id: 7917419210954454747L
+				type: "loot"
+			}]
+			subtitle: "数据包支持"
+			tasks: [{
+				id: "4CCB777525872E4B"
+				title: "&a起源：人鱼（剧情重制版）"
+				type: "checkmark"
+			}]
+			x: 0.7214285714285751d
+			y: 5.800000000000015d
+		}
+		{
+			dependencies: ["5FCF2DE4730FD157"]
+			description: ["模组正在规划中..."]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "minecraft:trident"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "290B65E62FC54273"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "128EA2F861977192"
+				table_id: 7917419210954454747L
+				type: "loot"
+			}]
+			subtitle: "敬请期待..."
+			tasks: [{
+				id: "7407F43AEEE930F7"
+				title: "&6起源：溺尸（剧情重制版）"
+				type: "checkmark"
+			}]
+			x: 2.221428571428575d
+			y: 4.300000000000015d
+		}
+		{
+			dependencies: ["5FCF2DE4730FD157"]
+			description: ["文案还在准备中……"]
+			hide_dependency_lines: true
+			icon: "minecraft:crafting_table"
+			id: "762113BFB0F585C2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "645D9A0C86B92DE5"
+				table_id: 7917419210954454747L
+				type: "loot"
+			}]
+			subtitle: "数据包支持"
+			tasks: [{
+				id: "30EE770F4F4930B1"
+				title: "&a起源：大发明家"
+				type: "checkmark"
+			}]
+			x: -2.278571428571425d
+			y: 4.300000000000015d
+		}
+		{
+			dependencies: ["5FCF2DE4730FD157"]
+			description: ["文案还在准备中……"]
+			hide_dependency_lines: true
+			icon: "minecraft:tnt"
+			id: "23FCD56E8C454FAF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D748AF9796ECEF1"
+				table_id: 7917419210954454747L
+				type: "loot"
+			}]
+			subtitle: "数据包支持"
+			tasks: [{
+				id: "2E9C5DE6450FD440"
+				title: "&a起源：自灭者"
+				type: "checkmark"
+			}]
+			x: -0.7785714285714249d
+			y: 4.300000000000015d
+		}
+		{
+			dependencies: ["1727C3B9F6C1429B"]
+			hide: true
+			icon: "origins:orb_of_origin"
+			id: "5FCF2DE4730FD157"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5CC9CB6A9038DF90"
+				table_id: 7917419210954454747L
+				type: "random"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "尚在更新……"
+			tasks: [{
+				id: "5B0486E49D6AED1E"
+				title: "如下"
+				type: "checkmark"
+			}]
+			title: "&e起源"
+			x: 0.0d
+			y: 3.0d
+		}
+	]
+	title: "&d游前须知"
+}

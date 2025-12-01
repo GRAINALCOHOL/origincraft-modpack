@@ -1,0 +1,370 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "d"
+	group: "17F27AA84A0F1963"
+	icon: {
+		Count: 1b
+		id: "travelersbackpack:standard"
+		tag: { }
+	}
+	id: "4875FE40940FC99E"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["49363334E6795ED7"]
+			description: [
+				"&b最简单的收纳方式，也可以人为做一些分类"
+				""
+				"&d作者：GRAINALCOHOL"
+				"&d版本：1.4"
+			]
+			hide: true
+			id: "383F214CB809ED23"
+			size: 1.5d
+			subtitle: "简而言之..."
+			tasks: [{
+				id: "2943DC58EECDC882"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			title: "行之有效"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["383F214CB809ED23"]
+			description: ["&b更加方便管理，更加私人化的设备出现了"]
+			hide: true
+			id: "50A62066D2578643"
+			rewards: [{
+				id: "11FA289ADAFDDEE7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0C86788B71E78FC7"
+				item: {
+					Count: 1b
+					id: "travelersbackpack:standard"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "移动仓库"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50A62066D2578643"]
+			description: ["&b你不是一无是处，或许只要再努力一点就..."]
+			hide: true
+			id: "7ED524D807FA01B0"
+			tasks: [{
+				id: "28EF47C603D6C1BD"
+				item: "travelersbackpack:blank_upgrade"
+				type: "item"
+			}]
+			title: "\"获得升级\""
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"50A62066D2578643"
+				"7ED524D807FA01B0"
+			]
+			description: ["&eI AM IRON MAN"]
+			hide: true
+			id: "7DE6C8C855930294"
+			rewards: [{
+				id: "079B17CE8FE98797"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "3A7CBAC762A9F53E"
+				item: "travelersbackpack:netherite_tier_upgrade"
+				type: "item"
+			}]
+			title: "&d他简直是超人"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50A62066D2578643"]
+			description: ["&b用过的都说好，孩子很爱吃"]
+			hide: true
+			id: "2A6A9F519227839D"
+			rewards: [{
+				id: "63656D8DF29B8335"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			tasks: [{
+				id: "734DE7908A45ED28"
+				item: "travelersbackpack:crafting_upgrade"
+				type: "item"
+			}]
+			title: "舌尖上的工作台"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["383F214CB809ED23"]
+			description: ["&e你不干有的是人干"]
+			hide: true
+			id: "0C42D29DB68499AF"
+			rewards: [{
+				count: 2
+				id: "08929740882E3C83"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			subtitle: "还真是"
+			tasks: [{
+				id: "5C51D08584B7A76B"
+				item: "minecraft:shulker_box"
+				type: "item"
+			}]
+			title: "官方认证"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["383F214CB809ED23"]
+			description: ["&e逗我呢？"]
+			hide: true
+			id: "2A01F3BD691D6973"
+			tasks: [{
+				id: "6E51BC2A12970DB3"
+				item: "minecraft:barrel"
+				type: "item"
+			}]
+			title: "新世界的大门？"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A01F3BD691D6973"]
+			description: ["&e这题我会，42嘛"]
+			hide: true
+			id: "35873521B6EC5120"
+			rewards: [{
+				id: "6C5AA4B8ABEB10F9"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "THE FINAL"
+			tasks: [{
+				id: "136A3DA342D157CD"
+				item: "reinfbarrel:netherite_barrel"
+				type: "item"
+			}]
+			title: "&d终极答案"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2A01F3BD691D6973"]
+			description: [
+				"&b简单地将容器串联起来就能形成的存储管理终端，太OP了，建议ban掉"
+				"&e不要忘记使用&n/forceload&r&e来添加强制加载区块已保证你的无线终端功能正常"
+			]
+			hide: true
+			id: "5E8C15034E23982F"
+			tasks: [{
+				id: "7C4081D39595D678"
+				item: "toms_storage:ts.storage_terminal"
+				type: "item"
+			}]
+			title: "无限能源的存储网络"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50A62066D2578643"]
+			description: ["&e是下界合金背包，但不是下届合金背包"]
+			hide: true
+			id: "340986B9EBCDB8FA"
+			rewards: [{
+				id: "4620CE23B2866527"
+				item: {
+					Count: 1b
+					id: "travelersbackpack:nether"
+					tag: { }
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "ONLY HIGHER!"
+			tasks: [{
+				id: "3D18830AEDB4BAED"
+				item: {
+					Count: 1b
+					id: "travelersbackpack:netherite"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "&d最高等级"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["383F214CB809ED23"]
+			description: ["&e化简为繁？我们一般管这个叫..."]
+			id: "1F59BD96B4A7D567"
+			rewards: [{
+				id: "69883B85BA05B940"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "55B1D866C4354725"
+				item: "minecraft:chest_minecart"
+				type: "item"
+			}]
+			title: "更麻烦的存储：其一"
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5E8C15034E23982F"]
+			description: ["&e指尖上的工作台"]
+			hide: true
+			id: "168BD7B4EC59B078"
+			tasks: [{
+				id: "74742A85E56AFDB0"
+				item: "toms_storage:ts.crafting_terminal"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5E8C15034E23982F"]
+			description: ["&e还有高手？"]
+			hide: true
+			id: "0C95440A0D0BD982"
+			tasks: [{
+				id: "343ED7DBB28126EC"
+				item: "toms_storage:ts.adv_wireless_terminal"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["383F214CB809ED23"]
+			description: ["&e这个倒是有点用？"]
+			hide: true
+			id: "61C9E6B3F5061640"
+			rewards: [{
+				id: "092D2980DBF6B142"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "54FCCF8674C52ED3"
+				item: {
+					Count: 1b
+					id: "automobility:rear_attachment"
+					tag: {
+						attachment: "automobility:chest"
+					}
+				}
+				type: "item"
+			}]
+			title: "更麻烦的储存：其二"
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["383F214CB809ED23"]
+			description: ["&e根据意大利面必须要用42号混凝土理论..."]
+			hide: true
+			id: "22B3D6AB68E877CA"
+			rewards: [{
+				id: "7F53DAB5AAD2CCF0"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "7A49E41ECE4AFDC8"
+				item: "minecraft:ender_chest"
+				type: "item"
+			}]
+			title: "量子纠缠"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["383F214CB809ED23"]
+			hide: true
+			id: "1458BEF49C475621"
+			subtitle: "EXP!"
+			tasks: [{
+				id: "62213F415DCDBC01"
+				item: {
+					Count: 1b
+					id: "spelunkery:nephrite_charm"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "&a精致的玉石"
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1458BEF49C475621"]
+			hide: true
+			id: "2C8021324E16DEB4"
+			subtitle: "确实"
+			tasks: [{
+				id: "0E1E9D00749A0CB4"
+				item: "spectrum:knowledge_gem"
+				type: "item"
+			}]
+			title: "&a知识就是力量"
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["383F214CB809ED23"]
+			description: [
+				"听说这是挤牙膏的产物？"
+				"不是原版啊"
+				"那没事了"
+			]
+			hide: true
+			icon: "nethervinery:crimson_nether_bag"
+			id: "518A9C8C25A48E03"
+			rewards: [{
+				id: "21562BCE9F1DE702"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [
+				{
+					id: "64903BD35E00DBF6"
+					item: "nethervinery:crimson_nether_bag"
+					type: "item"
+				}
+				{
+					id: "6CB540184229E05A"
+					item: "nethervinery:warped_nether_bag"
+					type: "item"
+				}
+			]
+			title: "收纳袋？"
+			x: 0.5d
+			y: 2.0d
+		}
+	]
+	title: "&d每个人都逃不过的存储"
+}

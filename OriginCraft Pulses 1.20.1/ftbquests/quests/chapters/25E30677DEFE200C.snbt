@@ -1,0 +1,111 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "25E30677DEFE200C"
+	group: "4EB257718B051834"
+	icon: "minecraft:book"
+	id: "25E30677DEFE200C"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1727C3B9F6C1429B"]
+			description: [
+				"&6文案内所有的&e“人”&6均为泛指，并非单指&a人类"
+				"&6序章解锁仅需要查看&n&e须知&r&6，而&n&e第一章&r&6需要将&a&n主线：其一&r&6完成至&a&n钻石迷人眼&r&6后解锁"
+				""
+				"&l声明："
+				"&b《沉渊之秘（Ocean Mystery》"
+				"&e&n的发布许可为 CC BY-NC 4.0"
+				"&6剧情文案存在对其他作品的致敬；内容纯属虚构，请勿代入现实世界，如有雷同纯属巧合"
+				""
+				"&d作者：tianhao&r"
+				"&d世界观：tianhao&r"
+			]
+			hide: true
+			icon: "minecraft:emerald"
+			id: "6B7B44E72CF6BA4F"
+			rewards: [{
+				id: "630E8964E04DE125"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "必看"
+			tasks: [{
+				id: "64B1655CC99F7A07"
+				title: "重要内容"
+				type: "checkmark"
+			}]
+			title: "&d声明与协议"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6B7B44E72CF6BA4F"]
+			description: [
+				"专有名词以&d浅紫色&r标记"
+				"种族（起源）以&a绿色&r标记"
+				"人名以&b浅蓝色&r标记"
+				"首现人名额外添加&b&n下划线&r标记"
+				"已故人名额外添加&b&o斜体&r标记"
+			]
+			disable_toast: true
+			hide: true
+			id: "0FA6A1D3B9D7E2C1"
+			tasks: [{
+				id: "58909532671D7C2E"
+				title: "如下"
+				type: "checkmark"
+			}]
+			title: "&a文本高亮"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6B7B44E72CF6BA4F"]
+			description: [
+				"1.剧情中存在对其他作品的致敬"
+				""
+				"2.我的写作水平没有多高，如果哪一段低劣的文字影响了你的观感，我很抱歉"
+				""
+				"3.如果有什么意见或建议，又或是发现了什么问题，请致电&a1415889520@qq.com"
+				""
+				"4.出于技术水平限制或其他不可抗力，剧情中难免会出现与游戏内容不完全匹配的情节，如果影响了你的阅读体验…我很抱歉"
+				""
+				"5.之后会使用一些音乐素材，仅做交流欣赏之用。如果原作者认为这侵犯了自己的权利，我会予以删除"
+				""
+				"6.&b祝你阅读愉快"
+			]
+			disable_toast: true
+			hide: true
+			id: "445D2291BA420A96"
+			tasks: [{
+				id: "358033B3861DAC66"
+				title: "如下"
+				type: "checkmark"
+			}]
+			title: "&a编者致词"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6B7B44E72CF6BA4F"]
+			description: ["&c未来将使用其他MOD实现更沉浸式的剧情演绎，&e但只向1.20.1更新&c，适配完成之前采用FTBQ代为实现，敬请期待"]
+			disable_toast: true
+			hide: true
+			id: "0BFB96FEF93D9CA3"
+			tasks: [{
+				id: "086BECC15A49F258"
+				title: "如下"
+				type: "checkmark"
+			}]
+			title: "&b未来..."
+			x: 0.0d
+			y: 2.5d
+		}
+	]
+	title: "&e须知"
+}

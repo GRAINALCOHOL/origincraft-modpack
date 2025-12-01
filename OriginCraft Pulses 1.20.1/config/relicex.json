@@ -1,0 +1,16 @@
+{
+  "chestsHaveLoot": true,
+  "chestsHaveRelicChance": 10,
+  "chestsHaveLesserOrbChance": 2,
+  "chestsHaveGreaterOrbChance": 1,
+  "chestsHaveTomeChance": 3,
+  "dropsOnlyFromPlayerKills": true,
+  "dragonDropsStone": true,
+  "mobsDropLootChance": 5,
+  "mobDropIsRelicChance": 25,
+  "mobDropIsPotionChance": 15,
+  "mobDropIsLesserOrbChance": 2,
+  "mobDropIsGreaterOrbChance": 0,
+  "mobDropIsTomeChance": 5,
+  "mobDropBlacklist": []
+}

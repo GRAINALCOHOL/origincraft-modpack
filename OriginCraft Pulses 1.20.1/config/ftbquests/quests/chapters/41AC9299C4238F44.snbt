@@ -1,0 +1,1232 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "41AC9299C4238F44"
+	group: ""
+	icon: "minecraft:writable_book"
+	id: "41AC9299C4238F44"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["&e似乎能辟邪"]
+			id: "630C8A50BAF0EC4F"
+			rewards: [{
+				id: "3B4ABD3601870B08"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "186F270804A8A21D"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_sword"
+					tag: {
+						Damage: 0
+						Enchantments: [{
+							id: "minecraft:smite"
+							lvl: 5s
+						}]
+						RepairCost: 1
+					}
+				}
+				type: "item"
+			}]
+			title: "桃木剑"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["&e还是...生存大佬？"]
+			id: "2AE0491CEEC67765"
+			rewards: [{
+				id: "629237F381CBA4A4"
+				item: "minecraft:enchanted_golden_apple"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "39B01A748D507CFC"
+				points: false
+				type: "xp"
+				value: 99L
+			}]
+			title: "满级大佬"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"&e资深摸鱼玩家"
+				"&a青雀表示认可"
+			]
+			id: "5B95C0066C61CC57"
+			rewards: [
+				{
+					id: "736B1CC1F125F470"
+					type: "xp"
+					xp: 99
+				}
+				{
+					id: "6588A7F39A6849BA"
+					item: {
+						Count: 1
+						id: "spectrum:lagoon_rod"
+						tag: {
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:lure"
+									lvl: 4s
+								}
+								{
+									id: "minecraft:luck_of_the_sea"
+									lvl: 5s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "minecraft:fishing_rod"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "2CEBB895DF07DFCA"
+				stat: "minecraft:fish_caught"
+				type: "stat"
+				value: 99
+			}]
+			title: "钓鱼佬"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			description: ["&e雪中送碳啊~但是木炭存在感也太低了"]
+			id: "263BDCC70DEA8589"
+			rewards: [{
+				id: "3A81FE2C54B8D91F"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5ED0C7B50CA0E30D"
+				item: "minecraft:charcoal"
+				type: "item"
+			}]
+			title: "好用，爱用"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["&e所以这TM到底能不能拆开?"]
+			id: "3EA58DFEBAA6A863"
+			rewards: [
+				{
+					id: "05DAAA42974F32F3"
+					type: "xp"
+					xp: 1
+				}
+				{
+					count: 8
+					id: "40D7DDE6155FD665"
+					item: "minecraft:nether_wart"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "4F3DD66F548C4C19"
+				item: "minecraft:nether_wart_block"
+				type: "item"
+			}]
+			title: "我需要拆解台"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			description: ["&e别杀怪物！你这个海豚！"]
+			id: "02E2047D7E9AF926"
+			rewards: [{
+				id: "584857C90D014189"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				entity: "minecraft:dolphin"
+				icon: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "0BA2EF8A98BDB6C4"
+				type: "kill"
+				value: 1L
+			}]
+			title: "你这个怪物！"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			description: ["&d出于酒精的执念--酿造台 而产生的命途，酒精也顺理成章地在这条命途上升格成神（"]
+			id: "749E426B71ADED57"
+			rewards: [{
+				id: "786F0BC73CACFFD6"
+				type: "xp_levels"
+				xp_levels: 6
+			}]
+			shape: "octagon"
+			tasks: [{
+				icon: "minecraft:brewing_stand"
+				id: "18AE2D7398CB7353"
+				stat: "minecraft:interact_with_brewingstand"
+				type: "stat"
+				value: 99
+			}]
+			title: "&d命途行者:酒精"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: ["&e你怎么保证头戴式鱼缸不是水生种族的氧气面罩？"]
+			id: "3848C2BD19BA822C"
+			rewards: [{
+				id: "2FE350697DA91889"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2544AA5B218AD339"
+				item: "enva:titanium_coated_glass_bowl"
+				type: "item"
+			}]
+			title: "合金鱼缸"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			description: ["&e我是主播我是主播！放我一马！"]
+			id: "2648699A21E4DBB3"
+			rewards: [
+				{
+					id: "46BCF52B9D78E528"
+					item: "bakery:sweetberry_glazed_cookie"
+					title: "给你还不行吗"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "74F55BBF471FC189"
+					item: {
+						Count: 1
+						id: "spectrum:incandescent_amalgam"
+						tag: {
+							AgeDays: 7200L
+							AlcPercent: 15
+							Preview: 1b
+							Thickness: 1.0f
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "4BF07FC879FDC7D8"
+				item: "minecraft:tnt"
+				type: "item"
+			}]
+			title: "不给糖...就炸飞你"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["&e666&l，这个入是桂"]
+			id: "78BFB86FBB9FC628"
+			shape: "rsquare"
+			tasks: [{
+				id: "69864B03CEEF142B"
+				item: "minecraft:bedrock"
+				type: "item"
+			}]
+			title: "不可完成的成就"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			description: ["&e你打算如何利用它？"]
+			id: "1120FE745CF08EAF"
+			rewards: [{
+				id: "074DC1BBC6202533"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "octagon"
+			tasks: [{
+				id: "3816CD031F5F5C6E"
+				item: "spectrum:bedrock_dust"
+				type: "item"
+			}]
+			title: "&d还能算是坚不可摧吗？"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			description: ["&e...天动万象"]
+			id: "34D4BFA98AAF2EA0"
+			rewards: [{
+				id: "55D3009D037CB115"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			tasks: [{
+				id: "58D5309BDD1B294F"
+				item: "things:hardening_catalyst"
+				type: "item"
+			}]
+			title: "&d固若金汤"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			description: ["&e脑海里自动回响的声音，久久无法散去的记忆(躺"]
+			id: "747EEE91DDFA243E"
+			rewards: [{
+				auto: "enabled"
+				command: "/playsound minecraft:custom.mystic_light_quest master @s ~ ~ ~"
+				icon: "minecraft:music_disc_pigstep"
+				id: "2C53BA68AB656570"
+				title: "&dMystic Light Quest"
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "418EE498085FAB34"
+				item: "victus:icy_heart_aspect"
+				type: "item"
+			}]
+			title: "&d冰！"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["&e村民：妈的，全是"]
+			id: "612DAA8B055E7E52"
+			rewards: [{
+				id: "0E4E15745BC14549"
+				type: "xp"
+				xp: 1
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "70F82D0330E27A74"
+				item: {
+					Count: 1
+					id: "minecraft:crossbow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "谁是掠夺者？"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			description: ["&e在整合包中寻找原版生物群系本就是一件不容易的事..."]
+			id: "21296BC62069C20A"
+			rewards: [{
+				id: "675BAEC23B7B4DF0"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "octagon"
+			tasks: [{
+				biome: "minecraft:mushroom_fields"
+				icon: "minecraft:red_mushroom"
+				id: "1A63697538A300D6"
+				title: "访问生物群系：&a蘑菇岛"
+				type: "biome"
+			}]
+			title: "&d随说随走"
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			description: ["&e扬帆！起航！"]
+			id: "08933E75EF1AE3FB"
+			shape: "octagon"
+			tasks: [{
+				icon: "minecraft:oak_chest_boat"
+				id: "478921AD78F0B28A"
+				stat: "minecraft:boat_one_cm"
+				type: "stat"
+				value: 10000
+			}]
+			title: "&d大航海时代"
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"&eRise~"
+				"&eUp into my world"
+				"&eRenew your definition"
+				"&eWorld so high, let me show"
+				"&eAnd hear my declaration"
+				"&eNo more ties~"
+			]
+			id: "4C36288F28B607BC"
+			rewards: [{
+				auto: "enabled"
+				command: "/playsound minecraft:custom.sway_to_my_beat_in_cosmos action @s ~ ~ ~"
+				icon: "minecraft:music_disc_mall"
+				id: "46E488FC99E377E5"
+				title: "&d在银河中孤独摇摆"
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				icon: "minecraft:feather"
+				id: "27905D30D3E1CAE2"
+				observe_type: 5
+				timer: 20L
+				title: "观察：&a知更鸟"
+				to_observe: "naturalist:robin"
+				type: "observation"
+			}]
+			title: "&d一首歌的时间"
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			description: ["&e&l明明我才是真爱粉！"]
+			id: "6C4010FD13F4C100"
+			rewards: [
+				{
+					id: "79C067966ABB723D"
+					item: {
+						Count: 1
+						id: "travelersbackpack:chicken"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "01973933A5828A3E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				entity: "minecraft:chicken"
+				icon: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "373DE636A3612DBE"
+				type: "kill"
+				value: 99L
+			}]
+			title: "香翅捞饭食不食"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			description: ["&e虫大虫二，光头强又来砍树了"]
+			id: "21AA574574C6AAEB"
+			rewards: [
+				{
+					id: "48522D28B3D8096E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4CE4A9DAFDBBC8F7"
+					item: {
+						Count: 1
+						id: "minecraft:iron_axe"
+						tag: {
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:efficiency"
+									lvl: 5s
+								}
+								{
+									id: "minecraft:silk_touch"
+									lvl: 1s
+								}
+							]
+							RepairCost: 3
+							Unbreakable: 1b
+							display: {
+								Name: "{\"text\":\"传奇之铁斧\"}"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				count: 999L
+				id: "0C28B203B9CC3ADE"
+				item: "minecraft:spruce_log"
+				title: "&d千里挑一"
+				type: "item"
+			}]
+			title: "&d美人松"
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"还是PVP大佬"
+				"还是PVP大佬"
+				"还是PVP大佬"
+				"还是PVP大佬"
+				"还是PVP大佬"
+				"还是PVP大佬"
+			]
+			hide: true
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6B2AF465056D917C"
+			rewards: [{
+				command: "/title @s title \"还是PVP大佬\""
+				icon: "minecraft:diamond_block"
+				id: "0B8F29ED9F674A3E"
+				title: "确认加入团队"
+				type: "command"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				entity: "minecraft:villager"
+				icon: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "73308148262C2C13"
+				type: "kill"
+				value: 8L
+			}]
+			title: "还是PVP大佬"
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"能够存储&a经验&r，这也算是&d整合包的一大传统&r"
+				"&e&n可惜的是，没准你会遇上什么BUG，所以不太建议使用"
+				"&a(光谱世界里的知识宝石没BUG，放心用)"
+			]
+			id: "6AA3493F1C603716"
+			rewards: [{
+				id: "0C3C676250EE60C1"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5C798E4B24A30D60"
+				item: {
+					Count: 1
+					id: "spelunkery:nephrite_charm"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "经验存储"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			description: ["&ethe golden age will return again"]
+			id: "44E1A295152C0260"
+			rewards: [{
+				auto: "enabled"
+				command: "/playsound minecraft:custom.yu_ren_qu master @s ~ ~ ~"
+				icon: "the_bumblezone:music_disc_la_bee_da_loca"
+				id: "4BCA6FB447BABE42"
+				title: "&d愚人曲"
+				type: "command"
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/find_bastion"
+				criterion: ""
+				id: "05D2290825E22B0D"
+				type: "advancement"
+			}]
+			title: "&e\"光辉岁月\""
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&ewhat can i say"
+				"&eman"
+			]
+			id: "267BEA90822033E9"
+			subtitle: "否则..."
+			tasks: [{
+				id: "6172DADD37AFCE71"
+				item: {
+					Count: 1
+					id: "minecraft:elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&e小心行事"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			description: ["&e一闪一闪亮晶晶~"]
+			id: "7ACC5B9E2F9EFB92"
+			rewards: [{
+				id: "3100C0C7AF111CC1"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "5B80CDC4138A3C15"
+				item: "things:gleaming_powder"
+				type: "item"
+			}]
+			title: "红?光闪闪"
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			description: ["&e谢谢，我不喝"]
+			id: "0DCB3258CCAE61CB"
+			rewards: [{
+				id: "2E50F9BC0782C0CF"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				entity: "minecraft:cow"
+				icon: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "7531AA9514228BFF"
+				type: "kill"
+				value: 1L
+			}]
+			title: "蒙牛没我牛"
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0DCB3258CCAE61CB"]
+			description: [
+				"&e蜗牛也是牛，有什么问题吗？"
+				"&e我又不吃牛肉"
+			]
+			hide: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "378A27869E28073A"
+			rewards: [
+				{
+					id: "2507E7C1032A0860"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2B0F056233693B31"
+					item: "artifacts:everlasting_beef"
+					type: "item"
+				}
+				{
+					id: "7AEB06879B381987"
+					item: "victus:grilled_heart_aspect"
+					type: "item"
+				}
+				{
+					id: "614B06C9F50B3CCD"
+					item: {
+						Count: 1
+						id: "travelersbackpack:cow"
+						tag: {
+							Tier: 4
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1D4705840632F33C"
+					item: "minecraft:compass"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					entity: "meadow:umbra_cow"
+					id: "287FB53EF5056D70"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "meadow:sunset_cow"
+					id: "5B6CCBBA751BA273"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "meadow:water_buffalo"
+					id: "1EE14A2B2DFE78A6"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "meadow:dark_cow"
+					id: "06ED7AC3D423598C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "meadow:pinto_cow"
+					id: "6F5FC952B5D7DF4A"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "meadow:dairy_cow"
+					id: "7C5B9FFEDAD52CD4"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "meadow:highland_cattle"
+					id: "2883924193BA7F72"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "naturalist:rhino"
+					id: "1E3AEAA3494DFEC8"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "meadow:albino_cow"
+					id: "59EC79461210E46C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "meadow:cream_cow"
+					id: "4DB64A1E495DF184"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "meadow:cookie_cow"
+					id: "317985ED6F9C2445"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "naturalist:snail"
+					id: "6380A8286F0B7360"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&d牛牛灭绝计划"
+			x: -6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3ADDF4437DDCCAB7"]
+			description: [
+				"一颗心形的护符。透过外壳，可以看到内部翻涌的魔力"
+				""
+				"&a人鱼&r有着丰富的护符文化。传统的护符，是将家乡的海水填进护符后，由&d圣女院&r的&d修士&r“赐福”而成，具有一定的实用功效。当然，现在做起来就没那么讲究了"
+				""
+				"你手中的这个，就是&a人类&r以现代工艺制作的仿制品。它被设计的初衷是保护不慎坠入河海的渔民，却因为心形的外壳，被炒作为男女求爱的赠礼。它的价格从此一路走高，普通渔民显然已经无力承担"
+			]
+			hide: true
+			id: "7CB3FAA7072CB030"
+			rewards: [{
+				id: "4C51D3B2070BECE6"
+				type: "xp"
+				xp: 25
+			}]
+			subtitle: "OM-EX-1"
+			tasks: [{
+				id: "2B3049DEC469BF3E"
+				title: "&b何为守护？"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			description: ["to be continued ->"]
+			id: "0ED2DDE1349675AF"
+			rewards: [{
+				count: 2
+				id: "68D0BB3ED0198D89"
+				item: "minecraft:gunpowder"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1356C4894EFCBAE3"
+				item: {
+					Count: 1
+					id: "vinery:creepers_crush"
+					tag: {
+						Year: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "这是什么？喝一口"
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			description: ["想看锻刀大赛了"]
+			id: "187576CC7CF6BBE3"
+			tasks: [{
+				id: "6055D8EB0E902A96"
+				item: "minecraft:smithing_table"
+				type: "item"
+			}]
+			title: "升级！继续升级！"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			description: ["溺尸王应该不介意你cosplay"]
+			id: "6BBA2FED84FC894F"
+			tasks: [{
+				id: "6665E9FD3552B2A7"
+				item: {
+					Count: 1
+					id: "minecraft:trident"
+					tag: {
+						Damage: 0
+						Enchantments: [{
+							id: "minecraft:channeling"
+							lvl: 1s
+						}]
+						RepairCost: 1
+					}
+				}
+				type: "item"
+			}]
+			title: "&d我是溺尸王！"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			description: ["&e飞~得~更~高~"]
+			icon: "deeperdarker:gloomy_geyser"
+			id: "21E074A94D845863"
+			rewards: [{
+				id: "231297DE201B63D8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				icon: "deeperdarker:gloomy_geyser"
+				id: "1A5C8BBA3CDA6F01"
+				observe_type: 0
+				timer: 0L
+				title: "观察：&a阴郁喷口"
+				to_observe: "deeperdarker:gloomy_geyser"
+				type: "observation"
+			}]
+			title: "这是什么？踩一脚"
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			description: ["为什么要演奏春日影！"]
+			icon: "minecraft:sunflower"
+			id: "3AA66F0C118E4490"
+			rewards: [{
+				auto: "enabled"
+				command: "/playsound minecraft:custom.chun_ri_ying master @s ~ ~ ~"
+				icon: "beachparty:overgrown_disc"
+				id: "266FE7A3BEF33F36"
+				title: "&d春日影"
+				type: "command"
+			}]
+			tasks: [
+				{
+					icon: "minecraft:oak_sapling"
+					id: "606FC35C1E49D0B7"
+					observe_type: 0
+					timer: 20L
+					title: "“春”"
+					to_observe: "minecraft:oak_sapling"
+					type: "observation"
+				}
+				{
+					icon: "minecraft:sunflower"
+					id: "798942E9557AFEC6"
+					observe_type: 0
+					timer: 20L
+					title: "“日”"
+					to_observe: "minecraft:sunflower"
+					type: "observation"
+				}
+				{
+					icon: "minecraft:sculk"
+					id: "3B285A7066B3AEE9"
+					observe_type: 0
+					timer: 20L
+					title: "“影”"
+					to_observe: "minecraft:sculk"
+					type: "observation"
+				}
+			]
+			title: "&d还在GO，还在GO"
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			description: ["OTTO帅"]
+			id: "4DA6A6F02B61CBFB"
+			rewards: [{
+				auto: "enabled"
+				command: "/playsound minecraft:custom.chong_ci master @s ~ ~ ~"
+				icon: "minecraft:music_disc_cat"
+				id: "19B0D9D9E8C1B803"
+				title: "冲刺！冲！"
+				type: "command"
+			}]
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "minecraft:golden_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "6302F76628A288A4"
+				stat: "minecraft:sprint_one_cm"
+				type: "stat"
+				value: 10000
+			}]
+			title: "&d冲刺！冲刺！"
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			description: ["这下真飞起来了"]
+			id: "159420BA62A686A1"
+			rewards: [{
+				auto: "enabled"
+				command: "/playsound minecraft:custom.fei_qi_lai master @s ~ ~ ~"
+				icon: "minecraft:music_disc_chirp"
+				id: "2A6A7AB8CF6686EA"
+				title: "飞起来！"
+				type: "command"
+			}]
+			tasks: [{
+				advancement: "minecraft:end/levitate"
+				criterion: ""
+				id: "296DFD0B51150BFE"
+				type: "advancement"
+			}]
+			title: "&dMC略有失重感"
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			id: "7140B2E5AF3D4BD2"
+			shape: "square"
+			tasks: [{
+				id: "6E3BEDC96B0901B3"
+				item: "minecraft:oak_wood"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			description: ["点击此处输入文字"]
+			id: "55A6E78D33915F5B"
+			rewards: [{
+				id: "4CCC93DDE6B2D36D"
+				type: "xp"
+				xp: 1
+			}]
+			tasks: [{
+				id: "31DF398B8879B421"
+				title: "有个名人曾经说过"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6B2AF465056D917C"]
+			description: ["一瓶杀不掉boss是因为有单次限伤"]
+			hide: true
+			id: "637AE37618B9BCAB"
+			progression_mode: "linear"
+			require_sequential_tasks: true
+			rewards: [{
+				id: "0D49F2DB416B5692"
+				item: {
+					Count: 1
+					id: "minecraft:splash_potion"
+					tag: {
+						CustomPotionColor: 8468162
+						CustomPotionEffects: [{
+							Ambient: 1b
+							Duration: 40
+							Id: 798
+							ShowIcon: 1b
+							ShowParticles: 1b
+						}]
+						Potion: "spectrum:pigment_potion"
+						display: {
+							Lore: ["{\"text\":\"昏睡红茶\"}"]
+							Name: "{\"text\":\"喷溅型染色药水\"}"
+						}
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "代码杀"
+			tasks: [
+				{
+					consume_items: true
+					id: "06AA1A93ABDC6661"
+					item: "spectrum:nectardew_burgeon"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "18C2C71748FA7DA6"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "spectrum:nectardew_burgeon"
+								}
+								{
+									Count: 1b
+									id: "spectrum:nightdew_sprout"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "真正的PVP大佬"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3AD07C017486E2C5"
+				"7EB833A7B68672AA"
+				"7F81DFD9E96359BC"
+				"47A431BC3881CCC0"
+			]
+			description: ["&e&l你来真的？？？"]
+			hide: true
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "spectrum:bedrock_hoe"
+				tag: {
+					Enchantments: [{
+						id: "minecraft:fortune"
+						lvl: 4s
+					}]
+				}
+			}
+			id: "7B9DBC77A2DA873B"
+			rewards: [
+				{
+					id: "022EED3E160D5711"
+					type: "xp"
+					xp: 666
+				}
+				{
+					id: "3A97AEA82484F655"
+					item: "origins:orb_of_origin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1EDBFEB3D2E31C93"
+					item: {
+						Count: 1
+						id: "deeperdarker:warden_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3DD15F7E7A625EC0"
+					item: {
+						Count: 1
+						id: "additionaladditions:rose_gold_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "11CE600E0DA984E6"
+					item: {
+						Count: 1
+						id: "additionaladditions:gilded_netherite_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4F72035D0EC7A374"
+					item: {
+						Count: 1
+						id: "dragonloot:dragon_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "299E5B7679CDE517"
+					item: {
+						Count: 1
+						id: "enderitemod:enderite_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1A63E8A36D73ECD1"
+					item: {
+						Count: 1
+						id: "soulsweapons:moonstone_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2A309854137EC82E"
+					item: {
+						Count: 1
+						id: "spectrum:bedrock_hoe"
+						tag: {
+							Enchantments: [{
+								id: "minecraft:fortune"
+								lvl: 4s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3403674D5F1EB745"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7EDE4E5A1E29792D"
+					item: {
+						Count: 1
+						id: "minecraft:stone_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "791031D40C4A04E9"
+					item: {
+						Count: 1
+						id: "minecraft:golden_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&d&l绝对奉献"
+			x: -4.0d
+			y: 6.0d
+		}
+	]
+	subtitle: ["EX-AD"]
+	title: "&a额外进度"
+}

@@ -1,0 +1,45 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "271D2EE059D31FED"
+	group: "17F27AA84A0F1963"
+	icon: {
+		Count: 1b
+		id: "companion_bats:bat_item"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "271D2EE059D31FED"
+	order_index: 8
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["49363334E6795ED7"]
+		description: ["&b&l使用南瓜派来驯服一只蝙蝠！&r"]
+		hide: true
+		icon: {
+			Count: 1b
+			id: "companion_bats:bat_item"
+			tag: {
+				Damage: 0
+			}
+		}
+		id: "13874FB2CFD3E373"
+		rewards: [{
+			id: "0F9410219D8E5D1B"
+			item: "companion_bats:experience_pie"
+			type: "item"
+		}]
+		shape: "hexagon"
+		size: 3.0d
+		tasks: [{
+			id: "095F33FD2DF05F13"
+			item: "minecraft:pumpkin_pie"
+			type: "item"
+		}]
+		title: "非常可靠"
+		x: 0.0d
+		y: 0.0d
+	}]
+	title: "伙伴蝙蝠"
+}

@@ -1,0 +1,520 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "victus"
+	group: "17F27AA84A0F1963"
+	icon: "victus:void_heart_aspect"
+	id: "05F90377525E3527"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["43DB358127EA52C5"]
+			description: [
+				"&a这是一款能够将你的&4生命值&a中的&d每一颗心&a都改造成&e具有特定功能&a的模组，每当你的生命值&4损失&a到某一个自定义内容的位置，它便会&d发挥效果&a，例如为你回复一定血量，或是给予你一些效果"
+				""
+				"&e每个自定义内容被模组手册称为“&d功能&e”，每个功能在被触发后需要一定的&a冷却时间恢复&e以便再次触发"
+			]
+			hide: true
+			icon: {
+				Count: 1
+				id: "minecraft:splash_potion"
+				tag: {
+					Potion: "victus:heartbleed"
+				}
+			}
+			id: "6ADA78FD40C7DF9A"
+			rewards: [{
+				id: "3A30C29E083256A6"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "53735C7328E02B1C"
+				item: "victus:blank_heart_aspect"
+				type: "item"
+			}]
+			title: "MOD：&dVictus"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49363334E6795ED7"]
+			description: [
+				"&e使用&a一本书&e和&a一个红色染料&e来合成&r&n&dvictus帮助手册&r&e，其中内容已汉化，放心食用"
+				""
+				"&e使用发光地衣酿造&d出血药水&e，在此药水效果影响下的地对生物死亡后会掉落&r&e“&d空白的心&r&e”这一关键道具"
+				""
+				"&e在自己身上使用自定义心时按照&d从左至右&e的顺序依次替换，并&4没有主动改变顺序的办法&e，因此还需谨慎使用"
+				""
+				"&d作者：GRAINALCOHOL"
+				"&d版本：3.0"
+			]
+			hide: true
+			id: "43DB358127EA52C5"
+			shape: "rsquare"
+			tasks: [{
+				id: "128F48EECBEB541E"
+				title: "提示"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&a这小东西能直接&d回满你的饱和度&a，回血嘎嘎快，提高你的续航能力"]
+			hide: true
+			id: "19CBDE4312E404DF"
+			rewards: [{
+				id: "15D7E1F68C4D94C8"
+				item: "minecraft:rotten_flesh"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1D8BCB1B1BABD0B1"
+				item: "victus:grilled_heart_aspect"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&a其实就是个&d瞬间治疗&a，在战斗中或许会有奇效"]
+			hide: true
+			id: "11CF765951BDBE53"
+			rewards: [{
+				id: "67D174D225BE20D9"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "11291521EB8924A8"
+				item: "victus:bundle_heart_aspect"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&e使用“&d破碎之心&e”能够移除你身上的全部的自定义心&a并返还&e，副作用是会在一瞬间对你&4造成大量的伤害&e，以及这东西&4无法合成&e"]
+			hide: true
+			id: "670CFE33C0263D0C"
+			rewards: [{
+				id: "66B94F19C0738E43"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2C25DA2814E70268"
+				item: "victus:broken_heart"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&e将“&d空白的心&e”丢进火焰里能获得“&d虚空之心&e”，它会将你&d最后/右&e获得的自定义心移除，不过&4不会返还&e"]
+			hide: true
+			id: "586E38EDFDB7C633"
+			rewards: [{
+				id: "66431302A39E66FF"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5FD8822DDC993F90"
+				item: "victus:void_heart_aspect"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&a钢铁之心就像它的名字一样具有很强大的实力，当它破碎时会原地&e生成一只铁傀儡&a，这简直太逆天了，你唯一要小心的就是不要手滑打到它，否则..."]
+			hide: true
+			id: "450A4C5EF0005CA3"
+			rewards: [{
+				id: "429E4E4D53E92363"
+				item: "minecraft:carved_pumpkin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6C80ADF796B9A4F8"
+				item: "victus:iron_heart_aspect"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&a就像它在&d酿造台&a中发挥的作用一般，糖之心在破碎时会给予你速度Ⅱ效果，当你遇到危险时，或许它会救你一命"]
+			hide: true
+			hide_dependency_lines: true
+			id: "0FC6EA1980C3546F"
+			rewards: [{
+				id: "5B5B129EC5B575FD"
+				item: "minecraft:sugar_cane"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1FEB32DA8FB929F0"
+				item: "victus:sweet_heart_aspect"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&a你吃过&e金苹果&a吗？这个心的效果就类似于金苹果，当它破碎时，你会获得&d一定等级的伤害吸收效果&a，当然它不会只有这么简单，它的优势就在于你的&e血量越低，触发时伤害吸收效果就越强&a"]
+			hide: true
+			hide_dependency_lines: true
+			id: "5C862719AAA24DAF"
+			rewards: [{
+				count: 8
+				id: "35D128943494BB5C"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1FBCA22EB1D050DB"
+				item: "victus:golden_heart_aspect"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&a青金石之心在破碎时&e不会产生任何效果&a，不过当它&d没有处于冷却时&a，你每获得一定的经验值就会&d受到治疗&a(不过回血量不太够看就是了)"]
+			hide: true
+			hide_dependency_lines: true
+			id: "6B714938A28FE6E2"
+			rewards: [{
+				id: "3E18A0263D480272"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "309A3E9E09A39222"
+				item: "victus:lapis_heart_aspect"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: [
+				"&a箭矢之心只有&d2秒&a的冷却时间，当它破碎时会向周围至多&e三个敌人&a射出一只箭，&b造成击退和伤害&a..."
+				"&a&l这些东西看起来很美好，实际或许不怎么实用"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "50AA2E61A9BC68A3"
+			rewards: [{
+				id: "2ED5239ADB9AAB31"
+				item: {
+					Count: 1
+					id: "minecraft:crossbow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1CFB6CA669E2A619"
+				item: "victus:archery_heart_aspect"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&b钻石&a是地球上&e最坚硬的物质&a，这一点无人不知无人不晓，因此当钻石之心&b处于完整状态时&a，它会为你提供&e额外的&d4点护甲值&a，而当它破碎时...什么都不会发生，但你失去了&d4点护甲&a"]
+			hide: true
+			hide_dependency_lines: true
+			id: "72602DB72B365DBD"
+			rewards: [{
+				id: "6C976C5310D8D48E"
+				item: "spelunkery:rough_diamond"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "79F6B233A34F1701"
+				item: "victus:diamond_heart_aspect"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&a&m冰心&r&b冰之心&e在完整时&a会将寒冰的力量凝聚在你的脚底，使你&d可以在任何方块上体验滑冰的乐趣&a，但当它破碎时，&b寒冰之力&a将不再被束缚，你会&e被这股力量反噬，以至于冻结长达10秒&a，这对于生活在MC世界中的你来说或许非常危险"]
+			hide: true
+			hide_dependency_lines: true
+			id: "34BBC13752E6E2B6"
+			shape: "rsquare"
+			tasks: [{
+				id: "1CFE363019DAE2F4"
+				item: "victus:icy_heart_aspect"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: [
+				"&a虽然&2绿宝石作&a为合成材料没有什么突出的价值，但村民却广泛认为绿宝石才是&b做交易的硬通货币&a。"
+				"&a当&2绿宝石之心&e破碎时&a，会为其他所有&d功能&b提供20%的冷却加速&b，所谓&e流水的输出铁打的辅助&a，或许它能做到的事比用这些文字描述起来可靠的多"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "071B6B6CD466AAF9"
+			rewards: [{
+				id: "5FD565B7C71D6673"
+				item: "minecraft:deepslate_emerald_ore"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2BBA89C679B58AFC"
+				item: "victus:emerald_heart_aspect"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: [
+				"&a将&c下界的烈焰&a带到主世界吧！啊哈哈哈哈..."
+				"&a现在你拥有了一丁点的&c地狱领主之力&a，当这颗心破碎时，周围的实体都将被&4&l点燃&r&a！"
+				"&c让它们在火焰中忏悔！&r"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "65B010A52FCD8F74"
+			rewards: [{
+				id: "7E7C0B3A1113A8EF"
+				item: "artifacts:flame_pendant"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6F55AFA5674D89EC"
+				item: "victus:blazing_heart_aspect"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&a当它处于&e待命状态&a，&c并且你的生命值低于75%&a，你就会明确的感受到来自其中的&d潮涌能量&a"]
+			hide: true
+			hide_dependency_lines: true
+			id: "3ADDF4437DDCCAB7"
+			rewards: [{
+				count: 4
+				id: "467A3D340E58B832"
+				item: {
+					Count: 1
+					id: "minecraft:tipped_arrow"
+					tag: {
+						Potion: "minecraft:long_water_breathing"
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "07C478BD9687EE1C"
+				item: "victus:ocean_heart_aspect"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&e奶酪&a，每个人都喜欢，当它破碎时，会清除你身上所有的&e负面效果&a"]
+			hide: true
+			hide_dependency_lines: true
+			id: "2938E2D936705763"
+			rewards: [{
+				id: "239ED45DCBAF2DC3"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "davespotioneering:milk"
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3BE639A4BBC47383"
+				item: "victus:cheese_heart_aspect"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&a你会&e爆炸&a，就这么简单，但你可能不一定会死"]
+			hide: true
+			hide_dependency_lines: true
+			id: "28911D16DB26258F"
+			rewards: [{
+				count: 6
+				id: "6F2B39E2D790D682"
+				item: "minecraft:tnt"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2C03C9C0221DDCFB"
+				item: "victus:creeper_heart_aspect"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: [
+				"&a当你失足落崖，&f轻飘飘之心&a会救你一命，如果让它知道你受到了&d摔伤&a，那么它会&e为你牺牲并免除伤害&r"
+				""
+				"&a不过&f轻飘飘之心&a很脆弱，如果你&c在战斗中打碎了它&a，那么它也会&e进入冷却时间&a，这期间还是避免进行高空作业吧"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "412D5DDE0370A16D"
+			rewards: [{
+				id: "36C5A988B0FD0C51"
+				item: "twilightforest:raven_feather"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2AFD0C1CFC260A74"
+				item: "victus:light_heart_aspect"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: [
+				"&a集成了&0&l唤魔者的秘术&r&a，破碎时会召唤一群&e可以保护你的恼鬼&a，继续战斗吧！"
+				""
+				"&e不过唤魔者的法术属于传内不传外的机密，我们是没有办法自己制作召唤之心的，你可以把&d空白之心&e交给唤魔者让他帮你做一个，当然你要&a先逃离唤魔者的视线&e，他们可不希望法术被剽窃"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "3095A7F880D4C567"
+			rewards: [{
+				id: "4553E71DFE9C84DA"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "0656A4E99ED0A9FC"
+				item: "victus:evoking_heart_aspect"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&a当你身上装载了空的玻璃瓶之心，接下来你喝下的药水&d将被储存在这里面&a，当你将玻璃瓶打碎，其中的药水才会流出，然后&d自动地流向你的全身经脉，&e将药水效果给予你&a"]
+			hide: true
+			hide_dependency_lines: true
+			id: "23A67C33FECF3B39"
+			rewards: [{
+				id: "5481897C6F929B12"
+				item: "extraalchemy:empty_vial"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3E23D767DCB75C77"
+				item: "victus:potion_heart_aspect"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: [
+				"&e图腾之心&a可以帮你使用&d不死图腾&a，当然他自己也算作&d不死图腾&a，当你受到任何致命伤，只要&e图腾之心&a在待命，那么你就能轻易逃离死亡的爪牙"
+				""
+				"&a当你的背包中有&d不死图腾&a时，&e图腾之心&a会帮你使用它，让你&b恢复15点生命值&a，进入&d10秒冷却&a；而当你身上&c没有&d不死图腾&a时，它会代替&d不死图腾&a保你不死，但只会&b恢复5点生命值&a并进入&d两分半的冷却&r"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "4A23394A9DA3E55F"
+			rewards: [{
+				id: "5DAC096D149EC7F1"
+				item: "minecraft:enchanted_golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4B1E3CA8CC68352D"
+				item: "victus:totem_heart_aspect"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6ADA78FD40C7DF9A"]
+			description: ["&a众所周知，末影龙的吐息&6不是很卫生&a，总是会把我们给伤到，但&d龙息之心&a经过了一些特殊处理，当它破碎时，会在脚下生成一片对你&e完全无害&a的&d龙息&a，这将帮助你战胜数量庞大的敌人，有时还能使你脱困"]
+			hide: true
+			hide_dependency_lines: true
+			id: "65EE8F12C438567F"
+			rewards: [
+				{
+					id: "2B730120AE675366"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "332906DCE7803B4F"
+					item: "minecraft:dragon_head"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "70A3CB2AF7F41B5D"
+				item: "victus:draconic_heart_aspect"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Victus"]
+	title: "&d\"我命由我不由天\""
+}

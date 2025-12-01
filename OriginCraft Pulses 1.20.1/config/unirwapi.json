@@ -1,0 +1,384 @@
+{
+  "configs": {
+    "enderitemod:enderite_bow": {
+      "pull_time": 20,
+      "damage": 8.0,
+      "velocity": 0.0
+    },
+    "enderitemod:enderite_crossbow": {
+      "pull_time": 24,
+      "damage": 12.0,
+      "velocity": 0.0
+    },
+    "additionaladditions:crossbow_with_spyglass": {
+      "pull_time": 24,
+      "damage": 9.0,
+      "velocity": 0.0
+    },
+    "dragonloot:dragon_bow": {
+      "pull_time": 20,
+      "damage": 10.0,
+      "velocity": 0.0
+    },
+    "dragonloot:dragon_crossbow": {
+      "pull_time": 24,
+      "damage": 14.0,
+      "velocity": 0.0
+    },
+    "the_bumblezone:crystal_cannon": {
+      "pull_time": 30,
+      "damage": 12.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_ancient_bow": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_bonebow": {
+      "pull_time": 20,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_bubble_bow": {
+      "pull_time": 20,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_bubble_burster": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_burst_gale_bow": {
+      "pull_time": 20,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_call_of_the_void": {
+      "pull_time": 20,
+      "damage": 9.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_echo_of_the_valley": {
+      "pull_time": 20,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_elite_power_bow": {
+      "pull_time": 20,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_green_menace": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_haunted_bow": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_hunters_promise": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_hunting_bow": {
+      "pull_time": 20,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_lost_souls": {
+      "pull_time": 20,
+      "damage": 10.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_masters_bow": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_nocturnal_bow": {
+      "pull_time": 16,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_phantom_bow": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_pink_scoundrel": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_power_bow": {
+      "pull_time": 20,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_sabrewing": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_shivering_bow": {
+      "pull_time": 20,
+      "damage": 8.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_snow_bow": {
+      "pull_time": 20,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_soul_bow": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_trickbow": {
+      "pull_time": 20,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_twin_bow": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_twisting_vine_bow": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_void_bow": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_web_bow": {
+      "pull_time": 20,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_weeping_vine_bow": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_wind_bow": {
+      "pull_time": 20,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_winters_touch": {
+      "pull_time": 20,
+      "damage": 7.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_love_spell_bow": {
+      "pull_time": 16,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_mechanical_shortbow": {
+      "pull_time": 16,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_purple_storm": {
+      "pull_time": 16,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_shortbow": {
+      "pull_time": 16,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_guardian_bow": {
+      "pull_time": 20,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_longbow": {
+      "pull_time": 24,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:bow_red_snake": {
+      "pull_time": 24,
+      "damage": 6.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_auto_crossbow": {
+      "pull_time": 20,
+      "damage": 10.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_azure_seeker": {
+      "pull_time": 24,
+      "damage": 10.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_baby_crossbow": {
+      "pull_time": 20,
+      "damage": 9.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_burst_crossbow": {
+      "pull_time": 24,
+      "damage": 9.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_butterfly_crossbow": {
+      "pull_time": 20,
+      "damage": 10.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_cog_crossbow": {
+      "pull_time": 24,
+      "damage": 10.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_corrupted_crossbow": {
+      "pull_time": 16,
+      "damage": 18.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_doom_crossbow": {
+      "pull_time": 28,
+      "damage": 12.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_dual_crossbow": {
+      "pull_time": 20,
+      "damage": 8.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_exploding_crossbow": {
+      "pull_time": 24,
+      "damage": 10.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_feral_soul_crossbow": {
+      "pull_time": 24,
+      "damage": 11.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_firebolt_thrower": {
+      "pull_time": 24,
+      "damage": 10.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_harpoon_crossbow": {
+      "pull_time": 24,
+      "damage": 12.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_harp_crossbow": {
+      "pull_time": 20,
+      "damage": 10.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_heavy_crossbow": {
+      "pull_time": 28,
+      "damage": 10.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_imploding_crossbow": {
+      "pull_time": 24,
+      "damage": 11.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_lightning_harp_crossbow": {
+      "pull_time": 20,
+      "damage": 14.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_nautical_crossbow": {
+      "pull_time": 24,
+      "damage": 13.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_pride_of_the_piglins": {
+      "pull_time": 24,
+      "damage": 11.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_rapid_crossbow": {
+      "pull_time": 20,
+      "damage": 9.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_scatter_c crossbow": {
+      "pull_time": 20,
+      "damage": 9.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_shadow_crossbow": {
+      "pull_time": 24,
+      "damage": 12.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_slayer_crossbow": {
+      "pull_time": 24,
+      "damage": 10.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_soul_crossbow": {
+      "pull_time": 24,
+      "damage": 10.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_soul_hunter_crossbow": {
+      "pull_time": 24,
+      "damage": 10.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_spellbound_crossbow": {
+      "pull_time": 20,
+      "damage": 9.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_the_slicer": {
+      "pull_time": 24,
+      "damage": 9.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_veiled_crossbow": {
+      "pull_time": 24,
+      "damage": 14.0,
+      "velocity": 0.0
+    },
+    "mcdw:crossbow_voidcaller_crossbow": {
+      "pull_time": 24,
+      "damage": 11.0,
+      "velocity": 0.0
+    },
+    "spectrum:bedrock_bow": {
+      "pull_time": 20,
+      "damage": 12.0,
+      "velocity": 0.0
+    },
+    "spectrum:bedrock_crossbow": {
+      "pull_time": 24,
+      "damage": 16.0,
+      "velocity": 0.0
+    },
+    "spectrum:malachite_crossbow": {
+      "pull_time": 28,
+      "damage": 14.0,
+      "velocity": 0.0
+    },
+    "spectrum:glass_crest_crossbow": {
+      "pull_time": 28,
+      "damage": 14.0,
+      "velocity": 0.0
+    }
+  }
+}

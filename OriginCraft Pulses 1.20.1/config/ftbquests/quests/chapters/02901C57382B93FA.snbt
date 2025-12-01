@@ -1,0 +1,27 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "02901C57382B93FA"
+	group: "17F27AA84A0F1963"
+	icon: "fwaystones:pocket_wormhole"
+	id: "02901C57382B93FA"
+	order_index: 5
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["49363334E6795ED7"]
+		description: [
+			"&d作者：GRAINALCOHOL"
+			"&d版本：1.0"
+		]
+		hide: true
+		id: "0C1C241E28468E21"
+		tasks: [{
+			id: "7A2A5B047E9567CD"
+			title: "NULL"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+	title: "&d高深莫测的空间术法"
+}

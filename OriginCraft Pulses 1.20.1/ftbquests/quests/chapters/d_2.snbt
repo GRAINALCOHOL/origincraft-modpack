@@ -1,0 +1,341 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "d_2"
+	group: "17F27AA84A0F1963"
+	icon: {
+		Count: 1b
+		id: "arcanus:initiate_wand"
+		tag: {
+			arcanus: { }
+		}
+	}
+	id: "4377BD009FA8D0A9"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["49363334E6795ED7"]
+			description: [
+				"&bmana值&a在此即为法力值，每个玩家的&d法力上限&e是固定的&a，且在不满时会&d自动恢复&r"
+				""
+				"&a发动法术需要消耗&bmana值&a，一次性消耗的&bmana值&c过多&a会发生一些不好的事..."
+				""
+				"&a另外你可以通过&d法力瓶&a快速恢复&bmana值&a，在此之前你需要消耗&bmana值&a充能，以备不时之需"
+			]
+			hide: true
+			id: "543756784F990ACC"
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "mana系统"
+			tasks: [{
+				advancement: "arcanus:wand"
+				criterion: ""
+				id: "61B53CE15E27F293"
+				type: "advancement"
+			}]
+			title: "&d何为术法？"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["543756784F990ACC"]
+			description: [
+				"&a你需要获得先驱们遗留下来的术法知识，&e阅读它们&a能使你获得新生的活力，也就是新的&d“咒语”&r"
+				"&a拿上你的法杖，使用你&e已知的&d“咒语”&a，它们将在未来的冒险之路上带给你强大的力量！"
+				""
+				"&6关于术法知识的获取方式"
+				"&a你将从一些特别的书架中发现许多法术书&8（实际上一点也不）&r"
+				"&a阅读它们，你会顷刻领悟它们的本质，接下来你便可以运用它们了"
+				""
+				"&6但每一位法师都应该清楚，领悟并不代表能够得心应手地使用它们，&d这需要你的不断实践！"
+			]
+			hide: true
+			id: "66499C3ECD744AC9"
+			subtitle: "如何获得法术"
+			tasks: [{
+				id: "3163C4D8C3116C6A"
+				title: "&a何为知识？"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["543756784F990ACC"]
+			description: [
+				"&a非常简单"
+				""
+				"&a拿上你的法杖，结合你在这个世界上所学到的知识"
+				"&a将鼠标左&8L&a右&8R&a键结合起来"
+				""
+				"&a不同的结合将会触发不同的法术"
+				"&a其考验的不止是你在战场上&e随机应变&a的能力"
+				""
+				"&d赞美&a这种对于施术方式！他既&d实现了需要记忆吟唱内容的一般设定&a，又兼顾了&d游戏中并不困难的释放条件&a，甚至还能在一定程度上提升你的冒险体验，这简直是一件&d艺术品&a！"
+				""
+				"&a所以下次还填非常简单"
+			]
+			hide: true
+			id: "15C634C0459D1E59"
+			subtitle: "如何使用法术（咒语）"
+			tasks: [{
+				id: "4AA1BACFBF3543CF"
+				title: "&a何为力量？"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["543756784F990ACC"]
+			hide: true
+			id: "2DBC30B15AA0D5CA"
+			rewards: [{
+				id: "6C76893107ED7F25"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "13E1955ADFDED993"
+				item: {
+					Count: 1b
+					id: "arcanus:adept_wand"
+					tag: {
+						arcanus: { }
+					}
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2DBC30B15AA0D5CA"]
+			hide: true
+			id: "6B52A7637D9694CC"
+			rewards: [{
+				id: "2956A7435671B8BB"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "36481BF85C4CC07A"
+				item: {
+					Count: 1b
+					id: "arcanus:master_wand"
+					tag: {
+						arcanus: { }
+					}
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["543756784F990ACC"]
+			description: [
+				"这么经典，我都想看电影了"
+				""
+				"可惜你没办法在Minecraft里看电影"
+				""
+				"呃...你没办法，对吧？"
+			]
+			id: "47B6796C913B9F6D"
+			subtitle: "法师和飞弹？"
+			tasks: [{
+				id: "02173C04FB190433"
+				item: {
+					Count: 1b
+					id: "minecraft:written_book"
+					tag: {
+						author: "book.arcanus.16.author"
+						pages: ["{\"extra\":[{\"translate\":\"book.arcanus.casting_pattern\"},{\"text\":\"          L-L-L\"}],\"translate\":\"book.arcanus.magic_missile.description\"}"]
+						spell: "arcanus:magic_missile"
+						title: "book.arcanus.magic_missile.title"
+					}
+				}
+				type: "item"
+			}]
+			title: "&a最经典的组合"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["543756784F990ACC"]
+			description: [
+				"消耗一些mana将你直接传送会重生点"
+				"天呐，这简直太方便太好用了"
+				""
+				"你不会因为&bmana&r不够，导致传送后死在床上吧~"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "0B117EB379C9F9DF"
+			subtitle: "常回家看看"
+			tasks: [{
+				id: "73BD52EBE26D3A3A"
+				item: {
+					Count: 1b
+					id: "minecraft:written_book"
+					tag: {
+						author: "book.arcanus.04.author"
+						pages: ["{\"extra\":[{\"translate\":\"book.arcanus.casting_pattern\"},{\"text\":\"          R-L-R\"}],\"translate\":\"book.arcanus.dream_warp.description\"}"]
+						spell: "arcanus:dream_warp"
+						title: "book.arcanus.dream_warp.title"
+					}
+				}
+				type: "item"
+			}]
+			title: "&a看来你不再需要其他传送方式了"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["543756784F990ACC"]
+			description: [
+				"能够瞬间愈合伤口，即使是子弹穿堂也问题不大"
+				""
+				"另外即使您已经生命垂危，您也应该对&bmana值&r保持注意..."
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "229CC04B5292EF8E"
+			subtitle: "呜呜呜别似我电脑里"
+			tasks: [{
+				id: "330D7885DD2ED76D"
+				item: {
+					Count: 1b
+					id: "minecraft:written_book"
+					tag: {
+						author: "book.arcanus.11.author"
+						pages: ["{\"extra\":[{\"translate\":\"book.arcanus.casting_pattern\"},{\"text\":\"          R-L-L\"}],\"translate\":\"book.arcanus.heal.description\"}"]
+						spell: "arcanus:heal"
+						title: "book.arcanus.heal.title"
+					}
+				}
+				type: "item"
+			}]
+			title: "&a瞬间治疗，但是便携型"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["543756784F990ACC"]
+			description: ["&e是Herobrine"]
+			hide: true
+			id: "7B8CFA7F57373049"
+			subtitle: "墙的对面是什么呢..."
+			tasks: [{
+				id: "2D65065CFF612E39"
+				item: {
+					Count: 1b
+					id: "minecraft:written_book"
+					tag: {
+						author: "book.arcanus.19.author"
+						pages: ["{\"extra\":[{\"translate\":\"book.arcanus.casting_pattern\"},{\"text\":\"          R-R-L\"}],\"translate\":\"book.arcanus.arcane_barrier.description\"}"]
+						spell: "arcanus:arcane_barrier"
+						title: "book.arcanus.arcane_barrier.title"
+					}
+				}
+				type: "item"
+			}]
+			title: "&a又名：空气墙法术"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["543756784F990ACC"]
+			description: [
+				"“冲鸡波！”新人法师念错了咒语。她被自己的法术扔了出去，摔了一身泥巴"
+				""
+				"老法师把她从泥地里拎起来，看着她满身的污渍，啧啧嘴，说：“不行啊你！”"
+				""
+				"多年后，那位新人法师成为了这个法术的发明人"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "22EC70609148C722"
+			subtitle: "快点，再快点"
+			tasks: [{
+				id: "754A4BB6401709FE"
+				item: {
+					Count: 1b
+					id: "minecraft:written_book"
+					tag: {
+						author: "book.arcanus.02.author"
+						pages: ["{\"extra\":[{\"translate\":\"book.arcanus.casting_pattern\"},{\"text\":\"          R-R-R\"}],\"translate\":\"book.arcanus.lunge.description\"}"]
+						spell: "arcanus:lunge"
+						title: "book.arcanus.lunge.title"
+					}
+				}
+				type: "item"
+			}]
+			title: "&a又名：赶路法术"
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["543756784F990ACC"]
+			description: [
+				"“这是一个很实用的法术！”老法师敲了敲黑板：“深渊有多深，它的伤害就有多高！”"
+				""
+				"小法师一直记着这句话，把它当作压箱底的招式"
+				""
+				"很久以后，小法师才知道——这个法术的效果是击退"
+			]
+			hide: true
+			id: "38D87E7E1963B195"
+			subtitle: "起开"
+			tasks: [{
+				id: "125C2791DFF7CB91"
+				item: {
+					Count: 1b
+					id: "minecraft:written_book"
+					tag: {
+						author: "book.arcanus.11.author"
+						pages: ["{\"extra\":[{\"translate\":\"book.arcanus.casting_pattern\"},{\"text\":\"          L-R-L\"}],\"translate\":\"book.arcanus.telekinetic_shock.description\"}"]
+						spell: "arcanus:telekinetic_shock"
+						title: "book.arcanus.telekinetic_shock.title"
+					}
+				}
+				type: "item"
+			}]
+			title: "&a从我家里出去！"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["543756784F990ACC"]
+			description: [
+				"传说，这是那位&d巴瓦鲁大图书馆&r主的招牌法术，以极强的破坏力和无法躲避的超大范围闻名"
+				""
+				"在许多传说中，这个法术一天只能使用一次，连续使用则会因魔力透支吐血而亡"
+				""
+				"实际上，只是那位图书馆主身体不好而已。"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "73CBB46BBB6DE574"
+			tasks: [{
+				id: "0E67E4899872E9A3"
+				item: {
+					Count: 1b
+					id: "minecraft:written_book"
+					tag: {
+						author: "book.arcanus.12.author"
+						pages: ["{\"extra\":[{\"translate\":\"book.arcanus.casting_pattern\"},{\"text\":\"          L-L-R\"}],\"translate\":\"book.arcanus.solar_strike.description\"}"]
+						spell: "arcanus:solar_strike"
+						title: "book.arcanus.solar_strike.title"
+					}
+				}
+				type: "item"
+			}]
+			title: "&6杀死太阳"
+			x: 3.5d
+			y: 1.0d
+		}
+	]
+	title: "&d无限新奇的形式，不变的初心"
+}

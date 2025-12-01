@@ -1,0 +1,1021 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "d_2"
+	group: "17F27AA84A0F1963"
+	icon: "immersive_aircraft:biplane"
+	id: "5F1B8DF70D458041"
+	images: [
+		{
+			height: 1.0d
+			image: "immersive_aircraft:item/enhanced_propeller"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			height: 2.5d
+			image: "immersive_aircraft:item/sail"
+			rotation: 180.0d
+			width: 8.0d
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			height: 2.5d
+			image: "immersive_aircraft:item/sail"
+			rotation: 0.0d
+			width: 8.0d
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "immersive_aircraft:item/enhanced_propeller"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "immersive_aircraft:item/enhanced_propeller"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "immersive_aircraft:item/enhanced_propeller"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "immersive_aircraft:item/enhanced_propeller"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "immersive_aircraft:item/enhanced_propeller"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/copper_block"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/copper_block"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/copper_block"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -6.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -6.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -6.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -6.0d
+		}
+		{
+			height: 2.4d
+			image: "minecraft:block/copper_block"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			height: 0.8d
+			image: "immersive_aircraft:item/steel_boiler"
+			rotation: 0.0d
+			width: 0.8d
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/copper_block"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "immersive_aircraft:item/sturdy_pipes"
+			order: -4
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "immersive_aircraft:item/sturdy_pipes"
+			order: -4
+			rotation: 90.0d
+			width: 1.0d
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/spruce_trapdoor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			height: 1.0d
+			image: "postmortalparticles:textures/particle/spinningtotem7.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			image: "postmortalparticles:textures/particle/spinningtotem7.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			image: "postmortalparticles:textures/particle/spinningtotem7.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -7.0d
+		}
+		{
+			height: 1.0d
+			image: "postmortalparticles:textures/particle/spinningtotem7.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -7.0d
+		}
+		{
+			height: 1.0d
+			image: "postmortalparticles:textures/particle/spinningtotem7.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: -4.5d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&l&d沉浸式飞机&r增加了若干具有原版风格的飞行载具供玩家在旅行、物品运输、地图探索中使用，这些飞机不仅贴合 Minecraft 原版风格和细节，而且具有多样的功能且制造和驾驶并不复杂。"
+				""
+				"碰撞会使飞机的耐久值降低，表现为飞机变透明，下机右键飞机会可修复飞机，没耐久时飞机会变为掉落物&l&mman！&r&r"
+				""
+				"&d作者：carbon_trioxide"
+				"&d版本：1.0"
+			]
+			id: "305FE019BDE38029"
+			subtitle: "赶路神器"
+			tasks: [{
+				id: "7628B9C864947A50"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "immersive_aircraft:hull"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:engine"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:sail"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:propeller"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:boiler"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "沉浸式飞机"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["743EAA61386390C0"]
+			id: "5D1F4DFF85971E3F"
+			tasks: [{
+				id: "5ED6DE7219425094"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "immersive_aircraft:eco_engine"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:nether_engine"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:steel_boiler"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:industrial_gears"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:sturdy_pipes"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:gyroscope"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:hull_reinforcement"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:improved_landing_gear"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:enhanced_propeller"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "升级插件"
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["305FE019BDE38029"]
+			id: "743EAA61386390C0"
+			tasks: [{
+				id: "34D862CA3F647E23"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "immersive_aircraft:gyrodyne"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:biplane"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:quadrocopter"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:cargo_airship"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:airship"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:warship"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "飞行器"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["743EAA61386390C0"]
+			id: "18007E37E53E1D3B"
+			tasks: [{
+				id: "1D646E6EFF5AC78A"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "immersive_aircraft:telescope"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:heavy_crossbow"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:bomb_bay"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:rotary_cannon"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "武器插件"
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["743EAA61386390C0"]
+			hide_dependency_lines: true
+			id: "33621645C1AE0C53"
+			tasks: [{
+				id: "231BDF6FEE224962"
+				item: "immersive_aircraft:airship"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["33621645C1AE0C53"]
+			id: "33E7A9AF5C6FABEE"
+			tasks: [{
+				id: "56675E88793E94A1"
+				item: "immersive_aircraft:cargo_airship"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["33E7A9AF5C6FABEE"]
+			id: "1FF3B8600AF290D8"
+			tasks: [{
+				id: "48B325354ED88942"
+				item: "immersive_aircraft:warship"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["743EAA61386390C0"]
+			hide_dependency_lines: true
+			id: "298A45BBDF06C268"
+			tasks: [{
+				id: "1186EC48EDBB1D53"
+				item: "immersive_aircraft:quadrocopter"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["743EAA61386390C0"]
+			id: "340849B1D6E7A439"
+			tasks: [{
+				id: "327D6E4B9E0FF066"
+				item: "immersive_aircraft:biplane"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["743EAA61386390C0"]
+			id: "1B182A9D5B8FF0E0"
+			tasks: [{
+				id: "24A1E99CC0C40B18"
+				item: "immersive_aircraft:gyrodyne"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			id: "1D766729CE9F2ECE"
+			tasks: [{
+				id: "63D02DE255AF09E9"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "immersive_aircraft:enhanced_propeller"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:industrial_gears"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:sturdy_pipes"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.5d
+		}
+		{
+			id: "0C4CA357EF47DC1A"
+			tasks: [{
+				id: "048D46C16112A5F6"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "immersive_aircraft:nether_engine"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:steel_boiler"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:eco_engine"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			id: "26239E914C86CEDC"
+			tasks: [{
+				id: "5F0B5041BB707C4C"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "immersive_aircraft:gyroscope"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:hull_reinforcement"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:improved_landing_gear"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			id: "03774A941D246CA1"
+			tasks: [{
+				id: "37D6970E185492C2"
+				item: "immersive_aircraft:bomb_bay"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			id: "305E3E32498C157C"
+			tasks: [{
+				id: "0A873C9F5AD3DF78"
+				item: "immersive_aircraft:rotary_cannon"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			id: "042E35FCD2927F4A"
+			tasks: [{
+				id: "0C1AB219B566CAF3"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "immersive_aircraft:heavy_crossbow"
+							}
+							{
+								Count: 1b
+								id: "immersive_aircraft:telescope"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.5d
+		}
+	]
+	title: "&d\"I WILL TOUCH THE SKY\""
+}

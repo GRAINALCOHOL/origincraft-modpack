@@ -1,0 +1,24 @@
+{
+	"ModEnabled": true,
+	"ColourMode": "aromantic",
+	"ParticleSize": 1.0,
+	"MaxAge": 6,
+	"NoParticle": false,
+	"FirstColour": "#FFFFFFFF",
+	"SecondColour": "#FFFFFFFF",
+	"ThirdColour": "#FFFFFFFF",
+	"FourthColour": "#FFFFFFFF",
+	"FifthColour": "#FFFFFFFF",
+	"SixthColour": "#FFFFFFFF",
+	"ExplosiveEnhancement": true,
+	"ExplosiveEnhancementSettings": {
+		"BlastWave": true,
+		"Bubble": true,
+		"Fireball": true,
+		"Shockwave": true,
+		"Smoke": true,
+		"Spark": true,
+		"UnderwaterBlastWave": true,
+		"UnderwaterSpark": true
+	}
+}

@@ -1,0 +1,32 @@
+{
+	id: "6DE052D2F6CB36DB"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			type: "xp_levels"
+			weight: 1.1f
+			xp_levels: 2
+		}
+		{ count: 8, item: "minecraft:torch", weight: 2.0f }
+		{ count: 4, item: "spelunkery:glowstick", weight: 0.7f }
+		{ item: "bakery:croissant", random_bonus: 5 }
+		{
+			item: {
+				Count: 1
+				id: "minecraft:wooden_pickaxe"
+				tag: {
+					Damage: 56
+					RepairCost: 0
+					display: {
+						Name: "{\"text\":\"只有三点耐久很正常吧\"}"
+					}
+				}
+			}
+			weight: 1.7f
+		}
+		{ item: "portablehole:portable_hole", weight: 0.4f }
+		{ item: "relicex:tome", weight: 0.2f }
+	]
+	title: "新手礼包"
+}

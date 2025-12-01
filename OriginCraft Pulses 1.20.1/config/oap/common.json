@@ -1,0 +1,13 @@
+{
+  "power": {
+    "enableDamageTakenPowerFix": true
+  },
+  "enhanced": {
+    "grantPowerSoundEffect": true,
+    "grantPowerSoundEffectCooldown": 20,
+    "grantPowerVolume": 1.0,
+    "revokePowerSoundEffect": true,
+    "revokePowerSoundEffectCooldown": 20,
+    "revokePowerVolume": 1.0
+  }
+}

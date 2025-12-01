@@ -1,0 +1,563 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "voodoo"
+	group: "17F27AA84A0F1963"
+	icon: {
+		Count: 1b
+		id: "voodoo:voodoo_poppet"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "0ECFC4FCA5A8F05D"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["49363334E6795ED7"]
+			description: [
+				"&e使用&a一根针&e、&a一本书&e、&a一根线&e、&a一张兔子皮&e来合成&d&nVoodooManual&r&e，也就是其自带的教程手册，其内容已汉化，放心食用"
+				"&8机翻+润色，以及很久没维护了，其实看接下来我自己写的教程更好"
+				""
+				"&d作者：GRAINALCOHOL"
+				"&d版本：1.3"
+			]
+			hide: true
+			id: "71C56739B8544453"
+			tasks: [{
+				id: "0D4A6ACB3240BAB5"
+				title: "提示"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["71C56739B8544453"]
+			description: ["&e锋利的针&a可以刺破皮肤，释放&c血液&a，这是仪式中重要的内容"]
+			hide: true
+			id: "6823D0860A4054C1"
+			tasks: [{
+				id: "1EE303579039B48F"
+				item: "voodoo:needle"
+				type: "item"
+			}]
+			title: "锋利的针"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6823D0860A4054C1"]
+			description: [
+				"&e合成配方出现了问题，你无法通过工作台合成标记套件，因此提供一个模块提供合成帮助"
+				""
+				"&a你可以通过三种方式获得玩家的标记："
+				"&b其一：&e右键其他玩家&a以标记任何玩家"
+				"&b其二：&eSHIFT+右键空气&a以标记自己"
+				"&b其三：&e右键床&a标记最后睡过的玩家"
+			]
+			hide: true
+			icon: "voodoo:taglock_kit"
+			id: "5C874C1847C6F494"
+			rewards: [{
+				id: "538453C55F266FD1"
+				item: "voodoo:taglock_kit"
+				type: "item"
+			}]
+			subtitle: "有个小BUG"
+			tasks: [
+				{
+					id: "17432FE51BC09FE5"
+					item: "voodoo:needle"
+					type: "item"
+				}
+				{
+					id: "0F6D2C889A5BEAEA"
+					item: "minecraft:glass_bottle"
+					type: "item"
+				}
+			]
+			title: "绑定?诅咒?"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&d娃娃&a有很多，可惜玩家背包&e有限&a"
+				""
+				"&d娃娃架&a就是来解决这个问题的！"
+				""
+				"&d娃娃架&a会自动绑定放置它的人，放进&e相同绑定的娃娃&a再加以&e/forceload&a魔法，&d娃娃架&a就配置完成了"
+			]
+			hide: true
+			id: "1B257C7A699DA971"
+			rewards: [{
+				id: "49B88BD962D2855A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3962AD951331B0B4"
+				item: "voodoo:poppet_shelf"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5C874C1847C6F494"]
+			description: [
+				"&a非常&c可爱?&a的娃娃，人见&c人爱?&a"
+				""
+				"&a使用&6兔子的皮肉，棕黑的羊毛&a缝合而成"
+				""
+				"&a虽然没有任何作用，但这也足以使你&c从睡梦中惊醒无数次，睁开双眼却呆滞地望向深邃的黑暗..."
+				""
+				"&6注：&e每个特殊娃娃都有&d耐久度&e，当它们的耐久消耗殆尽，&c娃娃将不再起作用"
+			]
+			hide: true
+			id: "1A135B3A3F1044AE"
+			size: 1.5d
+			tasks: [{
+				id: "61992E211591F187"
+				item: "voodoo:blank_poppet"
+				type: "item"
+			}]
+			title: "基础款式"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&a如果你想&c操纵&a某个玩家，那么经典款式的&d巫毒娃娃&a可以帮到你，下文所提到的巫毒娃娃&6默认你已经绑定了一个目标&a"
+				""
+				"&e副手为空&a时，朝着一个方向&e右键&a使用&d娃娃&a，那么&d被绑定者&a将朝着&e同样的方向&a受到一股超自然的&e推力&a"
+				""
+				"&a或者你可以在&e副手&a放一根&d针&a，此时再使用&d娃娃&a，那么&d被绑定者&a将受到超自然的&e伤害&a"
+				""
+				"&a你也可以把&d娃娃&e丢进水里&a，这样&d被绑定者&a将慢慢&c失去&b氧气值&a，最终&c窒息而亡&a"
+				""
+				"&a甚至你可以把&d娃娃&e丢进岩浆&a，虽然&d娃娃&a也会&c被摧毁&a，但&d被绑定者&a也将受到&e大量伤害&a"
+				""
+				"&6注：&e如果被绑定者绑定了一个&d保护娃娃&e，那么当你对&d被绑定者&e使用&d娃娃&e时，&6&n行凶娃娃将被瞬间摧毁，并且什么都不会发生"
+			]
+			hide: true
+			id: "1C512F9DB509FD57"
+			rewards: [{
+				id: "0553155BD59C5CF6"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "hexagon"
+			subtitle: "经典款式"
+			tasks: [{
+				id: "5CAB8583D565FD17"
+				item: {
+					Count: 1b
+					id: "voodoo:voodoo_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&d操纵欲望"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&a在矿洞中工作却没带够食物是一件令人头疼的事..."
+				""
+				"&a有了&d饥饿保护娃娃&a的话，你便不用担心这件事了！"
+				""
+				"&a当绑定者的&e饥饿值&a下降到一定阈值，绑定者会&e自动变得饱腹&a"
+			]
+			hide: true
+			id: "423D87079658F4B6"
+			rewards: [{
+				id: "375F62025853A786"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "434B70B25AF00A5A"
+				item: {
+					Count: 1b
+					id: "voodoo:hunger_protection_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&b“我的梦想是成为一名潜水员！”"
+				""
+				"&a你是否这样想过？但奈何你不是一条鱼，你无法在水下进行呼吸..."
+				""
+				"&a现在你有&d水下保护娃娃&a了！不用再担心这个问题"
+				""
+				"&a当绑定者的&b氧气值&a下降到一定阈值，绑定者的&b氧气会被重新补满&a"
+			]
+			hide: true
+			id: "75554DC1115285AE"
+			rewards: [{
+				id: "06320B0120CE8376"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5FB6C8A98B8C54F9"
+				item: {
+					Count: 1b
+					id: "voodoo:water_protection_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&e据胡编乱造的统计，每年都会有100万玩家死于掉入岩浆"
+				""
+				"&a不过你现在有了&d火焰保护娃娃&a，这个问题也迎刃而解了"
+				""
+				"&a当绑定者受到&c火焰伤害&a，会获得一段时间的&d抗火效果&a，这会帮助绑定者&e逃离危险的火海&a"
+			]
+			hide: true
+			id: "28CEB3875C076766"
+			rewards: [{
+				id: "1E0E0C1B15DA53AA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "6CC5B2A1D4A2A7E6"
+				item: {
+					Count: 1b
+					id: "voodoo:fire_protection_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&b在没人知道的地方...骷髅们进行着秘密的训练...似乎等待有朝一日，骷髅们能轻而易举地将你用弓箭钉在墙壁上"
+				""
+				"&a没错，当你有了&d弹射物保护娃娃&a，这件事也不用担心了"
+				""
+				"&a当绑定者受到任何&e弹射物伤害&a，娃娃会&e消耗耐久&a替你挡下伤害"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "0F073E412CD6E988"
+			rewards: [{
+				id: "4413EF7F0CF73450"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "45899C1809CAF6A2"
+				item: {
+					Count: 1b
+					id: "voodoo:projectile_protection_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&b当你从高空坠落，很容易造成骨折等严重伤害"
+				""
+				"&a当你拥有了&d坠落保护娃娃&a，这个问题也就不成问题了"
+				""
+				"&a当绑定者受到&e摔落伤害&a，娃娃会&e消耗耐久&a替你挡下伤害"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "0382C73A63275678"
+			rewards: [{
+				id: "6E36314F01DD366A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "53448F7FDC2DE5C8"
+				item: {
+					Count: 1b
+					id: "voodoo:fall_protection_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&b在战斗中被附上一些负面效果很令人无语..."
+				""
+				"&a不过！当你有了&d药水保护娃娃&a，事情可就不一样了"
+				""
+				"&d药水保护娃娃&a会&e消耗耐久&a，将绑定者身上的&d负面效果（除了凋零）&a消除"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "0AE6BF648608041D"
+			rewards: [{
+				id: "05569D2F72D7FE8D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "47511FA20305A3D7"
+				item: {
+					Count: 1b
+					id: "voodoo:potion_protection_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&d爆炸保护娃娃&a可不在乎你受到了什么&e爆炸伤害&a"
+				""
+				"&a反正只要是&e爆炸伤害&a，它都能帮你&e免除&a"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "4D869893D0462D66"
+			rewards: [{
+				id: "7E749930E9E48DCB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "10926B7D6953C6AA"
+				item: {
+					Count: 1b
+					id: "voodoo:explosion_protection_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&d药水保护娃娃&e真没石粒&a，连凋零效果都解除不了"
+				""
+				"&a还是得请出&d凋零保护娃娃&a，&e专业对口&a"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "7BFAD3E656A0CD2B"
+			rewards: [{
+				id: "33FE6E77C9C520CF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "284CA5060C8C68EE"
+				item: {
+					Count: 1b
+					id: "voodoo:wither_protection_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&a或许你有很多&d保护娃娃&a，但它们都可能会在关键时刻掉链子--&c死亡&a"
+				""
+				"&a但现在不一样了，&d死亡保护娃娃&a就像&e不死图腾&a那样可以&e保你不死&a，甚至还能给予你&e金苹果的力量&a"
+				"&8除了掉入虚空"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "42088D3EC7F12E17"
+			rewards: [{
+				id: "66C7B4BB3AC04AF8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "63752CFB2194A159"
+				item: {
+					Count: 1b
+					id: "voodoo:death_protection_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&d死亡保护娃娃&e真没石粒&a，一旦你掉进&c虚空&a，一切可都就无法挽回了"
+				""
+				"&a还是得请出&d虚空保护娃娃&a，&e专业对口&a，当你即将死在&c虚空&a，你会立刻被传送至陆地"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "077171A9B1AF934B"
+			rewards: [{
+				id: "34544C01637CE477"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0C248C18E21BC71F"
+				item: "voodoo:void_protection_poppet"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&a当你绑定&d吸血娃娃&a到一个&e其他玩家&a身上，那么...&d他的血就是你的血了&a"
+				""
+				"&a你可以&e右键&a抽取&d被绑定者&a的生命值来恢复你的生命值，直到&d被绑定者&a处于&d濒死状态&a"
+				""
+				"&a没错，抽取&d被绑定者&a的生命值&c不会导致死亡&a，&e多有乐趣~"
+				""
+				"&6注：&e如果被绑定者绑定了一个&d保护娃娃&e，那么当你对&d被绑定者&e使用&d娃娃&e时，&6&n行凶娃娃将被瞬间摧毁，并且什么都不会发生"
+			]
+			hide: true
+			id: "27DC5ECA9DC1EAE5"
+			rewards: [{
+				id: "351D37931797E587"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2B18E5662CBC06A0"
+				item: {
+					Count: 1b
+					id: "voodoo:vampiric_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 13.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&a反弹娃娃可以使&c你的对手&a体验到&e杀敌一千，自损八百&a的感受"
+				""
+				"&a当&d绑定者&a被攻击，&d娃娃&a会&e消耗耐久&a，&e将伤害原封不动地还给攻击者"
+				""
+				"&6注：&e如果被绑定者绑定了一个&d保护娃娃&e，那么当你对&d被绑定者&e使用&d娃娃&e时，&6&n行凶娃娃将被瞬间摧毁，并且什么都不会发生"
+			]
+			hide: true
+			id: "04F364BB240A5A44"
+			rewards: [{
+				id: "6A3D217BDB2F6862"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3812E268CE868ACB"
+				item: {
+					Count: 1b
+					id: "voodoo:reflector_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 13.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1A135B3A3F1044AE"]
+			description: [
+				"&e&l出门在外一定要保护好自己的隐私和人身安全，以防有心之人对你图谋不轨"
+				""
+				"&a反击那些想用&d娃娃&c操纵你&a的坏人，&6最好的方法便是摧毁它们的&d娃娃&a"
+				""
+				"如果你绑定了一个&d保护娃娃&a，那么&d保护娃娃&a将与那些对你使用的&d娃娃&c同归于尽&a，&6&n你的保护娃娃和行凶娃娃都将被瞬间摧毁，此外什么都不会发生"
+			]
+			hide: true
+			id: "0CC3F3260165815A"
+			rewards: [{
+				id: "1D69B68B776AF55D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4AB904943D027A2F"
+				item: {
+					Count: 1b
+					id: "voodoo:voodoo_protection_poppet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 13.0d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Voodoo"]
+	title: "&d令人恐惧的巫术"
+}

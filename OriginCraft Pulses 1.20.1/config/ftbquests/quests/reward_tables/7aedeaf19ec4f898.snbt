@@ -1,0 +1,22 @@
+{
+	id: "7AEDEAF19EC4F898"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{ count: 8, item: "minecraft:iron_ingot", weight: 2.2f }
+		{ item: "minecraft:golden_carrot", weight: 1.5f }
+		{ item: "fwaystones:abyss_watcher", weight: 1.35f }
+		{ item: "beachparty:honey_cocktail", weight: 1.35f }
+		{ count: 4, item: "spectrum:pure_coal", weight: 1.2f }
+		{ item: "additionaladditions:chicken_nugget" }
+		{ item: "victus:blank_heart_aspect", weight: 0.9f }
+		{
+			type: "xp"
+			weight: 1.11f
+			xp: 100
+		}
+		{ count: 2, item: "things:gleaming_powder", weight: 0.7f }
+		{ item: "minecraft:netherite_scrap", weight: 0.1f }
+	]
+	title: "普通奖励"
+}

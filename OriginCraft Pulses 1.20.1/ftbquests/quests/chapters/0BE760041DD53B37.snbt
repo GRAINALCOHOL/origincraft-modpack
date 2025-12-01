@@ -1,0 +1,27 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0BE760041DD53B37"
+	group: "17F27AA84A0F1963"
+	icon: "icarus:flandres_wings"
+	id: "0BE760041DD53B37"
+	order_index: 12
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["49363334E6795ED7"]
+		description: [
+			"&d作者：GRAINALCOHOL"
+			"&d版本：1.0"
+		]
+		hide: true
+		id: "511721A33A4BE191"
+		tasks: [{
+			id: "2C37276E72FC161A"
+			title: "NULL"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+	title: "伊卡洛斯"
+}

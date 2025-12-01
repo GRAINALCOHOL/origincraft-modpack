@@ -1,0 +1,2025 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1CCB337E54941AD5"
+	group: ""
+	icon: "minecraft:brewing_stand"
+	id: "1CCB337E54941AD5"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["10262369FB19FB74"]
+			description: [
+				"在一个宁静的，&e稻米&r香味的午后。&a药剂师&r坐在爬满&a爬山虎&r的石砖墙下，她盯着&1药瓶&r中翻滚沸腾的&b气泡&r，心中升起一股无与伦比的满足感。"
+				""
+				"她轻咬了一口刚出炉的&6司康饼&r，对身前的友人说："
+				""
+				"“炼药没有那么神秘，它只是一个又一个闲适的午后。”"
+				""
+				"&d作者：GRAINALCOHOL、tianhao"
+				"&d版本：1.4"
+			]
+			hide: true
+			id: "1E3018175A523BA9"
+			rewards: [{
+				id: "67DEDE22B76C8A5A"
+				type: "xp"
+				xp: 45
+			}]
+			shape: "rsquare"
+			subtitle: "&a医者&r的济世壶，&5女巫&r的杀人技， &6瘾君子&r的命根......只在&4你&r一念间。"
+			tasks: [{
+				id: "55CAB7F391B0A507"
+				item: "minecraft:brewing_stand"
+				title: "&e酿造台"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E3018175A523BA9"]
+			description: ["“确实便宜，但你都学炼药了，还会缺这点？”"]
+			hide_dependency_lines: true
+			id: "7C10BBF8011873A8"
+			tasks: [{
+				id: "4CB22D9C1A259ED0"
+				item: "meadow:wooden_cauldron"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1E3018175A523BA9"]
+			hide_dependency_lines: true
+			id: "6AB3C446331E4423"
+			tasks: [{
+				id: "253FAF735D7C363F"
+				item: "minecraft:glass_bottle"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6AB3C446331E4423"
+				"02CB516A097D9EC5"
+				"6C25C70FFA350042"
+			]
+			description: ["“看，这个就叫专业。”"]
+			id: "4327ACDFCD47F400"
+			subtitle: "细玻璃瓶"
+			tasks: [{
+				id: "63953C6E734F15FA"
+				item: "extraalchemy:empty_vial"
+				type: "item"
+			}]
+			title: "&d试管型"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7C10BBF8011873A8"
+				"02CB516A097D9EC5"
+			]
+			description: ["“买贵一点的，别问我为什么。”"]
+			id: "021DB635A9A73511"
+			tasks: [{
+				id: "4ACB1B5BB401B569"
+				item: "minecraft:cauldron"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"021DB635A9A73511"
+				"74D297FE3B04BF1C"
+				"4F90BF9860D6DA54"
+			]
+			description: ["它原本是期末考试的奖励，直到院长看到那位来自西部的学生为它花了比车票还贵的托运费。"]
+			id: "3955F66C501B5351"
+			tasks: [{
+				id: "3494208AFF146EBC"
+				item: "davespotioneering:reinforced_cauldron"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"02CB516A097D9EC5"
+				"4F90BF9860D6DA54"
+			]
+			description: ["它常常被当作奖励，派发给那些在考试中取得优异成绩的学子。"]
+			id: "74D297FE3B04BF1C"
+			tasks: [{
+				id: "1B9F087C43B9CF84"
+				item: "davespotioneering:compound_brewing_stand"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["67EE12BE864A587B"]
+			description: [
+				"”&e燃料&r？“ 你面前的男人笑了笑，说："
+				"“对，确实只是&4燃料&r。”"
+			]
+			id: "69339910F442BBD3"
+			subtitle: "烈焰粉"
+			tasks: [{
+				id: "59DCD730FDCB6353"
+				item: "minecraft:blaze_powder"
+				type: "item"
+			}]
+			title: "&a驱动燃料"
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["67EE12BE864A587B"]
+			description: ["&6”别再以讹传讹了！我们猪灵不吃这个！“"]
+			id: "7206316CC4CD5676"
+			subtitle: "下界疣"
+			tasks: [{
+				id: "2A9897FE6106E15A"
+				item: "minecraft:nether_wart"
+				type: "item"
+			}]
+			title: "&a粗制的药水"
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"363E4BBEED144248"
+				"4E4CA72F75231AA3"
+			]
+			description: ["&4通常&r是用&7野生蜘蛛&r的眼睛制成的。"]
+			hide: true
+			hide_dependent_lines: true
+			id: "2E7B4D3090CEDA8A"
+			subtitle: "发酵蜘蛛眼"
+			tasks: [{
+				id: "0373032E3C3ABA17"
+				item: "minecraft:fermented_spider_eye"
+				type: "item"
+			}]
+			title: "&d腐化"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"363E4BBEED144248"
+				"4F90BF9860D6DA54"
+			]
+			description: ["“不会爆炸的，放轻松。”"]
+			hide_dependent_lines: true
+			id: "3C96FE2DAC3ABAEB"
+			subtitle: "红石粉"
+			tasks: [{
+				id: "7BF9E8131A7A3089"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			title: "&c延时"
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"363E4BBEED144248"
+				"4F90BF9860D6DA54"
+			]
+			description: ["“它变得更亮了！”"]
+			hide_dependent_lines: true
+			id: "0A1F0376AD435D20"
+			subtitle: "萤石粉"
+			tasks: [{
+				id: "102F2FBC726A0E38"
+				item: "minecraft:glowstone_dust"
+				type: "item"
+			}]
+			title: "&e进阶"
+			x: -4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1E3018175A523BA9"]
+			hide: true
+			hide_dependency_lines: true
+			id: "02CB516A097D9EC5"
+			shape: "hexagon"
+			subtitle: "准备内容；请详阅"
+			tasks: [{
+				id: "72928844413E51BC"
+				title: "&d远足"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1E3018175A523BA9"]
+			hide: true
+			hide_dependency_lines: true
+			id: "67EE12BE864A587B"
+			shape: "hexagon"
+			subtitle: "准备内容；请详阅"
+			tasks: [{
+				id: "4729F95ED0429D35"
+				title: "&d燃料&r与&d基底"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1E3018175A523BA9"
+				"69339910F442BBD3"
+				"7206316CC4CD5676"
+				"7C10BBF8011873A8"
+				"6AB3C446331E4423"
+			]
+			description: ["“欢迎来到魔药系，同学们。”"]
+			hide: true
+			hide_dependency_lines: true
+			id: "59B5390D8FD44B10"
+			shape: "hexagon"
+			subtitle: "阶段：简单原料"
+			tasks: [{
+				id: "25DD719D67A993D4"
+				title: "&d启程"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59B5390D8FD44B10"]
+			description: ["“甜吗？那是你炼砸了！”"]
+			id: "3EE11697775D163E"
+			subtitle: "简单原料Ⅲ"
+			tasks: [{
+				id: "0B76DDAC8EE2E951"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:swiftness"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r糖"
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["59B5390D8FD44B10"]
+			description: ["“不会中毒的，放心喝”"]
+			id: "307EA66BFA826856"
+			subtitle: "简单原料Ⅰ"
+			tasks: [{
+				id: "0D0405536921FD6B"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:water_breathing"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r河豚"
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"307EA66BFA826856"
+				"3EE11697775D163E"
+				"19D92661ECD98230"
+			]
+			description: ["“这是药材，拿来红烧的是另外的品种。”"]
+			id: "1AF9FCD639F45863"
+			subtitle: "阶段：高级原料Ⅱ"
+			tasks: [{
+				id: "6E12588AC8BD3C85"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:leaping"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d升格：&e猎杀"
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["59B5390D8FD44B10"]
+			description: ["“不太好喝？你以为你在喝什么？”"]
+			id: "19D92661ECD98230"
+			subtitle: "简单原料Ⅱ"
+			tasks: [{
+				id: "3196E7B5312D3001"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:magnetism"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r铁锭"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E3018175A523BA9"]
+			description: ["&e进阶&r和&c延时&r，你只能选一个"]
+			hide: true
+			hide_dependency_lines: true
+			id: "363E4BBEED144248"
+			rewards: [{
+				auto: "enabled"
+				command: "/title @s actionbar \"您已领悟改性剂\""
+				icon: "minecraft:command_block"
+				id: "6CED03684041C414"
+				player_command: true
+				title: "提示消息（自动领取）"
+				type: "command"
+			}]
+			shape: "hexagon"
+			subtitle: "进阶内容；请详阅"
+			tasks: [{
+				id: "1FD4973B8905C03C"
+				title: "&d改性剂"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1AF9FCD639F45863"]
+			description: ["”别等了，不会凉的。“"]
+			id: "5F1DD1FD67CA3FC8"
+			tasks: [{
+				id: "47F5BD88A47E7983"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:fire_resistance"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r岩浆膏"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1AF9FCD639F45863"]
+			description: ["”跳的地方别选太高，药效没那么长。“"]
+			id: "6F5992B5345AFF51"
+			tasks: [{
+				id: "69DF0F05C273D93E"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:slow_falling"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r幻翼膜"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1AF9FCD639F45863"]
+			description: ["”幻觉？感到悲伤？那是副作用。“"]
+			id: "2E708B68B1A8B0EB"
+			tasks: [{
+				id: "5BEE0F863032BC49"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:regeneration"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r恶魂之泪"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7E9EA44C2B226953"
+				"3FADB84A5013A5AB"
+			]
+			dependency_requirement: "one_completed"
+			description: [""]
+			hide: true
+			hide_dependent_lines: true
+			hide_text_until_complete: true
+			icon: "minecraft:brewing_stand"
+			id: "4F90BF9860D6DA54"
+			subtitle: "“恭喜你，可以找个班上了。”"
+			tasks: [{
+				id: "5C026C80EE11167A"
+				title: "请查看左侧介绍"
+				type: "checkmark"
+			}]
+			title: "&d升格：&e顿悟"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"307EA66BFA826856"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "187B4FCDF6FE9252"
+			tasks: [{
+				id: "31F6D3AE9DF7C4D7"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_water_breathing"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r水肺"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"19D92661ECD98230"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "451DF2C371B81471"
+			tasks: [{
+				id: "09D6FD81BE5A9ACB"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:magnetism_long"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r磁性"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3EE11697775D163E"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "63A812E7A668D7ED"
+			tasks: [{
+				id: "17CC59B4101146E2"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_swiftness"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r迅捷"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1E3018175A523BA9"
+				"2677741BAEC27102"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "6C25C70FFA350042"
+			shape: "hexagon"
+			subtitle: "进阶内容；请详阅"
+			tasks: [{
+				id: "3B3829D149D1B413"
+				title: "&d改型剂"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7311DB1349A74936"]
+			icon: {
+				Count: 1b
+				id: "minecraft:splash_potion"
+				tag: {
+					Potion: "minecraft:water"
+				}
+			}
+			id: "4F4E0FA08593795F"
+			subtitle: "“轻拿轻放！”"
+			tasks: [{
+				id: "6FFDAAE246228AAD"
+				type: "checkmark"
+			}]
+			title: "喷溅型"
+			x: -5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6C25C70FFA350042"]
+			description: ["“额...这个确实会爆炸。”"]
+			id: "7311DB1349A74936"
+			subtitle: "火药"
+			tasks: [{
+				id: "42F800CFFE0B5EE1"
+				item: "minecraft:gunpowder"
+				type: "item"
+			}]
+			title: "&e喷溅型"
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6C25C70FFA350042"]
+			description: ["“这玩意很贵的！拿稳点！”"]
+			id: "7376A2B38B666074"
+			subtitle: "龙息"
+			tasks: [{
+				id: "753BB5C49B5BD4FF"
+				item: "minecraft:dragon_breath"
+				type: "item"
+			}]
+			title: "&e滞留型"
+			x: -4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7376A2B38B666074"]
+			icon: {
+				Count: 1b
+				id: "minecraft:lingering_potion"
+				tag: {
+					Potion: "minecraft:water"
+				}
+			}
+			id: "63B336F6C516D7B4"
+			subtitle: "“别你动！我来拿！”"
+			tasks: [{
+				id: "536FDD5222C8608C"
+				type: "checkmark"
+			}]
+			title: "滞留型"
+			x: -5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"19D92661ECD98230"
+				"307EA66BFA826856"
+				"3EE11697775D163E"
+			]
+			description: ["“把炼药材料吃了的，扣十分！”"]
+			id: "4BEC6764CB22DF1A"
+			subtitle: "阶段：高级原料Ⅰ"
+			tasks: [{
+				id: "40BE357F5F0DECB6"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:night_vision"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d升格：&e卓越"
+			x: 7.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4BEC6764CB22DF1A"]
+			description: ["”我说过炼药材料不能吃吧？“"]
+			id: "50E6DC6E8B22097C"
+			tasks: [{
+				id: "56E2C26703B0C75E"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:healing"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r金西瓜"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2FB7E18A097EE800"
+				"50E6DC6E8B22097C"
+				"0D82442396194352"
+			]
+			description: ["“划重点？你没上过课吗？“"]
+			id: "3FADB84A5013A5AB"
+			subtitle: "阶段突破：其一"
+			tasks: [{
+				id: "54CAB922A50590B9"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:turtle_master"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d归纳：&e其一"
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4BEC6764CB22DF1A"]
+			description: ["\"福灵剂?只是心理安慰罢了。“"]
+			id: "2FB7E18A097EE800"
+			tasks: [{
+				id: "0B403B94680D6596"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:luck"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r蜂蜜水晶"
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"5F1DD1FD67CA3FC8"
+				"6F5992B5345AFF51"
+				"2E708B68B1A8B0EB"
+			]
+			description: ["”翻开《魔药学原理》三百零二页,关于有效成分的第三段...\""]
+			id: "7E9EA44C2B226953"
+			subtitle: "阶段突破：其二"
+			tasks: [{
+				id: "19BB1103FB1BA15E"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:returning"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d归纳：&e其二"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2677741BAEC27102"]
+			description: ["”别弄到身上——只是提醒。“"]
+			id: "7D1AF5E9ECA798A2"
+			tasks: [{
+				id: "6FCBC3DCAB50D0F2"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "victus:heartbleed"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r发光地衣"
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2677741BAEC27102"]
+			description: ["”你没弄错，没感觉是正常的。“"]
+			id: "31C6466FEC2E1DF4"
+			tasks: [{
+				id: "1946949BCBEA8480"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "victus:resurgence"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r岩浆膏"
+			x: 15.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4F90BF9860D6DA54"]
+			id: "2677741BAEC27102"
+			rewards: [{
+				auto: "enabled"
+				command: "/title @s actionbar \"您已领悟改型剂\""
+				icon: "minecraft:command_block"
+				id: "77113C19884478CD"
+				player_command: true
+				title: "提示消息（自动领取）"
+				type: "command"
+			}]
+			subtitle: "“考研？你认真的？”"
+			tasks: [{
+				id: "685468A7E4AF602F"
+				title: "改性剂：&d世界之外"
+				type: "checkmark"
+			}]
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2677741BAEC27102"]
+			description: ["\"就和金苹果本身一样魔幻，不是吗？"]
+			id: "30A80DD91D9269FA"
+			tasks: [{
+				id: "13F578706506B0E2"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:pacifism"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r金苹果"
+			x: 15.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2677741BAEC27102"]
+			description: ["“在水温到达70度时...你应该都会吧?"]
+			id: "290825511F159338"
+			tasks: [{
+				id: "65B82DFD1F37EDFA"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "additionaladditions:haste_potion"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r紫水晶碎片"
+			x: 15.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2677741BAEC27102"]
+			description: ["\"伊内丝？我不知道你在说什么。”"]
+			id: "136048B4D532ECB7"
+			tasks: [{
+				id: "4E1E40AB356AC8C0"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "deeperdarker:sculk_affinity"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r灵魂尘埃"
+			x: 15.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4BEC6764CB22DF1A"]
+			description: ["”难喝？不然呢？“"]
+			id: "0D82442396194352"
+			tasks: [{
+				id: "513436A33A561C60"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:crumbling"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d交叉：&r泥土"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"44BB8E96245C7308"
+				"43259C52BBB96A63"
+			]
+			dependency_requirement: "one_completed"
+			description: ["“我已经没有什么能教你的了，辛格。”"]
+			hide_dependent_lines: true
+			id: "79EC137D2C8CA50C"
+			rewards: [
+				{
+					id: "50C4C15EA3F7A446"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "145A586FB9C893A2"
+					item: "relicex:tome"
+					type: "item"
+				}
+				{
+					id: "777D3270FC3E69C6"
+					item: "bakery:chocolate_jam"
+					type: "item"
+				}
+			]
+			subtitle: "阶段：特殊配方"
+			tasks: [{
+				id: "492A9595DA0BD876"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:weakness"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d升格：&e返璞"
+			x: 24.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"290825511F159338"
+				"30A80DD91D9269FA"
+				"7D1AF5E9ECA798A2"
+				"31C6466FEC2E1DF4"
+				"136048B4D532ECB7"
+			]
+			dependency_requirement: "one_completed"
+			description: ["“上考场别紧张，虽然你已经不会手抖放错量了。”"]
+			hide_dependent_lines: true
+			id: "4E4CA72F75231AA3"
+			subtitle: "阶段：改性剂Ⅱ"
+			tasks: [{
+				id: "681181F00657F56F"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:invisibility"
+					}
+				}
+				type: "item"
+			}]
+			title: "&d升格：&e反相"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E7B4D3090CEDA8A"]
+			description: ["“工具书？你写一本还差不多。”"]
+			id: "43259C52BBB96A63"
+			tasks: [{
+				id: "1863C47E46650A65"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:slowness"
+					}
+				}
+				type: "item"
+			}]
+			x: 20.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2E7B4D3090CEDA8A"]
+			description: ["“这本教材看看就好，你用不上。”"]
+			id: "44BB8E96245C7308"
+			tasks: [{
+				id: "50DD55017C8F5E1C"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:harming"
+					}
+				}
+				type: "item"
+			}]
+			x: 20.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["79EC137D2C8CA50C"]
+			id: "098152D9954520DA"
+			tasks: [{
+				id: "66BB9640AA0F51F8"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_weakness"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r虚弱"
+			x: 24.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"7206316CC4CD5676"
+				"79EC137D2C8CA50C"
+			]
+			description: ["&e产量&r确实不低，但&4价格&r完全降不下去。"]
+			hide_dependent_lines: true
+			icon: "minecraft:glowstone_dust"
+			id: "1EAC3829583284C1"
+			subtitle: "萤石粉"
+			tasks: [{
+				id: "022F0B7C314AF94E"
+				title: "已知晓"
+				type: "checkmark"
+			}]
+			title: "&a浓稠的药水"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"7206316CC4CD5676"
+				"79EC137D2C8CA50C"
+			]
+			description: ["&4红石&r通常被埋在&7极深&r的地方，这也能解释为什么它的红如此&4渗人&r。"]
+			hide_dependent_lines: true
+			icon: "minecraft:redstone"
+			id: "3C854482243D820D"
+			subtitle: "红石粉、烈焰粉、糖等"
+			tasks: [{
+				id: "16D4B8DEF31E7695"
+				title: "已知晓"
+				type: "checkmark"
+			}]
+			title: "&a平凡的药水"
+			x: -1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3C854482243D820D"]
+			id: "1D83134FC5508E17"
+			tasks: [{
+				id: "103B8ABBD3478715"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:recall"
+					}
+				}
+				type: "item"
+			}]
+			x: 25.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1EAC3829583284C1"]
+			id: "64445C3871EA49E3"
+			tasks: [{
+				id: "705605F5BFDF7888"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:learning"
+					}
+				}
+				type: "item"
+			}]
+			x: 25.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1EAC3829583284C1"]
+			id: "5F0D65EA3026AC2D"
+			tasks: [{
+				id: "3F2B79A0CA81B407"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:gravity"
+					}
+				}
+				type: "item"
+			}]
+			x: 26.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3C854482243D820D"]
+			id: "53CBB1D3E68C9D01"
+			tasks: [{
+				id: "19967638ED9E8A40"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:combustion"
+					}
+				}
+				type: "item"
+			}]
+			x: 27.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3C854482243D820D"]
+			id: "383EE3F26187D178"
+			tasks: [{
+				id: "18C3E9AF0E917EC9"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:detection"
+					}
+				}
+				type: "item"
+			}]
+			x: 26.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"0D82442396194352"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "30394968F2BB6ADA"
+			tasks: [{
+				id: "3DA9B7A168B59D81"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:crumbling_long"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r地噬"
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3C96FE2DAC3ABAEB"]
+			description: ["获得效果的一瞬间就会产生药效，不会被时间因素影响"]
+			hide_dependency_lines: true
+			id: "35E0B6E12E882D86"
+			shape: "circle"
+			subtitle: "无法延时的药水"
+			tasks: [{
+				id: "29C1D8F6E39D4A3E"
+				title: "&e知识：&r即时生效型效果"
+				type: "checkmark"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5F1DD1FD67CA3FC8"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "5C7B21A1AB080EE3"
+			tasks: [{
+				id: "4B2D0382F4A84865"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_fire_resistance"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r抗火"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2E708B68B1A8B0EB"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "219840EEF0FBBD0A"
+			tasks: [{
+				id: "5ABE46FE9D304359"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_regeneration"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r再生"
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6F5992B5345AFF51"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "55C8EDE0ACD3C6E2"
+			tasks: [{
+				id: "7C73C29A3C4BB958"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_slow_falling"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r缓降"
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0A1F0376AD435D20"]
+			description: ["酿造并非大鱼吃小鱼，不是所有药水都可以进阶"]
+			hide_dependency_lines: true
+			id: "33E684838EB6FB3B"
+			shape: "circle"
+			subtitle: "无法进阶的药水"
+			tasks: [{
+				id: "4CF77E1F76F0C7C9"
+				title: "&e知识：&r功能型效果"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2677741BAEC27102"]
+			description: [
+				"一些药水的配方显然并不正常，虽然无法用一般的理论解释，但它们向来会正常工作"
+				""
+				"配方的发现并非有多么困难，也并非多么神秘，许多伟大作品的诞生 似乎只是触碰到了映在咖啡杯中的一缕灵光"
+				""
+				"它总是等待着各位去发现，也绝不缺乏有远大抱负之人"
+			]
+			hide_dependency_lines: true
+			id: "3F6CF2F4074DF3C1"
+			shape: "circle"
+			subtitle: "？？？？？"
+			tasks: [{
+				id: "43BDA1F544DDFA89"
+				title: "&e知识：&d“世界之外”"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"43259C52BBB96A63"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "38FC526EBC5FFDD5"
+			tasks: [{
+				id: "30E35115FE82F0D6"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_slowness"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r迟缓"
+			x: 21.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"290825511F159338"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "69E1ABBC436D2B0B"
+			tasks: [{
+				id: "739BC77C55288367"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "additionaladditions:long_haste_potion"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r急迫"
+			x: 16.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"30A80DD91D9269FA"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "350AE2EE68C6CEF8"
+			tasks: [{
+				id: "5A5E154E947B4EAC"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:pacifism_long"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r和平"
+			x: 16.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"31C6466FEC2E1DF4"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "3AD5E973E3840FE9"
+			tasks: [{
+				id: "5D9A1E4C8410C435"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "victus:long_resurgence"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r能量"
+			x: 16.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"136048B4D532ECB7"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "106CB7C0177E91B6"
+			tasks: [{
+				id: "12DDBC0AA1FEC2DD"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "deeperdarker:long_sculk_affinity"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r隐匿"
+			x: 16.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3FADB84A5013A5AB"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "14A5CFE99216C661"
+			tasks: [{
+				id: "318DB65BDC571449"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_turtle_master"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r神龟"
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"4BEC6764CB22DF1A"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "21DBC843D34F34F2"
+			tasks: [{
+				id: "599A916DE72056D8"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_night_vision"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r夜视"
+			x: 7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"1AF9FCD639F45863"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "1378F94D09FE91A6"
+			tasks: [{
+				id: "31315E5DC6C3E5B8"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_leaping"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r跳跃"
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1E3018175A523BA9"]
+			description: [
+				"这里不会给讲什么“酿造台的意义” “酿造台的影响”，这些没有用"
+				""
+				"你只需要知道：想要酿造台开始工作，你需要为它提供燃料&8（烈焰粉）&r，至于为什么…这些会在一次次的实践中体现"
+				""
+				"酿造台会使你放入的原料在水瓶中发生一些神秘的反应，最终会产生不同的药效"
+				""
+				"至于如何组合那些原料…"
+			]
+			hide_dependency_lines: true
+			id: "11AF0DC1E8F20C7F"
+			shape: "circle"
+			subtitle: "你的第一课"
+			tasks: [{
+				id: "6FD3FED1E21D64D8"
+				title: "&e知识：&r酿造台"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"19D92661ECD98230"
+				"0A1F0376AD435D20"
+			]
+			id: "28EC3D38D0ADDDC5"
+			tasks: [{
+				id: "7E1EC37532F74902"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:magnetism_strong"
+					}
+				}
+				type: "item"
+			}]
+			title: "&e进阶：&r磁性"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3EE11697775D163E"
+				"0A1F0376AD435D20"
+			]
+			id: "69B09CB3B7DC922B"
+			tasks: [{
+				id: "1CB18220AE000344"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:strong_swiftness"
+					}
+				}
+				type: "item"
+			}]
+			title: "&e进阶：&r迅捷"
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"50E6DC6E8B22097C"
+				"0A1F0376AD435D20"
+			]
+			id: "05F630015DF1736D"
+			tasks: [{
+				id: "3E382005DCBBB8F2"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:strong_healing"
+					}
+				}
+				type: "item"
+			}]
+			title: "&e进阶：&r治疗"
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0A1F0376AD435D20"
+				"2E708B68B1A8B0EB"
+			]
+			id: "31511C7134AD2A2D"
+			tasks: [{
+				id: "78C65DB5F9F3D70D"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:strong_regeneration"
+					}
+				}
+				type: "item"
+			}]
+			title: "&e进阶：&r再生"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1AF9FCD639F45863"
+				"0A1F0376AD435D20"
+			]
+			id: "3ADC41651460272B"
+			tasks: [{
+				id: "03059BE335EEB1C2"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:strong_leaping"
+					}
+				}
+				type: "item"
+			}]
+			title: "&e进阶：&r跳跃"
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"0A1F0376AD435D20"
+				"3FADB84A5013A5AB"
+			]
+			id: "69C6D77B6A7B3C48"
+			tasks: [{
+				id: "22A91886BD602BAD"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:strong_turtle_master"
+					}
+				}
+				type: "item"
+			}]
+			title: "&e进阶：&r神龟"
+			x: 12.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"290825511F159338"
+				"0A1F0376AD435D20"
+			]
+			id: "56C229B58F423BD8"
+			tasks: [{
+				id: "48642B770115E3C6"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "additionaladditions:strong_haste_potion"
+					}
+				}
+				type: "item"
+			}]
+			title: "&e进阶：&r急迫"
+			x: 17.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"30A80DD91D9269FA"
+				"0A1F0376AD435D20"
+			]
+			id: "10085EC26586C070"
+			tasks: [{
+				id: "5C152491B674804F"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:pacifism_strong"
+					}
+				}
+				type: "item"
+			}]
+			title: "&e进阶：&r和平"
+			x: 17.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"31C6466FEC2E1DF4"
+				"0A1F0376AD435D20"
+			]
+			id: "1682E294446876D7"
+			tasks: [{
+				id: "570A72883DC3517E"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "victus:strong_resurgence"
+					}
+				}
+				type: "item"
+			}]
+			title: "&e进阶：&r能量"
+			x: 17.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4E4CA72F75231AA3"
+				"3C96FE2DAC3ABAEB"
+			]
+			id: "1DBBD840EA1315ED"
+			tasks: [{
+				id: "510AE343B7C22928"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_invisibility"
+					}
+				}
+				type: "item"
+			}]
+			title: "&c延时：&r隐身"
+			x: 19.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4E4CA72F75231AA3"
+				"0A1F0376AD435D20"
+			]
+			id: "4DA325ABCF7EB1BC"
+			tasks: [{
+				id: "700B2C4A5A7B16E9"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "davespotioneering:strong_invisibility"
+					}
+				}
+				type: "item"
+			}]
+			title: "&e进阶：&r隐身"
+			x: 19.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"0D82442396194352"
+				"0A1F0376AD435D20"
+			]
+			id: "4DC0CDDBF881583D"
+			tasks: [{
+				id: "5778BD900B67688F"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "extraalchemy:crumbling_strong"
+					}
+				}
+				type: "item"
+			}]
+			title: "&e进阶：&r地噬"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"44BB8E96245C7308"
+				"0A1F0376AD435D20"
+			]
+			id: "4D8236FEED4D790D"
+			tasks: [{
+				id: "0073F001469DCDE9"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:strong_harming"
+					}
+				}
+				type: "item"
+			}]
+			title: "&e进阶：&r伤害"
+			x: 21.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"0A1F0376AD435D20"
+				"43259C52BBB96A63"
+			]
+			id: "23074CB0B3429460"
+			tasks: [{
+				id: "7F65A911915B6FA7"
+				item: {
+					Count: 1b
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:strong_slowness"
+					}
+				}
+				type: "item"
+			}]
+			title: "&e进阶：&r迟缓"
+			x: 22.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4F4E0FA08593795F"]
+			icon: "minecraft:paper"
+			id: "2EF9055AF98C0535"
+			rewards: [
+				{
+					id: "46418247980E688E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 2
+					id: "5729D6B22D04031F"
+					item: "bakery:toast"
+					type: "item"
+				}
+			]
+			subtitle: "level 1"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "256C2DC165F143B5"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "54E7EADDF32C59E6"
+					item: {
+						Count: 1b
+						id: "minecraft:splash_potion"
+						tag: {
+							Potion: "minecraft:long_night_vision"
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "7CC091CEDBCCAB8F"
+					item: {
+						Count: 1b
+						id: "minecraft:splash_potion"
+						tag: {
+							Potion: "minecraft:strong_swiftness"
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "5B9386A724924E47"
+					item: {
+						Count: 1b
+						id: "minecraft:splash_potion"
+						tag: {
+							Potion: "minecraft:luck"
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "4C8FB1A7C5F3EDC5"
+					item: {
+						Count: 1b
+						id: "minecraft:splash_potion"
+						tag: {
+							Potion: "minecraft:long_leaping"
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "改型剂考试 Ⅰ"
+			x: -7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"63B336F6C516D7B4"
+				"2EF9055AF98C0535"
+				"4E4CA72F75231AA3"
+			]
+			icon: "minecraft:paper"
+			id: "7731E3ABED4B9E6D"
+			rewards: [
+				{
+					id: "28B361D1A98A96C5"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "310AA99FDF416260"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+				{
+					id: "01C88221FE939E84"
+					item: "bakery:chocolate_cake"
+					type: "item"
+				}
+			]
+			subtitle: "level 2"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "1B596EACE3B54155"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "56EC6DD40E6B51BE"
+					item: {
+						Count: 1b
+						id: "minecraft:lingering_potion"
+						tag: {
+							Potion: "minecraft:strong_regeneration"
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "0204745E88590537"
+					item: {
+						Count: 1b
+						id: "minecraft:lingering_potion"
+						tag: {
+							Potion: "minecraft:strong_slowness"
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "4C274F307966ED4F"
+					item: {
+						Count: 1b
+						id: "minecraft:lingering_potion"
+						tag: {
+							Potion: "minecraft:long_slow_falling"
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "0B6F7F1F49A86209"
+					item: {
+						Count: 1b
+						id: "minecraft:lingering_potion"
+						tag: {
+							Potion: "extraalchemy:crumbling_strong"
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "改型剂考试 Ⅱ"
+			x: -7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2EF9055AF98C0535"
+				"7731E3ABED4B9E6D"
+				"79EC137D2C8CA50C"
+			]
+			icon: "minecraft:paper"
+			id: "4119B3FEDB931BC7"
+			rewards: [
+				{
+					id: "3707FE12437E2A07"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 16
+					id: "42D29CBA0FCD586E"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6EE935D782048ECD"
+					item: "enva:titanium_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E9F384B6B9AA1E3"
+					item: "minecraft:dragon_breath"
+					type: "item"
+				}
+				{
+					id: "0E02A1487D43A692"
+					item: "minecraft:ender_chest"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "05623454CE140B45"
+					item: "things:gleaming_powder"
+					type: "item"
+				}
+			]
+			subtitle: "level 3"
+			tasks: [
+				{
+					count: 4L
+					id: "19A5E1CC211C458E"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3723D020AF69EF62"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					id: "5EB06733E496EBC8"
+					item: {
+						Count: 1b
+						id: "minecraft:lingering_potion"
+						tag: {
+							Potion: "minecraft:long_weakness"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0F8B83DD2E706DB0"
+					item: {
+						Count: 1b
+						id: "minecraft:lingering_potion"
+						tag: {
+							Potion: "minecraft:long_invisibility"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "511E096D198BE92A"
+					item: {
+						Count: 1b
+						id: "minecraft:splash_potion"
+						tag: {
+							Potion: "minecraft:strong_harming"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2FAD1A5B08E4B998"
+					item: {
+						Count: 1b
+						id: "minecraft:splash_potion"
+						tag: {
+							Potion: "minecraft:strong_healing"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "204077617557A59C"
+					item: {
+						Count: 1b
+						id: "minecraft:splash_potion"
+						tag: {
+							Potion: "minecraft:strong_poison"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0BF2071EDE3384D8"
+					item: {
+						Count: 1b
+						id: "minecraft:splash_potion"
+						tag: {
+							Potion: "deeperdarker:long_sculk_affinity"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56EF3E6A761DE51C"
+					item: {
+						Count: 1b
+						id: "minecraft:splash_potion"
+						tag: {
+							Potion: "victus:heartbleed"
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "改型剂考试 Ⅲ"
+			x: -10.0d
+			y: 1.0d
+		}
+	]
+	subtitle: ["PT-EL"]
+	title: "&d命途：&c昭悟"
+}

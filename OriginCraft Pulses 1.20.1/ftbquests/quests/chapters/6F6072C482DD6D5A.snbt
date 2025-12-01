@@ -1,0 +1,28 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6F6072C482DD6D5A"
+	group: "17F27AA84A0F1963"
+	icon: "vinery:cherry"
+	id: "6F6072C482DD6D5A"
+	order_index: 13
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["49363334E6795ED7"]
+		description: [
+			"&d作者：GRAINALCOHOL"
+			"&d版本：1.0"
+		]
+		hide: true
+		id: "44558735E88F8899"
+		tasks: [{
+			id: "21FC5339F95E1B18"
+			title: "NULL"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+	subtitle: ["Let`s do"]
+	title: "让我们来养老"
+}

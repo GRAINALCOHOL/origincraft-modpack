@@ -1,0 +1,31 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "spirit"
+	group: "17F27AA84A0F1963"
+	icon: "spirit:soul_crystal"
+	id: "34DECCCF4BF26DC2"
+	order_index: 5
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["622751FA1F6A29C7"]
+		hide: true
+		id: "7A1220A57CF0CC76"
+		rewards: [{
+			id: "150190262AF98178"
+			type: "xp"
+			xp: 20
+		}]
+		shape: "hexagon"
+		tasks: [{
+			id: "131A0DB9527DA12C"
+			item: "spirit:soul_powder"
+			type: "item"
+		}]
+		title: "Spirit"
+		x: 0.0d
+		y: 0.0d
+	}]
+	subtitle: ["Spirit"]
+	title: "&d灵魂不息，生命不止"
+}

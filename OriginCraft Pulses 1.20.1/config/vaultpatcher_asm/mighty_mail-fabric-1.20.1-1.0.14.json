@@ -1,0 +1,33 @@
+[
+    {
+        "authors": "GRAINALCOHOL",
+        "name": "汉化模块",
+        "desc": "Origincraft，禁止提取或分发",
+        "mods": "mighty_mail-fabric-1.20.1-1.0.14",
+        "dynamic": false
+    },
+    {
+        "target_class": {
+            "name": "com.mrcrayfish.mightymail.client.gui.screen.TextInputScreen",
+            "method": ""
+        },
+        "pairs": [
+            {
+                "key": "Close",
+                "value": "关闭"
+            }
+        ]
+    },
+    {
+        "target_class": {
+            "name": "com.mrcrayfish.mightymail.client.gui.screen.TextInputScreen",
+            "method": ""
+        },
+        "pairs": [
+            {
+                "key": "Accept",
+                "value": "完成"
+            }
+        ]
+    }
+]

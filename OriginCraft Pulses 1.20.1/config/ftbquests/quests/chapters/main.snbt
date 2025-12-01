@@ -1,0 +1,1607 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "main"
+	group: ""
+	icon: "minecraft:grass_block"
+	id: "1C552CB36298FC98"
+	images: [
+		{
+			dependency: "05BBD4DED0922248"
+			height: 3.7d
+			image: "biomeswevegone:textures/biome_previews/autumnal_valley.png"
+			rotation: 0.0d
+			width: 6.5777777777777775d
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependency: "05BBD4DED0922248"
+			height: 3.7d
+			image: "biomeswevegone:textures/biome_previews/araucaria_savanna.png"
+			rotation: 0.0d
+			width: 6.5777777777777775d
+			x: 0.5d
+			y: 5.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/crafting_table_top"
+			rotation: 0.0d
+			width: 1.0d
+			x: 22.0d
+			y: 3.0d
+		}
+	]
+	order_index: 1
+	quest_links: [{
+		id: "1CFEC7AA3735A108"
+		linked_quest: "1E3018175A523BA9"
+		x: 21.0d
+		y: 1.5d
+	}]
+	quests: [
+		{
+			dependencies: ["49363334E6795ED7"]
+			description: [
+				"注意：任务系统尚不完善，然后……作者表示不太会做呢，希望有好心人来帮个忙"
+				""
+				"&e整合包有连锁挖掘功能，不过需要附魔获取哦"
+				""
+				"&e如果你选择的起源怕水，那下雨天会很麻烦，不过你可以合成一个&a雨伞&e来避免淋雨"
+				""
+				"&e前期想吃&6熟肉&e可以副手那个&6火把之类的东西&e，攻击会使目标&6着火&e哦"
+				""
+				"&e整合包集成了&6全局拼音检索&e，为你的游戏之旅助力！"
+				""
+				"模组任务采用串联连接，你必须先将&a主线&r做到一定范围才可以查看"
+				""
+				"&d作者：GRAINALCOHOL，carbon_trioxide&r"
+				"&d版本：1.2"
+			]
+			hide: true
+			icon: "origins:orb_of_origin"
+			id: "1A47DA8E7B7BC6A0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2ACF39A6FAEA4253"
+					table_id: 7917419210954454747L
+					type: "loot"
+				}
+				{
+					id: "72226E6509FCC976"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							CustomPotionColor: 3402751
+							CustomPotionEffects: [{
+								Ambient: 1b
+								Amplifier: 0b
+								Duration: 9
+								Id: 798
+								ShowIcon: 1b
+								ShowParticles: 1b
+							}]
+							Potion: "spectrum:pigment_potion"
+							display: {
+								Name: "{\"text\":\"carbon送的安神茶\"}"
+							}
+							spectrum_unidentifiable: 1b
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "36A19208691ADAFC"
+				title: "Tip"
+				type: "checkmark"
+			}]
+			title: "&a&l新的旅程"
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["31A8C7813ED4F3E2"]
+			description: ["&e抱歉~今天不行"]
+			hide: true
+			id: "67B8108B7FE5B3F2"
+			tasks: [{
+				id: "277F18607055AA17"
+				item: {
+					Count: 1
+					id: "minecraft:shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3E83401CA4D58ACC"]
+			description: ["&e&l一份关键资源"]
+			hide: true
+			icon: "minecraft:iron_ingot"
+			id: "31A8C7813ED4F3E2"
+			rewards: [
+				{
+					id: "059639D98F414451"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 16
+					id: "195BD713EEA6921F"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "04915F0A0AA01517"
+					table_id: 8857994365579360408L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "minecraft:story/smelt_iron"
+				criterion: ""
+				id: "22D26EE471A35E01"
+				type: "advancement"
+			}]
+			title: "&a一小步"
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["31A8C7813ED4F3E2"]
+			description: ["&e&l是的，看着就很重"]
+			hide: true
+			icon: {
+				Count: 1
+				id: "minecraft:iron_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1391A12B7346D6B0"
+			rewards: [{
+				id: "0D718F5B44D69088"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "3A863C5626AD885E"
+					item: {
+						Count: 1
+						id: "minecraft:iron_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0FD488B044014CCC"
+					item: {
+						Count: 1
+						id: "minecraft:iron_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "74D5D1E4C5E361AF"
+					item: {
+						Count: 1
+						id: "minecraft:iron_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2D7FDD189D66E3E3"
+					item: {
+						Count: 1
+						id: "minecraft:iron_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "好...重..."
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["31A8C7813ED4F3E2"]
+			hide: true
+			id: "7EB833A7B68672AA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D183E5A6778A290"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			subtitle: "集齐所有材质锄头有惊喜哦~"
+			tasks: [{
+				id: "5DC6A4DA9E11EBD4"
+				item: {
+					Count: 1
+					id: "minecraft:iron_hoe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "铁锄锄"
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4EC1ED8D46D5863B"]
+			description: ["&e&l你能忍住看到钻石而不挖吗？"]
+			icon: "minecraft:diamond"
+			id: "42F811DBA25CBCBE"
+			rewards: [
+				{
+					id: "5D548738BE955319"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3FCBEAE6987F3DA1"
+					table_id: 8857994365579360408L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "spelunkery:spelunkery/rough_diamond"
+				criterion: ""
+				icon: "spelunkery:rough_diamond"
+				id: "0B838DF81A69776D"
+				type: "advancement"
+			}]
+			title: "&a钻石迷人眼"
+			x: 9.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5CE7DB9D3E6BC5EE"]
+			description: ["集齐所有材质锄头有惊喜哦~"]
+			hide: true
+			id: "3AD07C017486E2C5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7A0596195D429F12"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2CAF7DC4098E2FF6"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_hoe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "钻石锄锄"
+			x: 12.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5CE7DB9D3E6BC5EE"]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0C0AB023CB332CAC"
+			rewards: [
+				{
+					id: "71B7708A4CFB7363"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "426229C3A168EDED"
+					table_id: 8857994365579360408L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "780686BA6EEB6591"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3896BA9241DA45FB"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0884E25013776497"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5465D71CF20F98A9"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "为什么不拿去卖掉呢"
+			x: 11.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["18B4FA765BDB8E89"]
+			hide: true
+			id: "00B6128DCDD5C3AB"
+			rewards: [
+				{
+					id: "393D3237B8835521"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0594EB6B36DEA687"
+					table_id: 8857994365579360408L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "18097E5F2849DF8F"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			title: "&a一大步"
+			x: 17.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["00B6128DCDD5C3AB"]
+			id: "7F81DFD9E96359BC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "43DA55CBFED8A3FD"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			tasks: [{
+				id: "66CED2F369FEFF5F"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_hoe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "下界合金锄锄~"
+			x: 18.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["00B6128DCDD5C3AB"]
+			hide: true
+			id: "033EA78E17F90494"
+			rewards: [
+				{
+					id: "62460AA32541E756"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0A5C34CB7CD6F9CB"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "71AA63F185B15F1B"
+					table_id: 8857994365579360408L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				advancement: "minecraft:nether/netherite_armor"
+				criterion: ""
+				id: "009DA20E90ABEC83"
+				type: "advancement"
+			}]
+			title: "&d脸上贴着大字：无敌"
+			x: 16.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["24832ECFEABCC0E8"]
+			description: ["&a夏装带了吗"]
+			hide: true
+			icon: "minecraft:netherrack"
+			id: "18B4FA765BDB8E89"
+			rewards: [{
+				id: "3C1A18DB3AB21418"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "613D1C0C7C0630DB"
+				type: "dimension"
+			}]
+			title: "&a下界！"
+			x: 17.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["00B6128DCDD5C3AB"]
+			description: ["&b&l所以这有什么用呢...?"]
+			hide: false
+			id: "37863E94F653A2CE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11080F6F19E88A38"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5D79833A50732849"
+				item: {
+					Count: 1
+					id: "davespotioneering:netherite_gauntlet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "手套？这也算武器！"
+			x: 17.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["486DA7A7DFC6BD54"]
+			hide: true
+			id: "4873629E1BBB4313"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7105CE95ECC4E7BA"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			tasks: [{
+				id: "12601A574448CD89"
+				item: "minecraft:nether_wart"
+				type: "item"
+			}]
+			title: "好眼熟...干什么用的？"
+			x: 19.692857142857143d
+			y: 1.5142857142857267d
+		}
+		{
+			dependencies: [
+				"00F9DAE6C26BB776"
+				"37863E94F653A2CE"
+			]
+			description: ["&e&l搭配药水注射器&r&e(item)&l，将药水注入拳套，再一拳打出去！"]
+			hide: true
+			id: "542F7A468CDA2F00"
+			rewards: [
+				{
+					id: "0573CCCDEC299CD4"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "42757BA668CAFF88"
+					table_id: 8857994365579360408L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "5E9FA442FC87F4A0"
+				item: "davespotioneering:potioneer_gauntlet"
+				type: "item"
+			}]
+			title: "&d近战法师！"
+			x: 17.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["486DA7A7DFC6BD54"]
+			disable_toast: true
+			hide: true
+			id: "10262369FB19FB74"
+			rewards: [{
+				count: 2
+				id: "36FC4DDEEFCACF23"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				advancement: "minecraft:nether/obtain_blaze_rod"
+				criterion: ""
+				id: "464AD9972845268B"
+				type: "advancement"
+			}]
+			title: "&a烈焰棒"
+			x: 21.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["18B4FA765BDB8E89"]
+			hide: true
+			id: "519AE56718FD8849"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "47825CA73D33545B"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "minecraft:adventure/spyglass_at_ghast"
+				criterion: ""
+				id: "5926D3570155372D"
+				type: "advancement"
+			}]
+			title: "所以到底是不是气球？"
+			x: 17.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["519AE56718FD8849"]
+			description: ["&e&l海豚&r&e: ?"]
+			hide: true
+			id: "04A33E2FB5E52083"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "71E72D4E00DFFB1B"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			tasks: [{
+				id: "66AA64AAE00BDE02"
+				item: "minecraft:ghast_tear"
+				type: "item"
+			}]
+			title: "快杀恶魂，你这个正常人"
+			x: 17.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["04A33E2FB5E52083"]
+			hide: true
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "24D85113ED0545EA"
+			invisible: true
+			rewards: [
+				{
+					id: "59875DF8AB36041F"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "39CE376B58636D4D"
+					item: {
+						Count: 1
+						id: "travelersbackpack:ghast"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					entity: "minecraft:ghast"
+					id: "00814ADF88D396B0"
+					type: "kill"
+					value: 20L
+				}
+				{
+					advancement: "minecraft:nether/return_to_sender"
+					criterion: ""
+					id: "4AD8D074229EAD46"
+					type: "advancement"
+				}
+			]
+			title: "&d不是，哥们"
+			x: 17.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["37863E94F653A2CE"]
+			hide: true
+			id: "00F9DAE6C26BB776"
+			rewards: [
+				{
+					command: "/say \"药水注射器: 咕噜咕噜\""
+					icon: "minecraft:experience_bottle"
+					id: "25ACBD849C8366BD"
+					title: "经验: &a+20"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3588E5F29393D82C"
+					table_id: 8857994365579360408L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7C2A962ED1383067"
+				item: "davespotioneering:potion_injector"
+				type: "item"
+			}]
+			x: 18.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["31A8C7813ED4F3E2"]
+			description: ["&emine&l：&r&en.&l矿石，矿井，矿山"]
+			hide: true
+			id: "4EC1ED8D46D5863B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12A4A919F53B5236"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "minecraft:story/iron_tools"
+				criterion: ""
+				id: "2674699DE81CDC1B"
+				type: "advancement"
+			}]
+			title: "&a我的矿工世界"
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["24832ECFEABCC0E8"]
+			hide: true
+			id: "3377AE3E66345347"
+			rewards: [{
+				count: 16
+				id: "55B5921935F8C6E9"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "324827DD9F14512C"
+				item: "minecraft:enchanting_table"
+				type: "item"
+			}]
+			title: "&d在整合包里，一般叫做挂"
+			x: 14.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5CE7DB9D3E6BC5EE"]
+			description: ["&e小心不要划伤哦"]
+			hide: true
+			id: "24832ECFEABCC0E8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5E79432554C431A5"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "minecraft:story/form_obsidian"
+				criterion: ""
+				icon: "minecraft:obsidian"
+				id: "38947503D3601617"
+				type: "advancement"
+			}]
+			title: "&a一种天然玻璃"
+			x: 14.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["31A8C7813ED4F3E2"]
+			description: ["&e因为不怕"]
+			id: "3E7C495ED34DA4F8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4ED947AA8099F37E"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			tasks: [{
+				id: "25AB9535E92ECB62"
+				item: "minecraft:lava_bucket"
+				type: "item"
+			}]
+			title: "为何不避？"
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["18B4FA765BDB8E89"]
+			description: [
+				"你盯着沙子看了许久，你感觉沙子在蠕动，是哪里在动？&c?好?奇?心?&r驱使着你"
+				""
+				"没错，你打算一探究竟，&c你?自?己?决?定?的?，&r于是你把沙子摊平，摆成了一个口口口口口形"
+				""
+				"“我*口口口俚语*，这*口口口俚语*是什么东西”"
+				""
+				"你望着从沙子中慢慢汇集并腾空的幻影，祂似乎也注意到了你"
+				""
+				"“等...”没等你开口，祂先一步朝你冲过来"
+				""
+				"你受惊地紧闭双眼，许久，当你再次睁开眼睛时..."
+				""
+				"&c什么口口都口没口口发生口口口&r"
+			]
+			hide: true
+			id: "622751FA1F6A29C7"
+			rewards: [
+				{
+					count: 4
+					id: "1AAC6251CB06B099"
+					item: "deeperdarker:soul_dust"
+					type: "item"
+				}
+				{
+					id: "0849D78CAB7F4EFD"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+			]
+			subtitle: "口口口口口口"
+			tasks: [{
+				id: "58421CE6C0C577C3"
+				item: "minecraft:soul_sand"
+				type: "item"
+			}]
+			title: "&b\"灵魂沙\""
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4EC1ED8D46D5863B"]
+			description: ["&e&l考考你：石镐能不能采集青金石矿石？"]
+			id: "364646A28B80FE2A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "624949AF5F8961F3"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			tasks: [{
+				id: "36DD133FEE7F2BDD"
+				item: "minecraft:lapis_lazuli"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42F811DBA25CBCBE"]
+			description: [
+				"&e&l想要获得真正的&d钻石&e，你需要先使用&d待加工钻石碎片&e合成&d钻石砂轮&e，使用&d钻石砂轮&e打磨&d待加工钻石&e即可，青金石等待加工宝石同理"
+				""
+				"&b&l相关&r&bMOD：&cSpelunkery"
+			]
+			hide: true
+			id: "5CE7DB9D3E6BC5EE"
+			rewards: [
+				{
+					id: "1B97423A4BC0CC20"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "180483B66B7078AB"
+					table_id: 8857994365579360408L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "并非并非"
+			tasks: [{
+				id: "23ABC51512A30DCE"
+				item: "spelunkery:diamond_grindstone"
+				type: "item"
+			}]
+			title: "&a并非完美无瑕"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["42F811DBA25CBCBE"]
+			description: [
+				"&o咱都是玩整合包玩过来的，能不知道你想要什么吗(拍拍"
+				"&o都是你的，没人抢~"
+			]
+			hide: true
+			icon: "minecraft:diamond"
+			id: "73B1BCEBA84B2DAD"
+			rewards: [{
+				command: "/playsound minecraft:custom.never_gonna_give_you_up action @s ~ ~ ~"
+				icon: "minecraft:diamond"
+				id: "4B88284261ED7A00"
+				title: "钻石&ax64"
+				type: "command"
+			}]
+			tasks: [{
+				id: "4E10CFF272B8720C"
+				title: "奖励"
+				type: "checkmark"
+			}]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["24832ECFEABCC0E8"]
+			id: "0F74D4E253A03D6E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5E79EFB1369D5D09"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			subtitle: "大锤八十"
+			tasks: [{
+				advancement: "spelunkery:spelunkery/obsidian_chisel"
+				criterion: ""
+				id: "4E282183877A9ABD"
+				type: "advancement"
+			}]
+			title: "丝绸之触"
+			x: 14.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3377AE3E66345347"]
+			description: ["放书>放物品>点火>取附魔书"]
+			hide: true
+			id: "0B1A62AE2C917810"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3AB0DD628B9B9654"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			subtitle: "数值叠叠乐开始了"
+			tasks: [{
+				id: "6F7C8A7983DB245B"
+				item: "infusion_table:infusion_table"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["18B4FA765BDB8E89"]
+			hide: true
+			icon: {
+				Count: 1
+				id: "minecraft:golden_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3E048318ED10B8DE"
+			rewards: [
+				{
+					id: "53C47009CD78BC04"
+					item: "spectrum:zombified_piglin_head"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "69A989BB4975BA92"
+					table_id: 8857994365579360408L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombified_piglin"
+				id: "416732537AA6D7A6"
+				type: "kill"
+				value: 40L
+			}]
+			title: "&b开战!!!"
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1A47DA8E7B7BC6A0"]
+			icon: "minecraft:oak_log"
+			id: "05BBD4DED0922248"
+			rewards: [{
+				count: 32
+				id: "065487830FA5FB90"
+				item: "minecraft:oak_planks"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6607C82629497F38"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:logs"
+					}
+				}
+				title: "Any #minecraft:logs"
+				type: "item"
+			}]
+			title: "&a必经之路"
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["05BBD4DED0922248"]
+			id: "3E83401CA4D58ACC"
+			rewards: [{
+				count: 16
+				id: "4C9559F52DD69351"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			subtitle: "下矿>掉岩浆>被爆杀>删档"
+			tasks: [{
+				id: "7BD295F4418CCD9B"
+				item: {
+					Count: 1
+					id: "minecraft:stone_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&a下矿"
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"49363334E6795ED7"
+				"4EC1ED8D46D5863B"
+			]
+			description: [
+				"光谱世界的大多数物品在未完成前置条件不会在世界上显示"
+				"请搭配MC自带的进度使用 "
+				"也请妥善使用第一次解锁光谱世界进度附赠的&5《七彩世界》&r"
+				"本模组的祭坛皆可以使用对应变种方块搭建"
+				""
+				"&d作者：五十年的天子笑&r"
+				"&d版本：1.0&r"
+				"&e原作者已停更，在进行系统翻新前不会更改"
+			]
+			hide: true
+			id: "371AE0856C10BE2C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4FA28C86C50C287A"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "116E3D45B82BA65C"
+				item: "spectrum:guidebook"
+				type: "item"
+			}]
+			title: "&d光谱世界？"
+			x: 7.0d
+			y: 4.5d
+		}
+		{
+			id: "5F5FBE504FD2516E"
+			rewards: [
+				{
+					count: 4
+					id: "31C1821B81A0AEE2"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "57FB982516D12615"
+					table_id: 8857994365579360408L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "6D30CB5820FFAD82"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			title: "&a末影珍珠"
+			x: 21.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["18B4FA765BDB8E89"]
+			icon: "minecraft:nether_bricks"
+			id: "486DA7A7DFC6BD54"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "672601AA890671F7"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4276FC8FE989D47F"
+				structure: "minecraft:fortress"
+				type: "structure"
+			}]
+			title: "&a地狱堡垒"
+			x: 19.692857142857143d
+			y: 3.028571428571439d
+		}
+		{
+			dependencies: [
+				"10262369FB19FB74"
+				"5F5FBE504FD2516E"
+			]
+			id: "6D47C341AE1BD142"
+			rewards: [
+				{
+					count: 2
+					id: "6D0FCC1B9E2F4685"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7C2CC5330C414923"
+					table_id: 8857994365579360408L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1A5C9CEC12A662F0"
+				item: "minecraft:ender_eye"
+				type: "item"
+			}]
+			x: 23.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"73B1BCEBA84B2DAD"
+				"42F811DBA25CBCBE"
+			]
+			hide_text_until_complete: true
+			id: "69E3F1B02767247C"
+			rewards: [{
+				id: "607BC480D673F8C1"
+				item: "minecraft:diamond_block"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "09540E21957A2B6B"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "好了好了，不骗你了"
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7F2FA814D5A4E493"]
+			icon: "minecraft:dragon_egg"
+			id: "5E51F096C4F15667"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0478D909F009F50A"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			subtitle: "至此原版内容结束"
+			tasks: [{
+				advancement: "minecraft:end/kill_dragon"
+				criterion: ""
+				id: "34BFCB971E0046BA"
+				type: "advancement"
+			}]
+			title: "&4恭喜！"
+			x: 29.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6D47C341AE1BD142"]
+			id: "016BF7B6191E51ED"
+			rewards: [{
+				id: "3723CEE312B8DC72"
+				item: "spectrum:bag_of_holding"
+				type: "item"
+			}]
+			tasks: [{
+				id: "741FC6B14720E56B"
+				item: "minecraft:ender_chest"
+				type: "item"
+			}]
+			title: "量子纠缠"
+			x: 23.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7F2FA814D5A4E493"]
+			id: "5C5D28D825B64ED4"
+			tasks: [{
+				id: "3E6EC6A584F39F13"
+				item: "enva:titanium_ingot"
+				type: "item"
+			}]
+			x: 25.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"622751FA1F6A29C7"
+				"0AA4E407F17CB6F3"
+			]
+			description: ["在击败了祂后，"]
+			id: "1262B8EC062D32F7"
+			subtitle: "凋灵那么弟的东西怎么写的那么强"
+			tasks: [{
+				id: "37D94DBA106B7CA7"
+				item: "minecraft:nether_star"
+				type: "item"
+			}]
+			x: 18.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7F2FA814D5A4E493"]
+			id: "7F0933FE36239A07"
+			rewards: [{
+				count: 4
+				id: "2FDFEA7A2D7E92CB"
+				item: {
+					Count: 1
+					id: "minecraft:firework_rocket"
+					tag: {
+						Fireworks: {
+							Flight: 15b
+						}
+						RepairCost: 0
+						display: {
+							Name: "{\"text\":\"长征五号\"}"
+						}
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "355609589FC70664"
+				item: {
+					Count: 1
+					id: "minecraft:elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 26.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7F0933FE36239A07"]
+			id: "4C412E047407C4DE"
+			subtitle: "百公里两块牛排"
+			tasks: [{
+				id: "4C9FB35E3BDB2350"
+				item: {
+					Count: 1
+					id: "itemfilters:mod"
+					tag: {
+						value: "icarus"
+					}
+				}
+				type: "item"
+			}]
+			title: "伊卡洛斯之翼"
+			x: 27.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5C5D28D825B64ED4"]
+			id: "72D6D272442C92F0"
+			subtitle: "轻甲类起源毕业套"
+			tasks: [
+				{
+					id: "429563A6963EED62"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "enva:titanium_coated_water_glass_bowl"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "enva:titanium_coated_glass_bowl"
+								}
+								{
+									Count: 1b
+									id: "enva:titanium_helmet"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "340F1446EF0486D9"
+					item: {
+						Count: 1
+						id: "enva:titanium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "07592A0C486EE4E6"
+					item: {
+						Count: 1
+						id: "enva:titanium_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "267F91BB1B62DB84"
+					item: {
+						Count: 1
+						id: "enva:titanium_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "钛套"
+			x: 25.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5C5D28D825B64ED4"]
+			description: ["可附魔，用钛粉修复"]
+			id: "56EDBE4098A75E91"
+			subtitle: "妈妈再也不怕我晒太阳了"
+			tasks: [{
+				id: "4B0CDAF3A87C2128"
+				item: {
+					Count: 1
+					id: "enva:sunscreen"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 26.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6D47C341AE1BD142"]
+			description: [
+				"由于添加了&7&n末影龙增强&r，龙变得更难打了，具体见下页"
+				""
+				"{@pagebreak}"
+				"被破坏的末影水晶一段时间后&d自动恢复&r;"
+				""
+				"在玩家周围生成生气的末影人，禁止正常末影人在周围生成;"
+				""
+				"战斗时生成闪电，末影水晶破碎时给予玩家 debuff 并生成生物;"
+				""
+				"为龙添加了“反飞行爆炸物偷袭机制”，具体表现为龙受到爆炸攻击时根据难度给玩家返还一定伤害；"
+				""
+				"战斗时&l&n&e龙的血量、攻击伤害，水晶再生频率&r，生物生成量会视玩家数量而调整。"
+			]
+			icon: "minecraft:dragon_head"
+			id: "7F2FA814D5A4E493"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A702A99960D5E34"
+				table_id: 8857994365579360408L
+				type: "random"
+			}]
+			subtitle: "难的很"
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "4D4240B56674B2B4"
+				type: "dimension"
+			}]
+			title: "&a挑战末地龙"
+			x: 26.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7F2FA814D5A4E493"]
+			description: ["末影残骸本身&4无法破坏&r，需要&d&l末地水晶级&r&r爆炸炸碎，然后用&l&e下界合金镐&r挖掘"]
+			icon: "enderitemod:enderite_ore"
+			id: "53E941E28741CBB8"
+			rewards: [{
+				id: "3EF2BAF03ECA99C3"
+				item: {
+					Count: 1
+					id: "spectrum:parametric_mining_device"
+					tag: {
+						explosion_data: {
+							archetype: "DESTROY_BLOCKS"
+							mods: [ ]
+						}
+					}
+				}
+				random_bonus: 2
+				type: "item"
+			}]
+			subtitle: "不可破坏？"
+			tasks: [{
+				icon: "enderitemod:enderite_ore"
+				id: "6A3C6CD230C06C7D"
+				observe_type: 0
+				timer: 0L
+				to_observe: "enderitemod:enderite_ore"
+				type: "observation"
+			}]
+			title: "这玩意怎么挖啊..."
+			x: 25.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["53E941E28741CBB8"]
+			id: "3B66BF9ACAC20C14"
+			rewards: [
+				{
+					id: "2B8FE5FBAD97CD79"
+					item: "enderitemod:enderite_ingot"
+					type: "item"
+				}
+				{
+					id: "42348A50D421069B"
+					item: "enderitemod:enderite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					id: "2DC52232250067D6"
+					item: {
+						Count: 1
+						id: "spectrum:incandescent_amalgam"
+						tag: {
+							display: {
+								Name: "{\"text\":\"送你个劲更大的\"}"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2539389D9C60ACDF"
+				item: "enderitemod:enderite_ingot"
+				type: "item"
+			}]
+			title: "&d又一大步"
+			x: 25.5d
+			y: 5.5d
+		}
+		{
+			id: "3BE8379D01A1401E"
+			tasks: [{
+				advancement: "enderitemod:enderite_armor"
+				criterion: ""
+				id: "3A52BC4D8B23D3F2"
+				type: "advancement"
+			}]
+			title: "&d绝对无敌"
+			x: 25.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3B66BF9ACAC20C14"]
+			id: "47A431BC3881CCC0"
+			tasks: [{
+				id: "5783F6A46EB57215"
+				item: {
+					Count: 1
+					id: "enderitemod:enderite_hoe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "末影合金锄锄~"
+			x: 24.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7F2FA814D5A4E493"]
+			id: "73C74738331F606D"
+			tasks: [{
+				id: "0A0C4FE350482903"
+				item: "dragonloot:dragon_scale"
+				type: "item"
+			}]
+			x: 26.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["67C53447F62CFB72"]
+			id: "50AFD14BC5F23698"
+			subtitle: "不再昂贵"
+			tasks: [{
+				id: "688284466201D18B"
+				item: "dragonloot:dragon_anvil"
+				type: "item"
+			}]
+			x: 27.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["73C74738331F606D"]
+			id: "67C53447F62CFB72"
+			tasks: [{
+				id: "08D3D4ADD1A645DE"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "dragonloot:upgraded_dragon_chestplate"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "dragonloot:dragon_leggings"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "dragonloot:dragon_chestplate"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "dragonloot:dragon_boots"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "dragonloot:dragon_helmet"
+								tag: {
+									Damage: 0
+								}
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "真·龙套"
+			x: 26.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["67C53447F62CFB72"]
+			id: "2ACB90AF66ED8462"
+			subtitle: "有必要么"
+			tasks: [{
+				id: "2A5786909F348FB4"
+				item: "dragonloot:dragon_horse_armor"
+				type: "item"
+			}]
+			x: 26.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["486DA7A7DFC6BD54"]
+			id: "0AA4E407F17CB6F3"
+			subtitle: "我觉得我是"
+			tasks: [{
+				id: "59866E68FB7A8D37"
+				item: "minecraft:wither_skeleton_skull"
+				type: "item"
+			}]
+			title: "&e你是欧皇吗"
+			x: 19.0d
+			y: 4.5d
+		}
+	]
+	subtitle: ["MN-E-1"]
+	title: "&a主线：&dXX"
+}

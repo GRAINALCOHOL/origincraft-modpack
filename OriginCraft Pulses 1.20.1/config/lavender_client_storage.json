@@ -1,0 +1,22 @@
+{
+  "bookmarks": {
+    "b72a994b-dbf9-45a5-a804-c53e12a3d466": {
+      "victus:journal": []
+    }
+  },
+  "opened_books": {
+    "b72a994b-dbf9-45a5-a804-c53e12a3d466": [
+      "victus:journal",
+      "things:almanac"
+    ]
+  },
+  "viewed_entries": {
+    "b72a994b-dbf9-45a5-a804-c53e12a3d466": {
+      "things:almanac": [
+        "things:items/apples",
+        "things:trinkets/mining_glove",
+        "things:items/bater_wucket"
+      ]
+    }
+  }
+}

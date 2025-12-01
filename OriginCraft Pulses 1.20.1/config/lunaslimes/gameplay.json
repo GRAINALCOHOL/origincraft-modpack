@@ -1,0 +1,8 @@
+{
+  "maxSize": 10,
+  "mergeCooldown": 100,
+  "onSplitCooldown": 200,
+  "splitCooldown": 100,
+  "spawnedMergeCooldown": 100,
+  "useSplitting": true
+}

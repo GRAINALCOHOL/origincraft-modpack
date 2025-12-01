@@ -1,0 +1,21 @@
+[
+    {
+        "authors": "GRAINALCOHOL",
+        "name": "汉化模块",
+        "desc": "Origincraft，禁止提取或分发",
+        "mods": "lmft-1.0.2+1.20-fabric",
+        "dynamic": false
+    },
+    {
+        "target_class": {
+            "name": "io.wispforest.lmft.LMFTCommon",
+            "method": "sendMessage"
+        },
+        "pairs": [
+            {
+                "key": "[Load My F***ing Tags]: It seems that some tags are a bit cooked. Look at the Logs for more details on broken functions. Click me for more info about this feature.",
+                "value": "[LMFT]：有的标签好像出了点问题。（如果你是玩家请忽略此提示）\n点击这里获取关于此提示的更多信息。"
+            }
+        ]
+    }
+]

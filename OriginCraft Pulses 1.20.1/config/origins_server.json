@@ -1,0 +1,651 @@
+{
+  "performVersionCheck": true,
+  "origins": {
+    "touhouorigins:celestial": {
+      "enabled": false,
+      "touhouorigins:divine_luck": true,
+      "touhouorigins:lavish_lifestyle": true,
+      "touhouorigins:more_hunger_points": true,
+      "touhouorigins:path_to_enlightenment": true,
+      "touhouorigins:path_to_immortality": true,
+      "touhouorigins:key_check_celestial": true
+    },
+    "touhouorigins:oni": {
+      "enabled": false,
+      "touhouorigins:brawn_of_the_oni": true,
+      "touhouorigins:drunken_stupor": true,
+      "touhouorigins:heavy_drinker": true,
+      "touhouorigins:brute_force": true
+    },
+    "touhouorigins:haniwa": {
+      "enabled": false,
+      "touhouorigins:warrior_of_an_old_age": true,
+      "touhouorigins:quick_patch_up_job": true,
+      "touhouorigins:terracotta_skin": true,
+      "touhouorigins:fragile_structure": true
+    },
+    "touhouorigins:moon_rabbit": {
+      "enabled": false,
+      "touhouorigins:military_of_the_moon": true,
+      "touhouorigins:strong_legs": true,
+      "touhouorigins:timid_constitution": true
+    },
+    "touhouorigins:ghost": {
+      "enabled": false,
+      "touhouorigins:hardened_soul": true,
+      "touhouorigins:fading_body": true,
+      "touhouorigins:apparition_appetite": true,
+      "touhouorigins:futile_concoctions": true,
+      "touhouorigins:withering_soul": true
+    },
+    "touhouorigins:fairy": {
+      "enabled": false,
+      "touhouorigins:regeneration": true,
+      "touhouorigins:fluttering_wings": true,
+      "touhouorigins:aspect_of_nature": true,
+      "touhouorigins:fodder": true
+    },
+    "moborigins:guardian": {
+      "enabled": false,
+      "moborigins:guardian_spikes": true,
+      "moborigins:guardian_ally": true,
+      "moborigins:prismarine_skin": true,
+      "moborigins:surface_weakness": true,
+      "moborigins:slippery": true,
+      "origins:water_breathing": true,
+      "origins:water_vision": true,
+      "origins:aqua_affinity": true,
+      "origins:swim_speed": true,
+      "origins:like_water": true,
+      "origins:aquatic": true,
+      "origins:conduit_power_on_land": true,
+      "origins:air_from_potions": true
+    },
+    "moborigins:elder_guardian": {
+      "enabled": false,
+      "moborigins:elder_spikes": true,
+      "moborigins:elder_magic": true,
+      "moborigins:mining_fatigue_immune": true,
+      "moborigins:guardian_ally": true,
+      "moborigins:prismarine_skin": true,
+      "moborigins:surface_weakness": true,
+      "moborigins:slippery": true,
+      "origins:water_breathing": true,
+      "origins:water_vision": true,
+      "origins:aqua_affinity": true,
+      "origins:like_water": true,
+      "origins:aquatic": true,
+      "origins:conduit_power_on_land": true,
+      "origins:air_from_potions": true,
+      "origins:swim_speed": true
+    },
+    "moborigins:witch": {
+      "enabled": true,
+      "moborigins:better_potions": true,
+      "moborigins:potion_action": true,
+      "moborigins:witch_particles": true,
+      "moborigins:pillager_aligned": true,
+      "moborigins:illager": true
+    },
+    "moborigins:drowned": {
+      "enabled": true,
+      "moborigins:trident_expert": true,
+      "moborigins:water_vision": true,
+      "moborigins:guardian_ally": true,
+      "moborigins:water_combatant": true,
+      "moborigins:undead": true,
+      "moborigins:zombie_hunger": true,
+      "moborigins:surface_slowness": true,
+      "origins:carnivore": true
+    },
+    "touhouorigins:satori": {
+      "enabled": true,
+      "touhouorigins:mind_reading": true,
+      "touhouorigins:recollection": true,
+      "touhouorigins:reclusive_physique": true,
+      "touhouorigins:ostracized": true,
+      "touhouorigins:animal_friends": true,
+      "touhouorigins:rejection_of_nature": true,
+      "touhouorigins:key_check_satori": true
+    },
+    "origins:elytrian": {
+      "enabled": true,
+      "origins:elytra": true,
+      "origins:launch_into_air": true,
+      "origins:aerial_combatant": true,
+      "origins:light_armor": true,
+      "origins:claustrophobia": true,
+      "origins:more_kinetic_damage": true
+    },
+    "touhouorigins:kurayami_ex": {
+      "enabled": true,
+      "touhouorigins:nullified_seal": true,
+      "touhouorigins:darkness_sword": true,
+      "touhouorigins:power_of_darkness": true,
+      "touhouorigins:saint_in_darkness": true
+    },
+    "moborigins:bee": {
+      "enabled": true,
+      "moborigins:stinger": true,
+      "moborigins:flower_power": true,
+      "moborigins:queen_bee": true,
+      "moborigins:small_bug": true,
+      "moborigins:bee_wings": true,
+      "origins:vegetarian": true
+    },
+    "oap:test_countdown": {
+      "enabled": true,
+      "oap:test_countdown/test_power_8": true,
+      "oap:test_countdown/test_power_9": true,
+      "oap:test_countdown/test_power_10": true
+    },
+    "touhouorigins:celestial_enlightened": {
+      "enabled": true,
+      "touhouorigins:divine_luck": true,
+      "touhouorigins:lavish_lifestyle": true,
+      "touhouorigins:more_hunger_points": true,
+      "touhouorigins:enlightened": true,
+      "touhouorigins:no_mining_exhaustion": true
+    },
+    "origins:blazeborn": {
+      "enabled": true,
+      "origins:fire_immunity": true,
+      "origins:nether_spawn": true,
+      "origins:burning_wrath": true,
+      "origins:hotblooded": true,
+      "origins:water_vulnerability": true,
+      "origins:flame_particles": true,
+      "origins:damage_from_snowballs": true,
+      "origins:damage_from_potions": true
+    },
+    
+    "oco:sennin/normal": {
+      "enabled": true,
+      "oco:sennin/more_lucky": true,
+      "oco:sennin/lost_power": true,
+      "oco:sennin/have_elytra": true,
+      "oco:sennin/food_restrict": true,
+      "oco:sennin/nether_mob_weak": true,
+      "oco:sennin/attack_undead_fire": true,
+      "oco:sennin/upgrade": true
+    },
+    "touhouorigins:hell_raven": {
+      "enabled": true,
+      "touhouorigins:blackened": true,
+      "touhouorigins:born_in_flame": true,
+      "touhouorigins:doom_design": true,
+      "touhouorigins:smoldering_decay": true,
+      "touhouorigins:my_apocalypse": true
+    },
+    "oco:abyssal_hunters": {
+      "enabled": true,
+      "oco:abyssal_hunters/health_increase": true,
+      "oco:abyssal_hunters/increase_swim_speed": true,
+      "oco:abyssal_hunters/restore_when_hurt": true,
+      "oco:abyssal_hunters/restrict_armor": true,
+      "oco:abyssal_hunters/attack_speed_reduction": true,
+      "oco:abyssal_hunters/attack_condition_apply_slowness": true
+    },
+    "touhouorigins:wolf_tengu": {
+      "enabled": true,
+      "touhouorigins:warrior_spirit": true,
+      "touhouorigins:tengu_speed": true,
+      "touhouorigins:mountainous_blades": true,
+      "touhouorigins:clumsy_archer": true,
+      "touhouorigins:big_appetite": true
+    },
+    "touhouorigins:crow_tengu": {
+      "enabled": true,
+      "touhouorigins:gust_of_wind": true,
+      "touhouorigins:youkai_of_the_sky": true,
+      "touhouorigins:tengu_speed": true,
+      "touhouorigins:flight_friendly_body": true,
+      "touhouorigins:reporting_above_clouds": true
+    },
+    "oap:test": {
+      "enabled": true,
+      "oap:test/test_power": true,
+      "oap:test/test_power_1": true,
+      "oap:test/test_power_2": true,
+      "oap:test/test_power_3": true,
+      "oap:test/test_power_4": true,
+      "oap:test/test_power_5": true,
+      "oap:test/test_power_6": true,
+      "oap:test/test_power_7": true
+    },
+    "touhouorigins:tsukumogami_karakasa": {
+      "enabled": true,
+      "touhouorigins:tsukumogami_karakasa": true
+    },
+    "toomanyorigins:dragonborn": {
+      "enabled": true,
+      "toomanyorigins:draconic_breath": true,
+      "toomanyorigins:block_synergistics": true,
+      "toomanyorigins:weaponry_pride": true,
+      "toomanyorigins:zenith_scales": true,
+      "toomanyorigins:rough_claws": true
+    },
+    "touhouorigins:kurayami": {
+      "enabled": true,
+      "touhouorigins:midnight_bird": true,
+      "touhouorigins:is_that_so": true,
+      "touhouorigins:chomp": true,
+      "touhouorigins:light_absorption": true,
+      "touhouorigins:crude_appetite": true,
+      "touhouorigins:mysterious_seal": true
+    },
+    "touhouorigins:tsukumogami_fukuro": {
+      "enabled": true,
+      "touhouorigins:tsukumogami_fukuro": true,
+      "touhouorigins:tsukumogami_fukuro_ex": true,
+      "touhouorigins:key_check_fukuro": true
+    },
+    "touhouorigins:tsukumogami_fukuro_ex": {
+      "enabled": true,
+      "touhouorigins:gap_bag": true
+    },
+    "moborigins:wolf": {
+      "enabled": true,
+      "moborigins:wolf_body": true,
+      "moborigins:full_moon": true,
+      "moborigins:alpha_wolf": true,
+      "moborigins:wolf_howl": true,
+      "moborigins:wolf_pack": true,
+      "origins:carnivore": true
+    },
+    "oco:test": {
+      "enabled": true,
+      "oco:test_power": true,
+      "oco:test_absorption": true
+    },
+    "oco:balance/normal": {
+      "enabled": true,
+      "oco:balance/normal/callback_actions": true,
+      "oco:balance/normal/damage_desc": true,
+      "oco:balance/normal/damage": true,
+      "oco:balance/normal/armor_desc": true,
+      "oco:balance/normal/armor": true
+    },
+    "touhouorigins:tsukumogami_chochin": {
+      "enabled": true,
+      "touhouorigins:tsukumogami_chochin": true
+    },
+    "moborigins:strider": {
+      "enabled": true,
+      "origins:fire_immunity": true,
+      "origins:nether_spawn": true,
+      "origins:water_vulnerability": true,
+      "moborigins:lava_walk": true,
+      "moborigins:surface_slowness": true,
+      "moborigins:rideable_creature": true,
+      "moborigins:strider_shake": true,
+      "moborigins:warped_fungus_eater": true
+    },
+    "oco:self_annihilator": {
+      "enabled": true,
+      "oco:self_annihilator/blindness_immunity": true,
+      "oco:self_annihilator/cannot_regen": true,
+      "oco:self_annihilator/damage_taken_reduction": true,
+      "oco:self_annihilator/movement_speed_reduction": true,
+      "oco:self_annihilator/prevent_sprinting": true,
+      "oco:self_annihilator/apply_wither": true,
+      "oco:self_annihilator/shader": true
+    },
+    "origins:enderian": {
+      "enabled": true,
+      "origins:throw_ender_pearl": true,
+      "origins:water_vulnerability": true,
+      "origins:pumpkin_hate": true,
+      "origins:extra_reach": true,
+      "origins:ender_particles": true,
+      "origins:damage_from_potions": true
+    },
+    "touhouorigins:jiang_shi": {
+      "enabled": true,
+      "touhouorigins:one_of_us": true,
+      "touhouorigins:life_drain": true,
+      "touhouorigins:pestilence": true,
+      "touhouorigins:searing_light": true,
+      "touhouorigins:zombie_arms": true,
+      "touhouorigins:damage_helmet": true
+    },
+    "oco:blessing/houraisan_kaguya": {
+      "enabled": true
+    },
+    "origins:feline": {
+      "enabled": true,
+      "origins:fall_immunity": true,
+      "origins:sprint_jump": true,
+      "origins:velvet_paws": true,
+      "origins:nine_lives": true,
+      "origins:weak_arms": true,
+      "origins:scare_creepers": true,
+      "origins:cat_vision": true
+    },
+    "oco:blessing/patchouli_knowledge": {
+      "enabled": true,
+      "oco:blessing/more_experience": true
+    },
+    "touhouorigins:vampire": {
+      "enabled": true,
+      "touhouorigins:superiority": true,
+      "touhouorigins:moonlight_aura": true,
+      "touhouorigins:vampirism": true,
+      "touhouorigins:scorching_sun": true,
+      "touhouorigins:banes_of_the_immortal": true
+    },
+    "oco:sennin/no_power": {
+      "enabled": true,
+      "oco:sennin/retrieve_power": true
+    },
+    "toomanyorigins:hare": {
+      "enabled": true,
+      "toomanyorigins:hot_hops": true,
+      "toomanyorigins:superfall": true,
+      "toomanyorigins:frail": true,
+      "origins:vegetarian": true,
+      "toomanyorigins:waterskipper": true,
+      "toomanyorigins:small_appetite": true,
+      "toomanyorigins:extra_step_height": true,
+      "toomanyorigins:prevent_movement_checks": true,
+      "toomanyorigins:cancel_out_sprint_disable_on_hit": true
+    },
+    "oap:test_1": {
+      "enabled": true,
+      "oap:test_1/test_1": true,
+      "oap:test_1/test_2": true,
+      "oap:test_1/test_4": true,
+      "oap:test_1/test_5": true,
+      "oap:test_1/test_3": true
+    },
+    "arknights_origins:vina_victoria": {
+      "enabled": true,
+      "arknights_origins:go_homeland/resistance_when_tamed_surround": true,
+      "arknights_origins:go_homeland/strength_when_vows_surround": true,
+      "arknights_origins:in_my_behalf": true,
+      "arknights_origins:the_lament_of_the_kings/heal_ally": true,
+      "arknights_origins:the_lament_of_the_kings/resistance_ally": true,
+      "arknights_origins:max_health": true,
+      "arknights_origins:shudder_immunity": true,
+      "arknights_origins:unfettered_sharpness/shudder_with_chance": true,
+      "arknights_origins:unfettered_sharpness/true_damage_when_shudder": true,
+      "arknights_origins:extra_attribute_modify": true,
+      "arknights_origins:old_scar/condition_effect": true,
+      "arknights_origins:old_scar/events/effect": true,
+      "arknights_origins:old_scar/events/villager_dead_event/timer": true,
+      "arknights_origins:old_scar/events/villager_dead_event/sender": true,
+      "arknights_origins:old_scar/events/villager_dead_event/condition_action": true,
+      "arknights_origins:old_scar/events/illager_attack_event/timer": true,
+      "arknights_origins:old_scar/events/illager_attack_event/sender": true,
+      "arknights_origins:old_scar/events/illager_attack_event/condition_action": true,
+      "arknights_origins:old_scar/events/in_wither_effect/sender": true,
+      "arknights_origins:old_scar/events/in_wither_effect/condition_action": true
+    },
+    "origins:phantom": {
+      "enabled": true,
+      "origins:phantomize": true,
+      "origins:translucent": true,
+      "origins:phasing": true,
+      "origins:invisibility": true,
+      "origins:burn_in_daylight": true,
+      "origins:hunger_over_time": true,
+      "origins:fragile": true,
+      "origins:phantomize_overlay": true
+    },
+    "touhouorigins:satori_closed_eye": {
+      "enabled": true,
+      "touhouorigins:unconscious_manipulation": true,
+      "touhouorigins:paranoia": true,
+      "touhouorigins:presence_of_no_merit": true,
+      "touhouorigins:reclusive_physique": true,
+      "touhouorigins:distracted_state_of_mind": true
+    },
+    "oco:blessing/moriya_suwako": {
+      "enabled": true,
+      "oco:blessing/reach_increasing": true
+    },
+    "touhouorigins:earth_rabbit": {
+      "enabled": true,
+      "touhouorigins:great_fortune_crest": true,
+      "touhouorigins:natural_luck": true,
+      "touhouorigins:strong_legs": true,
+      "touhouorigins:feeble_nature": true
+    },
+    "origins:avian": {
+      "enabled": true,
+      "origins:slow_falling": true,
+      "origins:fresh_air": true,
+      "origins:like_air": true,
+      "origins:tailwind": true,
+      "origins:lay_eggs": true,
+      "origins:vegetarian": true
+    },
+    "oco:guardian": {
+      "enabled": true,
+      "oco:guardians/upgrade_tip": true,
+      "oco:generic/aquatic": true,
+      "origins:like_water": true,
+      "oco:guardians/surface_weakness": true,
+      "oco:guardians/spikes": true,
+      "oco:generic/guardian_ally": true,
+      "oco:guardians/slippery": true
+    },
+    "touhouorigins:vengeful_spirit": {
+      "enabled": true,
+      "touhouorigins:vengeful_harvest": true,
+      "touhouorigins:searing_rage": true,
+      "touhouorigins:apparition_appetite": true,
+      "touhouorigins:futile_concoctions": true,
+      "touhouorigins:vengeful_spirit_extra": true
+    },
+    "toomanyorigins:withered": {
+      "enabled": true,
+      "toomanyorigins:affliction": true,
+      "toomanyorigins:soul_siphon": true,
+      "origins:nether_spawn": true,
+      "toomanyorigins:hell_raised": true,
+      "toomanyorigins:spirit_strider": true,
+      "toomanyorigins:deathly_digestion": true,
+      "toomanyorigins:unholy": true
+    },
+    "touhouorigins:kappa": {
+      "enabled": true,
+      "touhouorigins:optical_camouflage": true,
+      "touhouorigins:portable_crafting_interface": true,
+      "touhouorigins:aquabatics": true,
+      "touhouorigins:kappa_out_of_water": true,
+      "touhouorigins:soul_snatch": true
+    },
+    "touhouorigins:celestial_immortal": {
+      "enabled": true,
+      "touhouorigins:divine_luck": true,
+      "touhouorigins:lavish_lifestyle": true,
+      "touhouorigins:more_hunger_points": true,
+      "touhouorigins:immortal": true
+    },
+    "touhouorigins:tsukumogami": {
+      "enabled": true,
+      "touhouorigins:choose_your_tool": true,
+      "touhouorigins:artisan_of_animacy": true,
+      "touhouorigins:little_smithy": true
+    },
+    "toomanyorigins:hisskin": {
+      "enabled": true,
+      "toomanyorigins:buildup": true,
+      "toomanyorigins:aerial_stability": true,
+      "toomanyorigins:stubby_legs": true,
+      "toomanyorigins:conductive": true,
+      "toomanyorigins:ailurophobia": true,
+      "toomanyorigins:redirect_lightning_chance": true
+    },
+    "oco:balance/nothing": {
+      "enabled": true,
+      "oco:balance/nothing": true
+    },
+    "oco:borisin": {
+      "enabled": true,
+      "origins:carnivore": true,
+      "oco:borisin/extra_exhaustion": true,
+      "oco:borisin/armor_toughness_increasing": true,
+      "oco:borisin/condition_hurt_decreasing": true,
+      "oco:borisin/moonphase_action": true,
+      "oco:borisin/restrict_armor": true,
+      "oco:borisin/tame_attributes_increasing": true,
+      "oco:borisin/condition_attack_strengthen": true
+    },
+    "oco:blessing/yuma": {
+      "enabled": true,
+      "oco:blessing/fast_food": true
+    },
+    "origins:human": {
+      "enabled": true
+    },
+    "moborigins:evoker": {
+      "enabled": true,
+      "moborigins:summon_fangs": true,
+      "moborigins:lower_totem_chance": true,
+      "moborigins:pillager_aligned": true,
+      "moborigins:illager": true
+    },
+    "oco:blessing/nothing": {
+      "enabled": true,
+      "oco:blessing/nothing": true
+    },
+    "toomanyorigins:swarm": {
+      "enabled": true,
+      "toomanyorigins:hover": true,
+      "toomanyorigins:pollination": true,
+      "toomanyorigins:calming_aura": true,
+      "toomanyorigins:stinging_pains": true,
+      "toomanyorigins:unity": true,
+      "toomanyorigins:beekeeper": true,
+      "origins:arthropod": true
+    },
+    "oco:elder_guardian": {
+      "enabled": true,
+      "oco:generic/aquatic": true,
+      "origins:like_water": true,
+      "moborigins:prismarine_skin": true,
+      "oco:guardians/stronger_spikes": true,
+      "oco:generic/guardian_ally": true,
+      "oco:guardians/phasing": true,
+      "oco:guardians/reputation_increasing": true,
+      "oco:guardians/slippery": true,
+      "oco:guardians/apply_mining_fatigue": true,
+      "oco:guardians/mining_fatigue_immunity": true
+    },
+    "origins:shulk": {
+      "enabled": true,
+      "origins:shulker_inventory": true,
+      "origins:natural_armor": true,
+      "origins:strong_arms": true,
+      "origins:strong_arms_break_speed": true,
+      "origins:no_shield": true,
+      "origins:more_exhaustion": true
+    },
+    "touhouorigins:yuki_onna": {
+      "enabled": true,
+      "touhouorigins:chilling_touch": true,
+      "touhouorigins:deadly_snow": true,
+      "touhouorigins:snow_woman": true,
+      "touhouorigins:ice_cold": true
+    },
+    "oco:super_inventor": {
+      "enabled": true,
+      "oco:super_inventor/condition_action": true,
+      "oco:super_inventor/restrict_armor": true,
+      "oco:super_inventor/avoid_death": true,
+      "oco:super_inventor/night_vision_glasses": true,
+      "oco:super_inventor/hurt_increasing": true,
+      "oco:super_inventor/fire_damage_increase": true
+    },
+    "origins:merling": {
+      "enabled": true,
+      "origins:water_breathing": true,
+      "origins:water_vision": true,
+      "origins:aqua_affinity": true,
+      "origins:like_water": true,
+      "origins:aquatic": true,
+      "origins:conduit_power_on_land": true,
+      "origins:air_from_potions": true,
+      "origins:swim_speed": true
+    },
+    "oco:sennin/tianren": {
+      "enabled": true,
+      "oco:sennin/more_damage_undead": true,
+      "oco:sennin/more_lucky": true,
+      "oco:sennin/have_elytra": true,
+      "oco:sennin/food_restrict": true,
+      "oco:sennin/nether_mob_weak": true,
+      "oco:sennin/attack_undead_fire": true,
+      "oco:sennin/hito_no_hizenten": true,
+      "oco:sennin/prevent_death": true
+    },
+    "origins:arachnid": {
+      "enabled": true,
+      "origins:climbing": true,
+      "origins:master_of_webs": true,
+      "origins:carnivore": true,
+      "origins:fragile": true,
+      "origins:arthropod": true
+    },
+    "oco:wish_kazdel": {
+      "enabled": true,
+      "oco:wish_kazdel/attribute_modifiers": true,
+      "oco:wish_kazdel/good_gift": true,
+      "oco:wish_kazdel/souls_shadow": true,
+      "oco:wish_kazdel/burst_dawn": true
+    },
+    "icarae_origin:icarae": {
+      "enabled": true,
+      "icarae_origin:wings": true,
+      "origins:aerial_combatant": true,
+      "icarae_origin:icarus": true,
+      "icarae_origin:hollow_bones": true,
+      "icarae_origin:flimsy": true,
+      "origins:carnivore": true
+    },
+    "oap:message": {
+      "enabled": true,
+      "oap:message/test_1": true,
+      "oap:message/test_2": true,
+      "oap:message/test_3": true
+    },
+    "oco:blessing/remilia_scarlet": {
+      "enabled": true,
+      "oco:blessing/attack_heal": true
+    },
+    "moborigins:fox": {
+      "enabled": true,
+      "moborigins:timid_creature": true,
+      "moborigins:better_berries": true,
+      "moborigins:careful_gatherer": true,
+      "moborigins:item_collector": true,
+      "moborigins:sly": true,
+      "moborigins:small_fox": true
+    },
+    "moborigins:snowgolem": {
+      "enabled": true,
+      "origins:water_vulnerability": true,
+      "moborigins:temperature": true,
+      "moborigins:overheat": true,
+      "moborigins:melting": true,
+      "moborigins:stronger_snowballs": true,
+      "moborigins:snow_trail": true,
+      "moborigins:frigid_strength": true
+    },
+    "touhouorigins:tsukumogami_menreiki": {
+      "enabled": true,
+      "touhouorigins:tsukumogami_menreiki": true
+    },
+    "moborigins:slime": {
+      "enabled": true,
+      "moborigins:bouncy": true,
+      "moborigins:split": true,
+      "moborigins:small_weak": true,
+      "origins:fall_immunity": true,
+      "moborigins:slimy_color": true,
+      "moborigins:dyeable": true
+    }
+  }
+}

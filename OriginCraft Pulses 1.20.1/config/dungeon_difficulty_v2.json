@@ -1,0 +1,469 @@
+{
+  "meta": {
+    "comment": "IMPORTANT! Make sure to set `allow_customization` to `true` to allow customization of the config",
+    "allow_customization": true,
+    "sanitize_config": true,
+    "rounding_unit": 0.01
+  },
+  "perPlayerDifficulty": {
+    "enabled": true,
+    "counting": "DIMENSION",
+    "entities": [
+      {
+        "entity_matches": {
+          "attitude": "HOSTILE",
+          "entity_id_regex": ".*"
+        },
+        "attributes": [
+          {
+            "attribute": "generic.attack_damage",
+            "operation": "MULTIPLY_BASE",
+            "randomness": 0.0,
+            "value": 0.05
+          },
+          {
+            "attribute": "generic.max_health",
+            "operation": "MULTIPLY_BASE",
+            "randomness": 0.0,
+            "value": 0.1
+          },
+          {
+            "attribute": "generic.knockback_resistance",
+            "operation": "ADDITION",
+            "randomness": 0.0,
+            "value": 0.05
+          }
+        ],
+        "experience_multiplier": 0.01
+      },
+      {
+        "entity_matches": {
+          "attitude": "FRIENDLY",
+          "entity_id_regex": ".*"
+        },
+        "attributes": [
+          {
+            "attribute": "generic.max_health",
+            "operation": "MULTIPLY_BASE",
+            "randomness": 0.0,
+            "value": 0.05
+          },
+          {
+            "attribute": "generic.armor",
+            "operation": "ADDITION",
+            "randomness": 0.0,
+            "value": 1.0
+          }
+        ],
+        "experience_multiplier": 0.01
+      }
+    ]
+  },
+  "difficulty_types": [
+    {
+      "name": "bosses",
+      "entities": [
+        {
+          "entity_matches": {
+            "attitude": "ANY",
+            "entity_id_regex": "(minecraft:(ender_dragon|wither|warden|elder_guardian)|deeperdarker:(stalker|shriek_worm)|soulsweapons:(day_stalker|night_prowler|accursed_lord_boss|draugr_boss|night_shade|returning_knight|chaos_monarch|moonknight)|graveyard:lich|the_bumblezone:bee_queen|bosses_of_mass_destruction:(lich|void_blossom|obsidilith|gauntlet))"
+          },
+          "attributes": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.2,
+              "value": 0.2
+            },
+            {
+              "attribute": "generic.armor",
+              "operation": "ADDITION",
+              "randomness": 0.0,
+              "value": 4.0
+            },
+            {
+              "attribute": "generic.armor_toughness",
+              "operation": "ADDITION",
+              "randomness": 0.5,
+              "value": 2.0
+            },
+            {
+              "attribute": "generic.max_health",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.0,
+              "value": 0.2
+            }
+          ],
+          "experience_multiplier": 0.1
+        }
+      ],
+      "rewards": {
+        "armor": [],
+        "weapons": []
+      }
+    },
+    {
+      "name": "friendly",
+      "parent": "bosses",
+      "entities": [
+        {
+          "entity_matches": {
+            "attitude": "FRIENDLY",
+            "entity_id_regex": ".*"
+          },
+          "attributes": [
+            {
+              "attribute": "generic.armor",
+              "operation": "ADDITION",
+              "randomness": 0.5,
+              "value": 4.0
+            },
+            {
+              "attribute": "generic.max_health",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.5,
+              "value": 0.2
+            },
+            {
+              "attribute": "generic.movement_speed",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.0,
+              "value": 0.02
+            }
+          ],
+          "experience_multiplier": 0.02
+        }
+      ],
+      "rewards": {
+        "armor": [],
+        "weapons": []
+      }
+    },
+    {
+      "name": "overworld",
+      "parent": "friendly",
+      "entities": [
+        {
+          "entity_matches": {
+            "attitude": "ANY",
+            "entity_id_regex": ".*"
+          },
+          "attributes": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.5,
+              "value": 0.1
+            },
+            {
+              "attribute": "generic.armor",
+              "operation": "ADDITION",
+              "randomness": 0.5,
+              "value": 2.0
+            },
+            {
+              "attribute": "generic.max_health",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.2,
+              "value": 0.1
+            }
+          ],
+          "experience_multiplier": 0.05
+        }
+      ],
+      "rewards": {
+        "armor": [],
+        "weapons": []
+      }
+    },
+    {
+      "name": "nether",
+      "parent": "friendly",
+      "entities": [
+        {
+          "entity_matches": {
+            "attitude": "ANY",
+            "entity_id_regex": ".*"
+          },
+          "attributes": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.2,
+              "value": 0.15
+            },
+            {
+              "attribute": "generic.armor",
+              "operation": "ADDITION",
+              "randomness": 0.2,
+              "value": 5.0
+            },
+            {
+              "attribute": "generic.max_health",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.2,
+              "value": 0.15
+            },
+            {
+              "attribute": "generic.armor_toughness",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.5,
+              "value": 2.0
+            }
+          ],
+          "spawners": {
+            "spawn_range_multiplier": 0.5,
+            "spawn_count_multiplier": 0.5,
+            "max_nearby_entities_multiplier": 0.5,
+            "min_spawn_delay_multiplier": -0.2,
+            "max_spawn_delay_multiplier": -0.2,
+            "required_player_range_multiplier": 0.5
+          },
+          "experience_multiplier": -0.2
+        }
+      ],
+      "rewards": {
+        "armor": [],
+        "weapons": []
+      }
+    },
+    {
+      "name": "the_end",
+      "parent": "friendly",
+      "entities": [
+        {
+          "entity_matches": {
+            "attitude": "ANY",
+            "entity_id_regex": ".*"
+          },
+          "attributes": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.5,
+              "value": 0.3
+            },
+            {
+              "attribute": "generic.armor",
+              "operation": "ADDITION",
+              "randomness": 0.25,
+              "value": 8.0
+            },
+            {
+              "attribute": "generic.max_health",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.2,
+              "value": 0.5
+            },
+            {
+              "attribute": "generic.armor_toughness",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.0,
+              "value": 2.0
+            }
+          ],
+          "experience_multiplier": 0.0
+        }
+      ],
+      "rewards": {
+        "armor": [],
+        "weapons": []
+      }
+    },
+    {
+      "name": "otherside",
+      "parent": "friendly",
+      "entities": [
+        {
+          "entity_matches": {
+            "attitude": "ANY",
+            "entity_id_regex": ".*"
+          },
+          "attributes": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.0,
+              "value": 0.2
+            },
+            {
+              "attribute": "generic.armor",
+              "operation": "ADDITION",
+              "randomness": 0.2,
+              "value": 5.0
+            },
+            {
+              "attribute": "generic.max_health",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.25,
+              "value": 0.4
+            },
+            {
+              "attribute": "generic.armor_toughness",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.2,
+              "value": 5.0
+            }
+          ],
+          "experience_multiplier": 0.0
+        }
+      ],
+      "rewards": {
+        "armor": [],
+        "weapons": []
+      }
+    },
+    {
+      "name": "the_bumblezone",
+      "parent": "friendly",
+      "entities": [
+        {
+          "entity_matches": {
+            "attitude": "ANY",
+            "entity_id_regex": ".*"
+          },
+          "attributes": [
+            {
+              "attribute": "generic.armor",
+              "operation": "ADDITION",
+              "randomness": 0.5,
+              "value": 4.0
+            },
+            {
+              "attribute": "generic.max_health",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.0,
+              "value": 0.25
+            }
+          ],
+          "experience_multiplier": -0.25
+        }
+      ],
+      "rewards": {
+        "armor": [],
+        "weapons": []
+      }
+    },
+    {
+      "name": "deeper_down",
+      "parent": "friendly",
+      "entities": [
+        {
+          "entity_matches": {
+            "attitude": "ANY",
+            "entity_id_regex": ".*"
+          },
+          "attributes": [
+            {
+              "attribute": "generic.attack_damage",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.2,
+              "value": 0.5
+            },
+            {
+              "attribute": "generic.armor",
+              "operation": "ADDITION",
+              "randomness": 0.2,
+              "value": 15.0
+            },
+            {
+              "attribute": "generic.max_health",
+              "operation": "MULTIPLY_BASE",
+              "randomness": 0.5,
+              "value": 0.4
+            }
+          ],
+          "experience_multiplier": -0.2
+        }
+      ],
+      "rewards": {
+        "armor": [],
+        "weapons": []
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "world_matches": {
+        "dimension_regex": "minecraft:overworld"
+      },
+      "difficulty": {
+        "name": "overworld",
+        "level": 1
+      },
+      "zones": [
+        {
+          "zone_matches": {
+            "biome_regex": ".*",
+            "biome_tag_regex": ".*",
+            "structure_id": "minecraft:stronghold"
+          },
+          "difficulty": {
+            "name": "overworld",
+            "level": 2
+          }
+        }
+      ]
+    },
+    {
+      "world_matches": {
+        "dimension_regex": "minecraft:the_nether"
+      },
+      "difficulty": {
+        "name": "nether",
+        "level": 1
+      },
+      "zones": []
+    },
+    {
+      "world_matches": {
+        "dimension_regex": "minecraft:the_end"
+      },
+      "difficulty": {
+        "name": "the_end",
+        "level": 1
+      },
+      "zones": []
+    },
+    {
+      "world_matches": {
+        "dimension_regex": "deeperdarker:otherside"
+      },
+      "difficulty": {
+        "name": "otherside",
+        "level": 1
+      },
+      "zones": []
+    },
+    {
+      "world_matches": {
+        "dimension_regex": "the_bumblezone:the_bumblezone"
+      },
+      "difficulty": {
+        "name": "the_bumblezone",
+        "level": 1
+      },
+      "zones": []
+    },
+    {
+      "world_matches": {
+        "dimension_regex": "spectrum:deeper_down"
+      },
+      "difficulty": {
+        "name": "deeper_down",
+        "level": 1
+      },
+      "zones": []
+    },
+    {
+      "world_matches": {
+        "dimension_regex": "graveyard:past"
+      },
+      "difficulty": {
+        "name": "overworld",
+        "level": 1
+      },
+      "zones": []
+    }
+  ]
+}

@@ -1,0 +1,2597 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "spectrum"
+	group: "17F27AA84A0F1963"
+	icon: "minecraft:amethyst_cluster"
+	id: "2C8825F8F90B4A53"
+	order_index: 1
+	quest_links: [{
+		id: "5A975ED4267FA920"
+		linked_quest: "371AE0856C10BE2C"
+		x: 9.5d
+		y: 15.5d
+	}]
+	quests: [
+		{
+			dependencies: ["371AE0856C10BE2C"]
+			description: [
+				"获得七彩基座后便解锁了宝石粉碎配方"
+				"铁砧下砸高度越高 一次性丢出来可以粉碎的物品越多"
+				"对应的宝石块可以粉碎成一个宝石粉末"
+				"对应的宝石碎片可以粉碎成两个宝石粉末"
+				"宝石粉末在之后的合成中需要大量使用"
+			]
+			icon: "spectrum:pedestal_basic_citrine"
+			id: "77656E82383FA8C3"
+			rewards: [
+				{
+					count: 64
+					id: "12341B9CBC2DD395"
+					item: "minecraft:smooth_basalt"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "6B3707D048DE22EE"
+					item: "minecraft:calcite"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					id: "54307C9D6DAA3EE0"
+					item: "spectrum:pedestal_basic_topaz"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "323ECCDD5E15BB0D"
+					item: "spectrum:pedestal_basic_amethyst"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2454468122D46000"
+					item: "spectrum:pedestal_basic_citrine"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["77656E82383FA8C3"]
+			description: [
+				"光谱的祭坛中将物品摆放完毕后"
+				"使用画笔右键祭坛开始合成仪式"
+			]
+			hide_details_until_startable: false
+			id: "4292E823BBF014DB"
+			rewards: [{
+				id: "0FE24BD7B4CF95F4"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "094D5581D6F78777"
+				item: "spectrum:paintbrush"
+				type: "item"
+			}]
+			title: "\"这将是你迈向全新合成的一大步\""
+			x: 9.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4292E823BBF014DB"]
+			description: ["也可以当作便携工作台使用"]
+			id: "6E5062ED40DA9F53"
+			rewards: [{
+				id: "4F9AC0781D79E364"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "7D0F810557368383"
+				item: "spectrum:crafting_tablet"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6E5062ED40DA9F53"]
+			description: ["将三种宝石按照黄玉，紫水晶，黄宝石的顺序放入祭坛，并激活祭坛，就可以将祭坛升级为CMY变种，以应对接下来的合成（完成升级后请挖下一次祭坛以解锁任务进度）"]
+			id: "146E544EE5C43363"
+			rewards: [{
+				id: "184FAA95366660FF"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "583A182B3A55C73C"
+				item: "spectrum:pedestal_all_basic"
+				type: "item"
+			}]
+			title: "CMY升级"
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["146E544EE5C43363"]
+			description: [
+				"打开CMY合成界面点击i以取得祭坛升级投影并进行升级"
+				"或者使用《七彩世界》书中的投影来实现升级"
+				"搭建完成请右键打开祭坛合成面板来取得&5《漏斗魔法》&r进度"
+				"{@pagebreak}"
+			]
+			id: "5437BD96A2DFAAF9"
+			rewards: [{
+				id: "1078CD79924377D5"
+				type: "xp"
+				xp: 10
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "spectrum:build_basic_pedestal_structure"
+				criterion: ""
+				id: "236D5D6217295F0F"
+				type: "advancement"
+			}]
+			title: "祭坛搭建"
+			x: 16.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5437BD96A2DFAAF9"]
+			description: [
+				"火花石在主世界Y=70~-19的地方都有分布 "
+				"在海拔相对高的地方尤为常见"
+			]
+			id: "252FD55A45CB4C25"
+			rewards: [{
+				id: "23F7E4EFDF9EE215"
+				type: "xp"
+				xp: 10
+			}]
+			size: 1.0d
+			tasks: [
+				{
+					id: "03B60E425431B85F"
+					item: "spectrum:shimmerstone_gem"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:collect_shimmerstone"
+					criterion: ""
+					id: "6CA594BC5909CAE3"
+					type: "advancement"
+				}
+			]
+			title: "亮闪闪的宝石"
+			x: 16.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["252FD55A45CB4C25"]
+			description: [
+				"不可思议 你创造了一种新的生命"
+				"&m快拿着它毁灭世界"
+			]
+			icon: "spectrum:bottle_of_fading"
+			id: "65596F5BD85A30E1"
+			rewards: [
+				{
+					count: 5
+					id: "77F63D9CACB546BF"
+					item: "minecraft:glass_bottle"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "3AB28CAB1FB285E2"
+					item: "minecraft:melon"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					advancement: "spectrum:craft_bottle_of_fading"
+					criterion: ""
+					id: "24E87ABD85CF4DF3"
+					type: "advancement"
+				}
+				{
+					id: "3CDEBC38249FA73C"
+					item: "spectrum:bottle_of_fading"
+					type: "item"
+				}
+			]
+			title: "\"我 我干了什么\""
+			x: 16.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["65596F5BD85A30E1"]
+			description: [
+				"将微生物瓶放置于树叶以及各种作物方块边上静待其蔓延"
+				"蔓延后的消逝微生物方块可以通过破坏获得植本质（所有的微生物产物都可以用时运工具增加掉落数量）"
+				"也可以通过玻璃瓶收回实现微生物瓶的复制"
+				"&o&l&4注意！！所有种类的微生物用完后一定要记得回收！！！不然可能蔓延然后导致你的世界产生不可挽回的后果！！！"
+			]
+			id: "3149141EE74F1448"
+			rewards: [{
+				id: "4A8B3E1C0E74D547"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "320A8F74AD7A4650"
+					item: "spectrum:vegetal"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:collect_vegetal"
+					criterion: ""
+					id: "6ACB2C8A912199DA"
+					type: "advancement"
+				}
+			]
+			title: "这或许是一种微生物的排泄。。物"
+			x: 16.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3149141EE74F1448"]
+			description: [
+				"将树苗种植之后采集树叶就可以获得对应颜色的颜料且低概率获得对应颜色的树苗"
+				"光谱的颜料可以合成原版染料以及是之后合成所需的物品"
+				"使用带有时运的工具挖掘树叶会增加掉落的染料数量"
+			]
+			id: "4B4A36621EF712FC"
+			rewards: [{
+				id: "0AE18322A8EAC38F"
+				type: "xp"
+				xp: 10
+			}]
+			size: 1.0d
+			tasks: [
+				{
+					id: "476BA8B0D9F3A36A"
+					item: "spectrum:red_sapling"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:craft_colored_sapling"
+					criterion: ""
+					id: "0550ADE4076D3956"
+					type: "advancement"
+				}
+			]
+			title: "带颜色的树苗"
+			x: 21.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["4B4A36621EF712FC"]
+			description: [
+				"除了棕色与黑色的树苗 其他所有颜色的树苗都可以在目前阶段合成 或者&l&4在世界上随机生成&r"
+				"请搜集每一种颜色颜料"
+				"&2&lTIPS:蜜蜂维度的蜂后可以协助你进行原版染料的转换以合成不同颜色的树苗 这会大大节省你跑图寻找各种生成在世界上的染料树的时间&r&o&m&a&r"
+			]
+			id: "2E36737B2CA3EB3B"
+			rewards: [
+				{
+					id: "1BC9E51F0FC49486"
+					item: "spectrum:orange_sapling"
+					type: "item"
+				}
+				{
+					id: "68E50DB4201662C4"
+					item: "spectrum:red_sapling"
+					type: "item"
+				}
+				{
+					id: "18D59902FE127BD5"
+					item: "spectrum:magenta_sapling"
+					type: "item"
+				}
+				{
+					id: "12DA7CC9E7FA9CBB"
+					item: "spectrum:light_blue_sapling"
+					type: "item"
+				}
+				{
+					id: "3DFE2A869F351CEC"
+					item: "spectrum:yellow_sapling"
+					type: "item"
+				}
+				{
+					id: "1022DFA7F9C18A1D"
+					item: "spectrum:lime_sapling"
+					type: "item"
+				}
+				{
+					id: "51F310408C1834A5"
+					item: "spectrum:pink_sapling"
+					type: "item"
+				}
+				{
+					id: "3CDB8706B3F72C3D"
+					item: "spectrum:cyan_sapling"
+					type: "item"
+				}
+				{
+					id: "20819369363EB32E"
+					item: "spectrum:purple_sapling"
+					type: "item"
+				}
+				{
+					id: "322605B0A446B5F1"
+					item: "spectrum:blue_sapling"
+					type: "item"
+				}
+				{
+					id: "669EE44366D41EA2"
+					item: "spectrum:green_sapling"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "129EE1C57407EB43"
+					item: "spectrum:red_pigment"
+					type: "item"
+				}
+				{
+					id: "16291AB59B51A82F"
+					item: "spectrum:orange_pigment"
+					type: "item"
+				}
+				{
+					id: "7E18EA06185EBC6F"
+					item: "spectrum:magenta_pigment"
+					type: "item"
+				}
+				{
+					id: "737800DA4A325AFC"
+					item: "spectrum:light_blue_pigment"
+					type: "item"
+				}
+				{
+					id: "51DC2CC4663947FD"
+					item: "spectrum:yellow_pigment"
+					type: "item"
+				}
+				{
+					id: "04DF5B39439C869F"
+					item: "spectrum:lime_pigment"
+					type: "item"
+				}
+				{
+					id: "60EA945591CEB439"
+					item: "spectrum:pink_pigment"
+					type: "item"
+				}
+				{
+					id: "7A5859E500AF2D79"
+					item: "spectrum:cyan_pigment"
+					type: "item"
+				}
+				{
+					id: "70E5D5320406E6E6"
+					item: "spectrum:purple_pigment"
+					type: "item"
+				}
+				{
+					id: "6294217463F2C9AC"
+					item: "spectrum:blue_pigment"
+					type: "item"
+				}
+				{
+					id: "36B19264C0814B01"
+					item: "spectrum:green_pigment"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:collect_all_basic_pigments_besides_brown"
+					criterion: ""
+					icon: "minecraft:brown_dye"
+					id: "455CAD8034CE80A1"
+					type: "advancement"
+				}
+			]
+			title: "搜集所有的颜料！"
+			x: 21.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2E36737B2CA3EB3B"]
+			description: [
+				"获得融合圣坛后请通过&5《七彩世界》&r投影搭建祭坛"
+				"右键中心祭坛解锁&l&4强大的显示&r进度"
+				"空手右键可将祭坛上物品依次取下"
+				"一次仪式&4&l最多容纳一组物品&r&4&r"
+				"融合神龛也可以用来改变天气或者制造多种饰品"
+			]
+			id: "7C680756F428E159"
+			rewards: [
+				{
+					count: 16
+					id: "43CC8770531A641A"
+					item: "spectrum:topaz_shard"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "27199F5558F3A846"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "4614CBC88B72458A"
+					item: "spectrum:citrine_shard"
+					type: "item"
+				}
+				{
+					id: "54EC4EFECE555083"
+					item: "minecraft:lava_bucket"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6F4835FFEBA6A3E8"
+					item: "spectrum:fusion_shrine_basalt"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1891C68080EC5043"
+					item: "spectrum:fusion_shrine_calcite"
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "spectrum:build_fusion_shrine"
+					criterion: ""
+					id: "27396152AB3C879E"
+					type: "advancement"
+				}
+			]
+			x: 21.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7C680756F428E159"]
+			description: [
+				"将黄水晶 黄玉 紫水晶放入融合圣坛"
+				"然后使用熔岩桶右键祭坛倒入岩浆 接下来等待&4&l新月的午夜&r&r"
+				"在一阵爆炸声中宝石产生了完美的融合"
+			]
+			id: "247A820F2566CB8D"
+			rewards: [{
+				id: "31B8F8A57A740965"
+				type: "xp"
+				xp: 10
+			}]
+			size: 1.0d
+			tasks: [
+				{
+					id: "55A5F9F05D3012FF"
+					item: "spectrum:onyx_shard"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:create_onyx_shard"
+					criterion: ""
+					id: "41EDAAE1D4B9831B"
+					type: "advancement"
+				}
+			]
+			title: "这是一种全新的纯黑的宝石！"
+			x: 21.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["247A820F2566CB8D"]
+			description: ["把缟玛瑙碎片放入CMY祭坛进行升级"]
+			id: "2D5C6FE6ECF95CF1"
+			size: 1.0d
+			tasks: [
+				{
+					id: "252D72675042950B"
+					item: "spectrum:pedestal_onyx"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:craft_onyx_pedestal"
+					criterion: ""
+					id: "09596709E966DD5B"
+					type: "advancement"
+				}
+			]
+			title: "从优雅中堕落"
+			x: 21.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2D5C6FE6ECF95CF1"]
+			description: [
+				"&0&l建造完全的缟玛瑙祭坛结构&r&r"
+				"这是一次革新 你的魔法神殿已经初具规模"
+				"同第一次升级那样获得全新的知识"
+			]
+			id: "0C4B3CC8EE8CA0BA"
+			size: 1.0d
+			tasks: [{
+				advancement: "spectrum:midgame/build_advanced_pedestal_structure"
+				criterion: ""
+				id: "50D5CBFCE540D182"
+				type: "advancement"
+			}]
+			title: "祭坛升级"
+			x: 27.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0C4B3CC8EE8CA0BA"]
+			description: ["这是一种颜色诡异的树苗 运用缟玛瑙粉末来获得这种世界上不会自然生成的树苗"]
+			id: "112706358E1E9480"
+			size: 1.0d
+			tasks: [
+				{
+					id: "73389EFF3AF71927"
+					item: "spectrum:brown_sapling"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:midgame/craft_something_brown"
+					criterion: ""
+					id: "421129F0A38A411A"
+					type: "advancement"
+				}
+			]
+			x: 33.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["112706358E1E9480"]
+			description: ["自此你成功的搜集了十二种颜色的颜料"]
+			id: "489FCC62C516D323"
+			size: 1.0d
+			tasks: [
+				{
+					id: "01167DF420ECF3BF"
+					item: "spectrum:brown_pigment"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:collect_all_basic_pigments"
+					criterion: ""
+					id: "252785A2295C69F8"
+					type: "advancement"
+				}
+			]
+			x: 33.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["489FCC62C516D323"]
+			description: [
+				"这种剧毒的作物只会在沼泽里自然生成"
+				"可以种植在上方有水的&l&7粘土块&r&r上"
+				"在成长时会使周围的&l&7粘土块&r&r变为泥土"
+				"所以请保证种植环境中有足够多的&l&7粘土块&r&r"
+			]
+			id: "2B651FBE314731B3"
+			size: 1.0d
+			tasks: [
+				{
+					id: "313E8A2E5DAAB795"
+					item: "spectrum:quitoxic_reeds"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:collect_quitoxic_reeds"
+					criterion: ""
+					id: "17C46EB9EC5A19AA"
+					type: "advancement"
+				}
+			]
+			x: 39.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["460CBFFA391314F1"]
+			description: [
+				"物如其名 这种用祛毒甘蔗&d经过铁砧粉碎&r获得的粉末所制成的物品拥有极其庞大的容量"
+				"但是弊端是只能装载一种物品"
+				"将物品在背包中右键无底袋放入以绑定该物品"
+				"拿在手上右键丢出装载物品"
+				"可以潜行右键使其成为方块形式在世界上"
+				"可以与漏斗交互"
+				"力量附魔可以大大提升容量&m&4（每级加一个0）&r&r "
+			]
+			id: "567ABDB1D704BE39"
+			size: 1.0d
+			tasks: [{
+				id: "7BA3F3647BDA5E67"
+				item: {
+					Count: 1
+					id: "spectrum:bottomless_bundle"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "无底袋"
+			x: 33.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["489FCC62C516D323"]
+			description: [
+				"美人鱼宝石会自然生成在海底的美人鱼草上"
+				"当成熟时 &3宝石会脱落并漂浮在水面&r上"
+				"你或许在前期就已经获得了这种宝石"
+				"可以使用美人鱼宝石在水底种植美人鱼草"
+				"可以通过骨粉进行大量繁殖"
+			]
+			id: "3895984331FFB308"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5D20654E20B1FEEB"
+					item: "spectrum:mermaids_gem"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:collect_mermaids_gem"
+					criterion: ""
+					id: "2D31985CF8A31032"
+					type: "advancement"
+				}
+			]
+			title: "贝壳一样的植物"
+			x: 39.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["489FCC62C516D323"]
+			description: [
+				"在夜晚手持&6望远镜和带有夜视buff&r会增加周围刷新流星的几率（基础10% 提升至40%）"
+				"流星会在世界上散发出粒子效果以方便寻找"
+				"直接击打流星会获得星尘以及副产物和极少量的“流星”"
+				"可以潜行右键来拾取掉落在世界上的流星"
+				"使用&5铁砧粉碎&r来必定获得“流星”"
+			]
+			id: "680BE389E0FEFF34"
+			rewards: [
+				{
+					id: "2235D543DA726C83"
+					item: "spectrum:shooting_star_gemstone"
+					type: "item"
+				}
+				{
+					id: "52A4C48ED29D8AE2"
+					item: "spectrum:shooting_star_pristine"
+					type: "item"
+				}
+				{
+					id: "1A8252AD437DD7F5"
+					item: "spectrum:shooting_star_colorful"
+					type: "item"
+				}
+				{
+					id: "2FFC2A8EDD177F1A"
+					item: "spectrum:shooting_star_fiery"
+					type: "item"
+				}
+				{
+					id: "2C694F86D1BD8074"
+					item: "spectrum:shooting_star_glistering"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "7899259D2E2497A9"
+					item: "spectrum:star_fragment"
+					type: "item"
+				}
+				{
+					id: "5DD18FB0BEBF7C84"
+					item: "spectrum:stardust"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:collect_star_fragment"
+					criterion: ""
+					id: "62253A6BE9A877D2"
+					type: "advancement"
+				}
+			]
+			title: "来自天空的赠礼"
+			x: 27.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3895984331FFB308"]
+			description: [
+				"泡在这种神奇的流体水晶中来获得&5流体魔法&r进度"
+				"这种神奇的液体与水接触会生成&l方解石&r 自身会变为&3寒霜水晶&r"
+				"与岩浆接触会生成&0深板岩圆石&r"
+				"自身会变为&4炽热水晶&r"
+				"任何花泡在其中会变为&d共振百合&r"
+				"&0&m&l老版本的材质是紫色流体现在这个版本的颜色像脑子一样看饿了&r&r&r"
+			]
+			id: "4ADBE3D5B9EA79E0"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7E087A480C65422B"
+					item: "spectrum:liquid_crystal_bucket"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:midgame/enter_liquid_crystal"
+					criterion: ""
+					id: "789217F0F2AAB3BB"
+					type: "advancement"
+				}
+			]
+			title: "“香香的 暖暖的 闪闪的”"
+			x: 33.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3895984331FFB308"]
+			description: [
+				"绯红矿石自然生成在下界"
+				"过多的绯红物品在你的背包里会让你的跳跃变得艰难"
+				"挖掘绯红矿石时会掉落大量绯红碎片"
+				"有极小概率掉落&4绯红宝石&r"
+				"获得一次绯红宝石后便可以使用绯红碎片与绿宝石合成绯红宝石"
+			]
+			id: "579E7CE2C0FC5A73"
+			rewards: [{
+				count: 5
+				id: "3A15EB06E80B74D9"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			size: 1.0d
+			tasks: [
+				{
+					id: "50685D7CC15FDC04"
+					item: "spectrum:stratine_fragments"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:midgame/collect_stratine"
+					criterion: ""
+					id: "1E20729F18D752C2"
+					type: "advancement"
+				}
+				{
+					id: "0900DAD25573EEE0"
+					item: "spectrum:stratine_gem"
+					type: "item"
+				}
+			]
+			title: "重力魔法"
+			x: 39.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3895984331FFB308"]
+			description: [
+				"和水接触产出泥土"
+				"和液体水晶接触产出粘土"
+				"和岩浆接触产出深板岩圆石"
+			]
+			id: "3B14C17F95179BDB"
+			size: 1.0d
+			tasks: [{
+				id: "778EAB9335BCEB11"
+				item: "spectrum:mud_bucket"
+				type: "item"
+			}]
+			title: "Mud"
+			x: 45.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["579E7CE2C0FC5A73"]
+			description: ["&4&l血量越低 伤害越高&r&o&4&r"]
+			id: "7D3195CCC8E22284"
+			size: 1.0d
+			tasks: [{
+				id: "3382E37B31241FF0"
+				item: "spectrum:jeopardant"
+				type: "item"
+			}]
+			title: "血红胭脂"
+			x: 45.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"579E7CE2C0FC5A73"
+				"4ADBE3D5B9EA79E0"
+			]
+			description: [
+				"全新的附魔方式"
+				"但是代价是大量的经验"
+			]
+			id: "49EBD7895F173822"
+			size: 1.0d
+			tasks: [{
+				id: "06214C9C229BEE0C"
+				item: "spectrum:enchanter"
+				type: "item"
+			}]
+			title: "更好的附魔台"
+			x: 33.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["49EBD7895F173822"]
+			description: [
+				"使用&5《七彩世界》&r投影搭建全新的注魔祭坛"
+				"搭建完成后在四个池子里分别倒入一桶&9液体水晶&r并静待其蔓延"
+				"最后右击祭坛方块来取得进度"
+			]
+			id: "316075004F7D6AA0"
+			size: 1.0d
+			tasks: [{
+				advancement: "spectrum:midgame/build_enchanting_structure"
+				criterion: ""
+				icon: "spectrum:item_bowl_basalt"
+				id: "6EDB73AB2CE95182"
+				type: "advancement"
+			}]
+			title: "搭建附魔基座结构"
+			x: 27.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["316075004F7D6AA0"]
+			description: [
+				"拿在手上潜行右键将经验存入经验宝石"
+				"右键将经验取出"
+				"使用注魔基座时&4无法直接汲取你自身经验&r"
+				"请保证含有足够经验的经验宝石右键放置于中央祭坛上以进行仪式"
+				"按照配方将主要物品放置于中央祭坛上 "
+				"次要物品分别放置于四周物品基座上"
+				"&4&l效率附魔可以为经验宝石增加经验容量"
+				"&4&l快速装填附魔可以加快取存经验速度&r&r&r&r"
+			]
+			id: "3C7AD168F3757FC7"
+			size: 1.0d
+			tasks: [{
+				id: "3DE6151F2C534CBA"
+				item: "spectrum:knowledge_gem"
+				type: "item"
+			}]
+			x: 27.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3C7AD168F3757FC7"]
+			description: [
+				"通过搜集世界上不同的物品以解锁注魔祭坛创造附魔书的配方"
+				"&4&o低等级的附魔书可以用对应颜料升级&r&r"
+				""
+				"&a四叶草&r："
+				"&e+金锭&r&5四叶草的青睐&r 增加生物掉落稀有掉落物的概率"
+				""
+				"&a美人鱼宝石&r："
+				"&e+海洋之心&r&5bigcatch&r"
+				"（增加钓鱼钓出生物概率的魔咒）仅限于熔岩钓竿(用于从岩浆里钓取资源)&4MoltenRod&r与美人鱼钓竿&4LagoonRod&r"
+				""
+				"&a恶魂之泪&r："
+				"&e+燧石&r&5先发制人&r "
+				"在攻击时如果目标生命值为满，造成额外伤害"
+				""
+				"&a绯红宝石&r："
+				"1:&e+熔岩桶&r&5自动熔炼&r"
+				"挖掘物品时掉落物品熔炼后的版本"
+				"2:&e+苍绿宝石&r&5连锁挖掘&r"
+				"挖掘方块时连锁同类型方块&4（会大量消耗耐久）&r"
+				""
+				""
+				"&a末影珍珠&r&r："
+				"&e+萤石粉&r&5自动收集&r"
+				"破坏方块后所掉落的东西直接放入玩家背包"
+				"&l&4对于容器类方块，只会让容器本身放入背包，其当中所放的物品仍会掉落出来&r&l&r"
+				""
+				"&a黑曜能量粉&r："
+				"1:&e+糖&r&5惯性&r"
+				"减慢挖掘速度 但是一直挖掘同一种方块会逐渐加快"
+				"2:&e+线&r&5快手&r"
+				"减少攻击间隔"
+				""
+				"&a风暴之石&r："
+				"1：&e+绯红碎片&r&5除你武器&r&m(缴械)&r"
+				"有概率让敌人&m（包括玩家）&r掉落他们的装备"
+				"2：&e+燧石&r&5灵魂猎手&r&m（奇珍猎手）&r"
+				"有概率让所有生物掉落他们对应的头颅&4(不兼容抢夺）&r"
+				"3：&e+灵魂沙&r&5害虫防治&r"
+				"破坏被蠹虫侵蚀的方块免于蠹虫的侵扰"
+				"&4（需要淡灰色颜料）&r"
+				""
+				"&a精炼天青石&r："
+				"&e+附魔之瓶&r&5经力旺盛&r"
+				"增加生物被杀死所掉落的经验"
+				""
+				"&a铁锭&r："
+				"&e+燧石&r&5重击增强&r"
+				"使暴击伤害倍率增加50%×附魔等级"
+				"&4(需要黑色颜料）&r"
+				""
+				"&a钻石&r"
+				"&e+红石&r&5狙击手&r"
+				"增加弹射物的速度"
+				""
+				"&a原生下界合金&r"
+				"&e+深邃之石碎片&r&5坚不可摧&r&r"
+				"字面意思 使物品坚不可摧"
+				""
+				"&a苍绿宝石&r"
+				"&e+共鸣碎片&r&5共振&r"
+				"更高等级的精准采集 可以采集例如刷怪笼水晶母岩等"
+				"更多原版附魔请查询&5《七彩世界》&r附魔章节"
+			]
+			id: "14FD05501BE46D4A"
+			size: 1.0d
+			tasks: [{
+				id: "1EE5972527327B15"
+				type: "checkmark"
+			}]
+			x: 21.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["2D5C6FE6ECF95CF1"]
+			description: [
+				"使用附魔画布在背包中右键任何带有附魔的物品就可以把附魔从这种物品上扒下来"
+				"再次右键同种物品就可以实现附魔的转移"
+				"&4需要幻翼膜+紫色颜料来解锁附魔画布的合成配方&r"
+			]
+			id: "5B540CB7725CBE65"
+			rewards: [{
+				id: "2355A6127DC8B3EE"
+				type: "xp"
+				xp: 100
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "647A95CBDC811BE8"
+				item: "spectrum:enchantment_canvas"
+				type: "item"
+			}]
+			title: "附魔画布"
+			x: 16.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["579E7CE2C0FC5A73"]
+			description: [
+				"从下界的绯红产物中培育出的新型微生物"
+				"他们以黑曜石为食"
+				"&l&4&m疯狂星期四V我五十&r&r&r"
+			]
+			id: "421A05847ED2FDF1"
+			rewards: [{
+				count: 16
+				id: "75617B3B01946223"
+				item: "minecraft:obsidian"
+				type: "item"
+			}]
+			size: 1.0d
+			tasks: [
+				{
+					id: "21DAC86EBDFC6EE6"
+					item: "spectrum:bottle_of_failing"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:midgame/craft_bottle_of_failing"
+					criterion: ""
+					id: "38DBC592B4202541"
+					type: "advancement"
+				}
+			]
+			title: "好饿好饿好饿好饿好饿好饿"
+			x: 39.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["421A05847ED2FDF1"]
+			description: [
+				"侵蚀微生物之瓶食用黑曜石后剩下的产物"
+				"&4&l一定一定要记得收回&r&r"
+			]
+			id: "59EE0777E4576F72"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3EDD1F6D99FAE472"
+					item: "spectrum:neolith"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:midgame/collect_neolith"
+					criterion: ""
+					id: "1057C50AFA64EFF5"
+					type: "advancement"
+				}
+			]
+			title: "黑曜石被腐蚀后的残骸"
+			x: 33.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["59EE0777E4576F72"]
+			description: [
+				"在晴天的正午将三种水晶，黑曜能量粉，以及缟玛瑙放入融合圣坛 并倒入一桶液体水晶"
+				"便会产生午夜畸变 "
+				"可惜这是一次失败的实验 它在背包里会快速腐败成火药 请将其放入容器中进行保存&a（可以在融合圣坛使用一份午夜畸变一份黄金一份下界合金碎片一桶岩浆合成一份下界合金）&r"
+				"在实验进行中周围会劈下&l&e闪电&r&r "
+				"实验结束后祭坛上会产出&l&4午夜溶液&r"
+				"这是一种具有极高的腐蚀性的液体"
+				"&4&l请在实验用高硬度方块做好隔离！！！最小范围是以融合圣坛的多结构方块为中心往外三格（玄武石和方解石即可）&r&r"
+				"&m防止这个仪式对你的基地造成惨痛的损伤&r"
+			]
+			id: "7208AEF0CD91B2EE"
+			size: 1.0d
+			tasks: [
+				{
+					id: "44BA13B6F2E12DD9"
+					item: "spectrum:midnight_aberration"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:midgame/create_midnight_aberration"
+					criterion: ""
+					id: "72B0E961D7B15DE6"
+					type: "advancement"
+				}
+			]
+			title: "最白的黑"
+			x: 33.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["7208AEF0CD91B2EE"]
+			description: [
+				"午夜溶液会把沙与土类的物品感染成&0&l黑暗物质&r&r并蔓延一段距离"
+				"与水接触会把水变成&l&0黑暗物质&r&r"
+				"与岩浆接触会生成&6陶瓦&r"
+				"泡在午夜溶液中会受到伤害并且失明"
+				"与液体水晶接触会把液体水晶感染成午夜溶液"
+				"可在&l&eREI&r&r中查看将物品丢入午夜溶液进行转换的配方"
+			]
+			id: "0E643FA73CEF6D87"
+			size: 1.0d
+			tasks: [{
+				id: "296D41634AFA9A8A"
+				item: "spectrum:midnight_solution_bucket"
+				type: "item"
+			}]
+			title: "纯黑的液体"
+			x: 39.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["0E643FA73CEF6D87"]
+			description: ["任何生物（&m包括玩家&r）&4&l在午夜溶液中死亡会掉落午夜残片&r&r"]
+			id: "76A1803FDBD05365"
+			size: 1.0d
+			tasks: [
+				{
+					id: "69A45B2493B49E4F"
+					item: "spectrum:midnight_chip"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:midgame/collect_midnight_chip"
+					criterion: ""
+					id: "65E2C46A1F340E73"
+					type: "advancement"
+				}
+			]
+			title: "生物的灵魂碎片"
+			x: 45.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["482AC91FEE0C0F1F"]
+			description: [
+				"使用&5《七彩世界》&r的投影搭建灵魂灌注器结构"
+				"拿着任意物品右键灵魂灌注器来取得进度"
+				"&aTIP：缟玛瑙风铃类似于孢子花 上方必须有物品提供吊顶&r"
+			]
+			id: "2BD383BF2F6899B0"
+			size: 1.0d
+			tasks: [
+				{
+					id: "55EB9B0E0C94699F"
+					item: "spectrum:spirit_instiller"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:midgame/build_spirit_instiller_structure"
+					criterion: ""
+					id: "06FB02C8F972FAB8"
+					type: "advancement"
+				}
+			]
+			x: 51.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["59EE0777E4576F72"]
+			description: [
+				"这种矿石会在雷劈之地形成"
+				"可以尝试在雷雨天用避雷针定点生成"
+			]
+			id: "644B2E49E5160B1A"
+			size: 1.0d
+			tasks: [
+				{
+					id: "438BB9BA82AFA82E"
+					item: "spectrum:storm_stone"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:midgame/collect_storm_stone"
+					criterion: ""
+					id: "5D1F4F60E83B49AC"
+					type: "advancement"
+				}
+			]
+			title: "左零右火"
+			x: 27.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["644B2E49E5160B1A"]
+			description: [
+				"长按潜行并在合适的时机松开起跳"
+				"&5力量&r可以增加跳跃高度"
+				"&5摔落保护&r&r可以给予你缓降效果"
+				"&4&m孩子，别笑了来陪我&r&r"
+			]
+			id: "0F93682FCE785B4C"
+			size: 1.0d
+			tasks: [{
+				id: "322CC718AF34D6F6"
+				item: "spectrum:take_off_belt"
+				type: "item"
+			}]
+			title: "WHAT CAN I SAY"
+			x: 27.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["644B2E49E5160B1A"]
+			description: [
+				"该物品可以自动收集从母岩上长出的三种宝石"
+				"&l请注意区块加载问题&r"
+			]
+			id: "3BE36283E6944FB4"
+			size: 1.0d
+			tasks: [{
+				id: "1F48109E863B861B"
+				item: "spectrum:crystal_apothecary"
+				type: "item"
+			}]
+			x: 33.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["76A1803FDBD05365"]
+			description: ["这种矿石分布在主世界的基岩层附近"]
+			id: "4C9C2CA87565F3FC"
+			size: 1.0d
+			tasks: [
+				{
+					advancement: "spectrum:midgame/collect_azurite"
+					criterion: ""
+					id: "23FB391FD06CB8AB"
+					type: "advancement"
+				}
+				{
+					id: "21D8D106A878BAA3"
+					item: "spectrum:raw_azurite"
+					type: "item"
+				}
+			]
+			title: "蔚蓝的天空被埋藏进了地底"
+			x: 51.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["4C9C2CA87565F3FC"]
+			description: [
+				"使用四份天青石 一份黑曜能量粉 一份钻石"
+				"然后倒上一桶水在融合圣坛中合成精炼天青石"
+			]
+			id: "482AC91FEE0C0F1F"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0587805B6F791EB2"
+					item: "spectrum:refined_azurite"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:midgame/create_refined_azurite"
+					criterion: ""
+					id: "7F7D424BC63B9CE5"
+					type: "advancement"
+				}
+			]
+			title: "完美的蓝色"
+			x: 51.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["482AC91FEE0C0F1F"]
+			description: [
+				"穿上任意一件蔚蓝饰品来获得&1举盾&r进度"
+				"蔚蓝力场装备可以为你提供额外护盾值 类似于金苹果的黄心"
+				""
+				"&1泡芙发箍&r的合成需要后期获得&b苍绿宝石&r"
+				"该装备不但可以提供蔚蓝护盾"
+				"还可以使用&1一颗蔚蓝护盾&r来免疫一次摔落伤害"
+				"或者一次投射物伤害"
+			]
+			id: "59A368E69ECC5AA5"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5C2EB27753143CCD"
+					item: "spectrum:azure_dike_ring"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "77122BB2A6280C16"
+					item: "spectrum:azure_dike_belt"
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "spectrum:midgame/get_azure_dike_charge"
+					criterion: ""
+					id: "2D9841159C90D2DF"
+					type: "advancement"
+				}
+				{
+					id: "487C5B39F3E44994"
+					item: "spectrum:puff_circlet"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "会随时间回复的额外生命"
+			x: 45.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["59A368E69ECC5AA5"]
+			description: [
+				"有时在地下会遇到无法挖穿的遗迹 其中一种遗迹的入口处有蔚蓝力场"
+				"佩戴蔚蓝系列饰品可以通过力场进入遗迹"
+				"穿过二楼的仙域平台到达拉杆解谜"
+				"&l&4站在拉杆正对面两格远的位置将拉杆挖下放在脚下便可以打开机关门&r&r"
+				"所有种类遗迹的藏宝室内有概率开出&5紫水晶/黄水晶/黄玉 母岩,錾金之书&r"
+				"&a这种遗迹必定出一个冬眠的玉藤树种子&r"
+				"同时含有大量的液体水晶 可以用桶接走"
+				"{@pagebreak}"
+			]
+			id: "4261801E12E7D0D5"
+			size: 1.0d
+			tasks: [{
+				id: "64EA8DBEAF1BEF2A"
+				type: "checkmark"
+			}]
+			title: "蔚蓝喷泉遗迹"
+			x: 39.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["4261801E12E7D0D5"]
+			description: ["在基岩遗迹与蔚蓝遗迹都有概率获得"]
+			id: "0ADA64FF94E676BD"
+			size: 1.0d
+			tasks: [{
+				id: "1D417E304EE83FDC"
+				item: "spectrum:hibernating_jade_vine_bulb"
+				type: "item"
+			}]
+			title: "如死"
+			x: 39.0d
+			y: -28.5d
+		}
+		{
+			dependencies: ["4C9C2CA87565F3FC"]
+			description: [
+				"这种究极无敌恐怖的微生物能分解基岩"
+				"采集被侵蚀过的基岩以基岩粉尘"
+				"&m&l&4一定要记得回收 不然等感染整个世界就晚了/惨痛的经历&r"
+			]
+			id: "044B9BF247A51421"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7E5C22B6D787673E"
+					item: "spectrum:bottle_of_ruin"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:midgame/craft_bottle_of_ruin"
+					criterion: ""
+					id: "2F6BE27DDC3BC1DF"
+					type: "advancement"
+				}
+			]
+			title: "我曾经有一个存档"
+			x: 51.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["044B9BF247A51421"]
+			description: ["开采被侵蚀的基岩获得"]
+			id: "51D756D0E9472DED"
+			size: 1.0d
+			tasks: [
+				{
+					id: "54C59E05447AB97A"
+					item: "spectrum:bedrock_dust"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:midgame/break_decayed_bedrock"
+					criterion: ""
+					id: "355C46E5A2CC2FE8"
+					type: "advancement"
+				}
+			]
+			title: "最坚硬的物质的粉末"
+			x: 51.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["044B9BF247A51421"]
+			description: [
+				"如果你不小心让你的微生物感染了大多数方块并且你来不及清理"
+				"请使用这件物品来将你被感染的方块转换为泥土"
+			]
+			id: "65DD635F48693414"
+			size: 1.0d
+			tasks: [{
+				id: "335961C155760CF4"
+				item: "spectrum:bottle_of_decay_away"
+				type: "item"
+			}]
+			title: "一种可能可以补救的方式"
+			x: 45.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["51D756D0E9472DED"]
+			description: [
+				"当然 你可以使用基岩粉末在融合圣坛上制造铠甲，工具与武器"
+				"这些武器拥有着超越原版附魔的力量"
+				"&l&4他们也永远不会损坏！&r&r"
+				"&m（感觉基岩砧不如龙砧）&r"
+			]
+			id: "08EEA07429CBC9E1"
+			rewards: [{
+				id: "71CC3C6607F623B3"
+				item: "spectrum:bedrock_anvil"
+				type: "item"
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "22B3F8A25112A3C0"
+				item: {
+					Count: 1
+					id: "spectrum:bedrock_chestplate"
+					tag: {
+						Enchantments: [{
+							id: "minecraft:protection"
+							lvl: 5s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			title: "把基岩穿在身上！"
+			x: 51.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4261801E12E7D0D5"]
+			description: [
+				"将鎏金之书放在注魔台中央"
+				"需要复制附魔的物品放入任何一个物品基座"
+				"会抽取知识宝石中足够的经验来将物品的附魔复制到中央的鎏金之书上"
+				"&l&4请保证经验足够&r&r"
+			]
+			icon: "spectrum:gilded_book"
+			id: "35E755FABF97D435"
+			rewards: [{
+				id: "345DDEBB0863F7AF"
+				item: "spectrum:gilded_book"
+				type: "item"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "spectrum:midgame/enchant_book"
+				criterion: ""
+				id: "0E5674009FBFD326"
+				type: "advancement"
+			}]
+			title: "复制，粘贴，代价只是亿点点经验"
+			x: 45.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["5437BD96A2DFAAF9"]
+			description: [
+				"宝石护甲是由三种宝石和特殊物品组合而成"
+				"头盔：末影之眼"
+				"胸甲：鹦鹉螺壳"
+				"裤子：幻翼膜"
+				"靴子：恶魂之泪"
+				"（获得相应物品便会解锁对应配方）"
+			]
+			id: "0CBC92CEE19D6A9F"
+			size: 1.0d
+			tasks: [{
+				id: "452348027E45157F"
+				item: {
+					Count: 1
+					id: "spectrum:ferocious_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "宝石晶护甲"
+			x: 13.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4261801E12E7D0D5"]
+			description: [
+				"有种遗迹门口的天花板上会倒吊着两朵孢子花"
+				"查看孢子花颜色&a所对应的染色树苗&r合成&a所需要的宝石粉末&r的量并将其分别放置在门口两侧的祭坛上 门口不可破坏的方块会变为磨制方解石"
+				"有概率在遗迹的箱子发现乱码物品贴图为蕨"
+				"获得后解锁苋菜种子 &4&l（只能通过这种遗迹获得)&r&r"
+				"在田中种植就可以收获苋菜"
+				"收获的苋菜可以通过&5铁砧粉碎&r成苋菜种子"
+				"&a外部左侧实际上为黄绿色孢子花 两份黄水晶粉末一份黄玉粉末&r"
+				"&5外部右侧为紫色孢子花 两份黄玉粉末三份紫水晶粉末一份黄水晶粉末&r"
+				"&9内部右侧为棕色孢子花 一份紫水晶粉末两份黄水晶粉末一份缟玛瑙粉末&r"
+				"&4内部左侧灰色孢子花对应的树苗的宝石粉末为两个镐玛瑙粉末一个月长石粉末"
+				"月长石粉末在后期会获得"
+				"在灰色孢子花后面的箱子中必定获得神秘吊坠盒"
+			]
+			id: "70A2B9C0E3F34468"
+			size: 1.0d
+			tasks: [{
+				id: "6F787B2E0DA53405"
+				type: "checkmark"
+			}]
+			title: "孢子花遗迹"
+			x: 33.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["044B9BF247A51421"]
+			description: [
+				"使用你获得的损毁微生物之瓶来侵蚀基岩以进入这种遗迹"
+				"进入遗迹后往藏宝箱左侧的洞中&b倒入一桶水&r并丢弃一件物品让物品顺着水流踩到压力板以解锁下一道门"
+				"第二间藏宝室内将右侧无线红石染成与&2左边墙内无线红石一样的绿色&r并拉动拉杆以解锁下一道门"
+				"将第二间藏宝室内的无线红石拆下至第三间藏宝室内"
+				"&6染成橙色并激活&r"
+				"回头挖掉过道里的仙域平台"
+				"&b倒入一桶水&r丢入物品触发压力板"
+				"可获得第三间藏宝室内的宝箱"
+				"&4&lTIP:请在第一道门外丢弃的物品消失前出来&r"
+				"&l&4物品消失你会被锁进去&r&r&r"
+			]
+			id: "0928A21A8F26D77A"
+			size: 1.0d
+			tasks: [{
+				id: "1E2C61A7AE82C7E2"
+				type: "checkmark"
+			}]
+			title: "基岩遗迹"
+			x: 57.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["70A2B9C0E3F34468"]
+			description: ["&4&m建议焯水后食用&r&r"]
+			id: "16F5C7157D196C3D"
+			rewards: [{
+				id: "20636EA3D4312D7A"
+				type: "xp"
+				xp: 10
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "344F4FECFD88DE0A"
+				item: "spectrum:amaranth_grains"
+				type: "item"
+			}]
+			title: "最下饭"
+			x: 27.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["14FD05501BE46D4A"]
+			description: [
+				"使用骨粉催生三叶草有极低的概率催生出四叶草"
+				"&6&l哇！欧皇！&r&r"
+			]
+			hide_dependency_lines: false
+			id: "3E75612EEBCFC1F6"
+			size: 1.0d
+			tasks: [{
+				id: "41FFC6D465648C09"
+				item: "spectrum:four_leaf_clover"
+				type: "item"
+			}]
+			title: "好运的象征"
+			x: 21.0d
+			y: -19.5d
+		}
+		{
+			dependencies: [
+				"16F5C7157D196C3D"
+				"3E75612EEBCFC1F6"
+			]
+			description: ["这种物品可以让你的运气变好"]
+			id: "70734F3B53829A1C"
+			size: 1.0d
+			tasks: [{
+				id: "64C0562F72C6FF81"
+				item: "spectrum:lucky_roll"
+				type: "item"
+			}]
+			title: "幸运卷饼"
+			x: 21.0d
+			y: -24.0d
+		}
+		{
+			dependencies: [
+				"2BD383BF2F6899B0"
+				"0ADA64FF94E676BD"
+			]
+			description: [
+				"在左侧物品基座摆上液体水晶桶"
+				"右侧摆上十六份植物能量粉"
+				"中间摆上休眠的玉藤种子"
+			]
+			id: "2CE7EF765100EFFF"
+			size: 1.0d
+			tasks: [{
+				advancement: "spectrum:midgame/plant_jade_vines"
+				criterion: ""
+				id: "59A11F663557C579"
+				type: "advancement"
+			}]
+			title: "打赢复活赛了"
+			x: 51.0d
+			y: -28.5d
+		}
+		{
+			dependencies: ["2CE7EF765100EFFF"]
+			description: [
+				"玉藤的种植："
+				"只能放置在&4木质栅栏&r下方"
+				"在&e月光&r下生长"
+				"在&6日光&r下枯萎"
+				"刚种下为&5不可收获状态&r:破坏后返还种子"
+				"在月光下生长一段时间转换为&5花苞状态&r：右键可获得一定数量的玉藤花瓣"
+				"当玉藤在花苞状态时会在满月的月光下长为&5成熟状态&r：使用空瓶右键获得追月花蜜"
+				"&4&l追月花蜜可以和任何有耐久的物品合成可将此物品完全修复&r&r"
+			]
+			id: "3AB856EA015D820A"
+			rewards: [{
+				id: "5849AF96EC288547"
+				item: "spectrum:moonstruck_nectar"
+				type: "item"
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "236C95E008BED8BB"
+				type: "checkmark"
+			}]
+			title: "玉藤产物"
+			x: 45.0d
+			y: -32.5d
+		}
+		{
+			dependencies: ["438646225DC4D2C1"]
+			description: [
+				"生物头颅可以在灵魂灌注台上合成回忆以制造生物"
+				"对应配方请查询&5《七彩世界》&r或者&6REI&r"
+				"放置于&4炽热水晶&r上时可大幅度加速孵化"
+				"放置于&c岩浆块&r上时可加速孵化"
+				"放置于&b寒霜水晶&r上时停止孵化"
+				"&m&l&4可使用时间之瓶加速&r&r&r"
+			]
+			id: "6CD71B7815DE0BB5"
+			size: 1.0d
+			tasks: [{
+				advancement: "spectrum:midgame/manifest_memory"
+				criterion: ""
+				id: "5EE5E5D3E4C0C2E0"
+				type: "advancement"
+			}]
+			title: "回忆"
+			x: 57.0d
+			y: -33.0d
+		}
+		{
+			dependencies: ["6CD71B7815DE0BB5"]
+			description: [
+				"将牛猪鸡羊的头颅与十六份植物能量粉放入融合圣坛"
+				"倒入一桶午夜溶液"
+				"你创造出了一种可以同时剪羊毛、被染色、挤奶和下蛋的万能生物"
+				"通过苋菜在灵魂灌注台中复活"
+				"通过苋菜繁殖"
+			]
+			id: "02FB3D27EA7D4346"
+			size: 1.0d
+			tasks: [{
+				advancement: "spectrum:midgame/remember_egg_laying_wooly_pig"
+				criterion: ""
+				id: "3913E3A0385E5125"
+				type: "advancement"
+			}]
+			title: "恶趣味的幻想生物---毛猪"
+			x: 52.0d
+			y: -38.0d
+		}
+		{
+			dependencies: ["0928A21A8F26D77A"]
+			description: ["该花瓣仅有概率在基岩遗迹中箱子生成"]
+			id: "7CD5FDA8AA4B1E92"
+			size: 1.0d
+			tasks: [{
+				id: "6D7B6D5F02AFEECF"
+				item: "spectrum:blood_orchid_petal"
+				type: "item"
+			}]
+			title: "鲜血花瓣"
+			x: 57.0d
+			y: -19.5d
+		}
+		{
+			dependencies: [
+				"7CD5FDA8AA4B1E92"
+				"2BD383BF2F6899B0"
+			]
+			description: [
+				"将共振百合放入左侧物品基座"
+				"八份植物能量粉放入中间祭坛"
+				"一份血色花瓣放入右侧物品基座"
+				"便可获得血色百合"
+				"种在地里等待一段时间右键便可从其上收获血色花瓣"
+				"&l&4使用任何方式破坏血色百合只会获得花瓣&r&r"
+			]
+			id: "562F71F0C7A6B628"
+			size: 1.0d
+			tasks: [{
+				id: "0B5EAC98F246A4B5"
+				item: "spectrum:blood_orchid"
+				type: "item"
+			}]
+			title: "血色百合"
+			x: 57.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["579E7CE2C0FC5A73"]
+			description: [
+				"药水配方详情请查询&4《七彩世界》&r"
+				"值得注意的一点是，该仪器使用美人鱼宝石作为动力源"
+			]
+			id: "03E14D794BECE5AE"
+			size: 1.0d
+			tasks: [{
+				id: "1EA66193278F7BE0"
+				item: "spectrum:potion_workshop"
+				type: "item"
+			}]
+			x: 45.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2BD383BF2F6899B0"]
+			description: ["用奇珍猎手砍下生物的头颅"]
+			id: "438646225DC4D2C1"
+			rewards: [{
+				id: "0D7E4C3FC60832F2"
+				item: "spectrum:blazing_crystal"
+				type: "item"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "spectrum:midgame/collect_mob_head_using_treasure_hunter"
+				criterion: ""
+				id: "2F4B54F4968E1166"
+				type: "advancement"
+			}]
+			title: "诺克萨斯断头台！"
+			x: 57.0d
+			y: -28.5d
+		}
+		{
+			dependencies: ["7CD5FDA8AA4B1E92"]
+			description: [
+				"通过血红花瓣在药水工作台内酿出的药剂"
+				"喝得越多，效果越强，并且不会重置药效时长"
+				"击杀生物提供BUFF "
+				"但是如果一段时间不击杀生物则会提供DEBUFF"
+				"&l&4TIP:建议使用药水工作台加入提升时间的佐料而不是提升等级的佐料&r&r"
+			]
+			id: "2D8B62DC7D2E5F95"
+			size: 1.0d
+			tasks: [{
+				id: "684DC12165F7DA80"
+				item: "spectrum:bloodboil_syrup"
+				type: "item"
+			}]
+			title: "&l&4真正的血怒"
+			x: 63.0d
+			y: -15.0d
+		}
+		{
+			dependencies: [
+				"0CBC92CEE19D6A9F"
+				"252FD55A45CB4C25"
+			]
+			description: [
+				"光谱的一部分工具武器或者防具会自带附魔 但是极其脆弱 可以使用祛魔台将其扒下"
+				""
+				"比如自带&5抢夺3&r的抢夺利器 自带&5时运3&r的幸运之镐"
+				""
+				"&l详情—&5祛魔台&r&l章节&r&r"
+			]
+			id: "66700557CAC6E46B"
+			size: 1.0d
+			tasks: [{
+				id: "7A269EB83A51A384"
+				title: "祛魔台"
+				type: "checkmark"
+			}]
+			x: 13.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2D5C6FE6ECF95CF1"]
+			description: [
+				"将颜料放入&4左侧&r即可将颜料转换为墨水储存在其中"
+				"将物品放入&6右侧&r即可将墨水提取到能消耗墨水的物品或者墨水瓶中"
+				"&4（光谱的墨水会遵循渗透原理 必须要设备内墨水含量大于物品内物品含量才会注入墨水）&r"
+			]
+			id: "4F21A2BAF03E8247"
+			size: 1.0d
+			tasks: [{
+				id: "52B77FCD42259575"
+				item: "spectrum:color_picker"
+				type: "item"
+			}]
+			title: "色彩大师"
+			x: 21.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2D5C6FE6ECF95CF1"]
+			description: [
+				"用于加速七彩基座和融合神龛的合成速度  "
+				"七彩基座放置在对应的&5磨制宝石块&r上激活效果 "
+				"融合神龛放置在对应的&5錾制玄武岩/方解石&r上激活效果"
+				"二级加速需要在合成一级后获得&b风暴之石&r解锁"
+				""
+				"&5随着进度的推进 "
+				"&5会解锁更多类似的辅助装置且可以提升到更高等级&r"
+				"&5比如反应催化，转化率提升等&r&r"
+			]
+			id: "348E924C61A98899"
+			size: 1.0d
+			tasks: [{
+				id: "1EA5A94BDAD320C8"
+				item: "spectrum:upgrade_speed"
+				type: "item"
+			}]
+			title: "冲刺！"
+			x: 16.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4F21A2BAF03E8247"]
+			description: [
+				"光谱世界的附属模组"
+				""
+				"合成前置条件为获得&5颜色选取器&r"
+				""
+				"基础的喷气背包消耗&5紫色墨水&r"
+				""
+				"&4&m&l但是合成材料需要流星捏（极度不符合光谱原作的合成配方解锁方式 差评）&r&r&r"
+			]
+			id: "290A2420EC8F1C6F"
+			size: 1.0d
+			tasks: [
+				{
+					id: "68FD649A9F562597"
+					item: "spectrumjetpacks:gemstone_jetpack"
+					type: "item"
+				}
+				{
+					advancement: "spectrumjetpacks:craft_jetpack"
+					criterion: ""
+					id: "5D7B52A7E73683F6"
+					type: "advancement"
+				}
+			]
+			title: "芜湖起飞"
+			x: 21.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["2D5C6FE6ECF95CF1"]
+			description: ["可以观测到月相 以判断制造&1镐玛瑙&r的时机"]
+			id: "1E4CFDA85AE08129"
+			size: 1.0d
+			tasks: [{
+				id: "5BE3B09FE17AEE65"
+				item: "spectrum:crescent_clock"
+				type: "item"
+			}]
+			title: "《月相罗盘》"
+			x: 27.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2B651FBE314731B3"]
+			description: ["&4&m你甚至可以用它合成蜘蛛网 但是那又有什么用呢（&r&r"]
+			id: "460CBFFA391314F1"
+			size: 1.0d
+			tasks: [{
+				id: "71E70FF4D60C4211"
+				item: "spectrum:quitoxic_powder"
+				type: "item"
+			}]
+			x: 39.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["460CBFFA391314F1"]
+			description: [
+				"挖矿时可能用得到这种附魔以销毁大量的废石"
+				"一般用于配合祛魔台获得该附魔的附魔书"
+			]
+			id: "45AC9999DAFB2D50"
+			size: 1.0d
+			tasks: [{
+				id: "4971EDBB8B7FE828"
+				item: {
+					Count: 1
+					id: "spectrum:oblivion_pickaxe"
+					tag: {
+						Damage: 0
+						Enchantments: [{
+							id: "spectrum:voiding"
+							lvl: 1s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			x: 39.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4ADBE3D5B9EA79E0"]
+			description: [
+				"冲刺时起跳按住前进即可走在空中"
+				"&l&4小心摔落伤害 &r&r"
+			]
+			id: "5C881E2749E88F2C"
+			size: 1.0d
+			tasks: [{
+				id: "46FB1B76CB431611"
+				item: "spectrum:cotton_cloud_boots"
+				type: "item"
+			}]
+			title: "棉云靴"
+			x: 27.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["51D756D0E9472DED"]
+			description: [
+				"使用损毁微生物之瓶破开世界最底层的基岩以打开通往&d深邃之域&r的传送门"
+				"初次进入该世界时会处于世界顶层"
+				"这是一个纯粹的洞穴维度"
+				"&l&4该维度较为危险 建议玩家做好准备再进行探索 同时强烈建议玩家备好能夜视的物品"
+				"&4&l重生锚和床都会炸&r&r&r"
+				""
+				"该维度地形类似地狱 "
+				"含有大量的裸露矿物"
+				"在深入一定程度时所有深板岩包括矿物在内都会转化为黑熔渣及其变种"
+				"该维度会生成特有的各种植物以及遗迹"
+			]
+			id: "7F504F30834B7777"
+			size: 1.0d
+			tasks: [{
+				advancement: "spectrum:midgame/open_deeper_down_portal"
+				criterion: ""
+				id: "176539FCD6B892D7"
+				type: "advancement"
+			}]
+			title: "新世界"
+			x: 57.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7F504F30834B7777"]
+			description: ["月长石晶洞生成在该世界的深处"]
+			id: "22BF4E3416BB2364"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6886372884F0D931"
+					item: "spectrum:moonstone_shard"
+					type: "item"
+				}
+				{
+					advancement: "spectrum:lategame/collect_moonstone_shard"
+					criterion: ""
+					id: "00C67D17A2CD7016"
+					type: "advancement"
+				}
+			]
+			title: "深邃之处孕育出了纯白的色彩"
+			x: 63.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7F504F30834B7777"]
+			description: [
+				"深邃之城是该维度的重要大型结构"
+				""
+				"月长石神殿：你可以在其中获得近乎完整的月长石七彩祭坛"
+				""
+				"墓地：这里的所有的记忆同记忆储藏室一样，都是无用的记忆 无法孵化出任何生物"
+				""
+				"记忆储藏室：为有心形图案的房子 在地下室尽头的箱子中会生成一个&dEverpromise Ribbon&r&r"
+				""
+				"蘑菇公园：会生成液体水晶湖和祛毒甘蔗和美人鱼草"
+				"&m&l&4（天堂 简直是天堂 我爱死液体水晶了）&r&r&r"
+				""
+				"居住区：类似集体宿舍 箱子里会生成多功能工具"
+				""
+				"市场：有各式各样的小摊 如果你的运气足够好 甚至能遇到摆放&4&l下界之星&r的小摊"
+				""
+				"植物园：有两种变种 一种是几颗染色树 另一种则是液体水晶喷泉"
+				""
+				"书店：二楼的箱子中必定包含一种&d厨艺手册&r"
+				""
+				"小吃摊：全是吃的"
+				""
+				"种子库：如同主世界的蔚蓝遗迹一样 同时还会有炮塔守卫守护着这里"
+				"上层会生成四个&1炮塔守卫&r"
+				"下层的唱片机里必定刷该维度的主题唱片 "
+				"同时被&4龙骨&r封住的门后面会生成大量的原版种子以及光谱的特殊种子"
+				"除了芦荟会自然生成在黑暗沼泽的沙子上"
+				"其余两种植物自然生成在花园群系中"
+				"在该房间顶部会有一个阁楼 箱子里必定包含四叶草"
+				"龙骨需要大爆炸破坏 可以通过挖地道到该房间下面然后放两节梯子，然后卡基岩的方式进入种子库"
+				"&m&l&4请提前准备好出来的方式，比如和进去一样的方式从种子库的阁楼顶层卡出来&r&r&r"
+			]
+			id: "43082F5C8A1ABE1E"
+			size: 1.0d
+			tasks: [{
+				id: "4F333CD04959F4DC"
+				type: "checkmark"
+			}]
+			title: "深邃之城"
+			x: 57.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["290A2420EC8F1C6F"]
+			description: [
+				"默认&aDELETE&r按键控制喷气背包开关"
+				"操作手感类似&6火箭靴&r"
+				"但是不需要充能冷却"
+				"消耗&5紫色墨水&r"
+				"默认&aINSERT&r按键控制悬停模式"
+				"开启后改为悬浮飞行"
+				"宝石喷气背包最多容纳5000单位的&5紫色墨水&r"
+				"后期获得基岩粉和黑色颜料后解锁&l&0基岩喷气背包&r&r"
+				"&l&0基岩喷气背包&r&r最多容纳10000单位的&5紫色墨水&r"
+				"同时&b升力&r和&b速度&r都优于宝石背包"
+			]
+			id: "3C16F6115FEADC07"
+			size: 1.0d
+			tasks: [{
+				id: "44474D8D5AF3AFBE"
+				title: "喷气背包的使用"
+				type: "checkmark"
+			}]
+			x: 27.0d
+			y: 16.5d
+		}
+		{
+			description: ["炮塔的掉落物"]
+			hide_dependency_lines: true
+			id: "02E8F1D7E76CB70A"
+			size: 1.0d
+			tasks: [{
+				id: "0E36148E90910D1C"
+				item: "spectrum:moonstone_core"
+				type: "item"
+			}]
+			title: "月长石核心"
+			x: 57.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["22BF4E3416BB2364"]
+			description: ["将月长石放入&1缟玛瑙祭坛&r以进行升级"]
+			id: "615B995DCD87119D"
+			size: 1.0d
+			tasks: [
+				{
+					advancement: "spectrum:lategame/craft_moonstone_pedestal"
+					criterion: ""
+					id: "190CEED9A866D9B6"
+					type: "advancement"
+				}
+				{
+					id: "3F182614B088998F"
+					item: "spectrum:pedestal_moonstone"
+					type: "item"
+				}
+			]
+			title: "光彩夺目！"
+			x: 63.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["615B995DCD87119D"]
+			description: [
+				"使用&5《七彩世界》&r投影以搭建祭坛 "
+				"当然你也可以在深邃之城结构中月长石神殿修复不完整的七彩基座"
+			]
+			id: "7DEB5AD816A8E5E2"
+			size: 1.0d
+			tasks: [{
+				advancement: "spectrum:lategame/build_complex_pedestal_structure"
+				criterion: ""
+				id: "4AE95DAD2C6DCC36"
+				type: "advancement"
+			}]
+			title: "群星之力"
+			x: 69.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7DEB5AD816A8E5E2"]
+			description: ["为什么黑色和白色也算灰色捏"]
+			id: "4F87AEB5AA157FB2"
+			rewards: [
+				{
+					id: "5BFF7C45E7403AB0"
+					item: "spectrum:black_sapling"
+					type: "item"
+				}
+				{
+					id: "10652E677E018EDD"
+					item: "spectrum:white_sapling"
+					type: "item"
+				}
+				{
+					id: "5558E97350AE2DED"
+					item: "spectrum:light_gray_sapling"
+					type: "item"
+				}
+				{
+					id: "15DA2218AD678050"
+					item: "spectrum:gray_sapling"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					advancement: "spectrum:lategame/collect_grayscale_pigments"
+					criterion: ""
+					id: "34545D3E4279EB08"
+					type: "advancement"
+				}
+				{
+					id: "7BFD36F37DC8367A"
+					item: "spectrum:black_pigment"
+					type: "item"
+				}
+				{
+					id: "44B1A3D4CDA70BA2"
+					item: "spectrum:white_pigment"
+					type: "item"
+				}
+				{
+					id: "28E5D770FA3F515D"
+					item: "spectrum:light_gray_pigment"
+					type: "item"
+				}
+				{
+					id: "637F679AB306940B"
+					item: "spectrum:gray_pigment"
+					type: "item"
+				}
+			]
+			title: "我说他是灰色他就是灰色"
+			x: 69.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4F87AEB5AA157FB2"]
+			description: [
+				"苍绿矿石自然生成在末地"
+				"挖掘该矿石时有极小概率掉落&b苍绿宝石&r"
+				"获得过一次该宝石即可合成该宝石"
+				"当你持有一定数量这种资源及其衍生物时，"
+				"会减轻玩家的重量"
+				"表现在增加玩家跳跃高度"
+				"下落时会有类似缓降的表现"
+				"会不受控制的浮在液体上"
+				"若是控制好背包中的数量你会悬浮在空中"
+				"&m&l&4如果背包内的该资源超过一定数量"
+				"&m&l&4你会以一种极其抽象的速度原地起飞&r&r&r&r&r&r"
+				"&m&l你可以使用苍绿宝石在七彩基座内制作鞘翅&r&r"
+			]
+			id: "59F90D803BEAEE73"
+			size: 1.0d
+			tasks: [
+				{
+					advancement: "spectrum:lategame/collect_paltaeria"
+					criterion: ""
+					id: "5F1A4BF48391CAAC"
+					type: "advancement"
+				}
+				{
+					id: "396CEA6B9798627A"
+					item: "spectrum:paltaeria_fragments"
+					type: "item"
+				}
+				{
+					id: "3881E8C646517CC3"
+					item: "spectrum:paltaeria_gem"
+					type: "item"
+				}
+			]
+			title: "第三宇宙速度"
+			x: 69.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["59F90D803BEAEE73"]
+			description: [
+				"前往水晶花园以获得&b铋（bi四声）&r"
+				""
+				"这种矿物会以未生长完全的形式在水晶花园的崖壁上"
+				""
+				"同时水晶花园中有&4大量液体水晶池&r"
+				""
+				"以及特殊的植物"
+			]
+			id: "4A7FC00BA1997421"
+			size: 1.0d
+			tasks: [{
+				biome: "spectrum:crystal_gardens"
+				id: "0DD9FDD7B8719476"
+				type: "biome"
+			}]
+			title: "水晶花园"
+			x: 69.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["4A7FC00BA1997421"]
+			description: [
+				"使用精准采集获得任意一种铋芽"
+				""
+				"将&4铋芽种植到铁块上&r待其生长完全变成铋簇"
+				""
+				"如果直接挖掘铋芽会掉落&b铋粒&r"
+				""
+				"&4铋粒可用于后期结晶器的催化&r"
+			]
+			id: "1F84CBFBCF15DE42"
+			size: 1.0d
+			tasks: [
+				{
+					id: "67A1565338CC7E86"
+					item: "spectrum:large_bismuth_bud"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "224DF763A1939DBD"
+					item: "spectrum:small_bismuth_bud"
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "spectrum:lategame/collect_bismuth"
+					criterion: ""
+					id: "22B5A8DD2BF5F04A"
+					type: "advancement"
+				}
+			]
+			title: "培育矿物"
+			x: 69.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["1F84CBFBCF15DE42"]
+			description: [
+				"铋在生长完成后铁块会变为圆石"
+				""
+				"挖掘完整的铋簇以获得&b铋水晶&r"
+			]
+			id: "166D4D4C7FD1B382"
+			size: 1.0d
+			tasks: [{
+				advancement: "spectrum:lategame/collect_bismuth_crystal"
+				criterion: ""
+				id: "393FF6348B66C271"
+				type: "advancement"
+			}]
+			title: "五彩斑斓的青"
+			x: 63.0d
+			y: -19.5d
+		}
+		{
+			dependencies: [
+				"166D4D4C7FD1B382"
+				"609E94B6B71CDD22"
+			]
+			description: [
+				"关于结晶器的使用："
+				""
+				"1.将需要培养的矿物&b丢入&r结晶器"
+				""
+				"2.结晶器壁侧会显示需要的墨水"
+				"请将装着对应墨水的&b墨水瓶右键&r放入结晶器"
+				""
+				"3.在合成表中右键结晶器查看对应矿物的催化剂"
+				"将任意一种&b催化剂右键&r放入结晶器"
+				""
+				""
+				"接下来&4等待一段时间&r对应矿物簇便会长成"
+				""
+				"完全长成矿物簇可以通过精准采集然后铁砧粉碎来获得对应矿物"
+				""
+				"&b也可以通过不带有精准采集的来获得原生矿&r"
+				""
+				"(请培养原生下界合金以解锁&5坚不可摧&r）"
+			]
+			id: "091BEE4E60C230E1"
+			size: 1.0d
+			tasks: [{
+				id: "5BE6C5264FF26F00"
+				item: "spectrum:crystallarieum"
+				type: "item"
+			}]
+			title: "结晶器"
+			x: 63.0d
+			y: -25.5d
+		}
+		{
+			dependencies: ["1F84CBFBCF15DE42"]
+			description: [
+				"这种矿物自然生成在基岩之下的维度中"
+				"请使用&4&l高于下界合金镐&r&r等级的镐进行挖掘"
+			]
+			id: "609E94B6B71CDD22"
+			size: 1.0d
+			tasks: [{
+				id: "0377D60EF195A8AB"
+				item: "spectrum:raw_malachite"
+				type: "item"
+			}]
+			x: 69.0d
+			y: -25.5d
+		}
+		{
+			dependencies: ["091BEE4E60C230E1"]
+			description: [
+				"将孔雀石投入结晶器后进行培养后可以获得孔雀石簇"
+				"挖掘孔雀石簇便会得到精炼孔雀石"
+				""
+				"&a可以使用精炼孔雀石制造一些超强的武器和工具&r"
+			]
+			id: "457DDF0AFAD28396"
+			size: 1.0d
+			tasks: [{
+				id: "51DCC9F4D95B7986"
+				item: "spectrum:refined_malachite"
+				type: "item"
+			}]
+			title: "很久很久之后"
+			x: 63.0d
+			y: -31.5d
+		}
+		{
+			dependencies: ["7F504F30834B7777"]
+			description: [
+				"开采站是该维度的一种小型结构"
+				""
+				"通常生成在该维度Y轴-300上下"
+				""
+				"该遗迹中唯一值得留意的资源是二楼藏宝箱中用来合成&5坚不可摧&r附魔条件之一的&l&4深邃之石碎片"
+				"&r&r"
+				"同时该遗迹的藏宝箱中有一定概率含有强化深板岩"
+			]
+			id: "79B518C69C050630"
+			size: 1.0d
+			tasks: [{
+				id: "49C06A5955EE63AD"
+				item: "spectrum:downstone_fragments"
+				type: "item"
+			}]
+			title: "开采站"
+			x: 57.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["4A7FC00BA1997421"]
+			description: [
+				"在花园中会有大量的共鸣玻璃"
+				""
+				"共鸣玻璃中包裹着大量的共鸣石"
+				""
+				"使用精准采集便可获得共鸣石"
+			]
+			id: "2D1F4B80603894F4"
+			size: 1.0d
+			tasks: [{
+				id: "0CDF8D4E8B2CCF46"
+				item: "spectrum:hummingstone"
+				type: "item"
+			}]
+			title: "天才般的设计"
+			x: 75.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["2D1F4B80603894F4"]
+			description: [
+				"将&9两堆共鸣石&r隔着一段距离放置 "
+				""
+				"然后不断右键其中一堆&9共鸣石&r"
+				""
+				"共鸣石会共振然后破碎并变成&9共鸣碎片&r"
+				""
+				"该物品用于合成&9共鸣之镐&r"
+				""
+				"&4拥有共振代表你可以采集刷怪笼以及各种水晶母岩&r"
+				""
+				"&m（不管看几次这个获得方式我都觉得作者是个天才）&r"
+			]
+			id: "24ACE6B9717B46C8"
+			size: 1.0d
+			tasks: [{
+				id: "2685FD42B0C44897"
+				item: "spectrum:resonance_shard"
+				type: "item"
+			}]
+			title: "共鸣碎片"
+			x: 75.0d
+			y: -19.5d
+		}
+		{
+			dependencies: ["24ACE6B9717B46C8"]
+			description: [
+				"使用&9共鸣之镐&r破坏&5任意水晶母岩&r即可解锁共振附魔书配方"
+				"&4&m当然你也可以直接使用祛魔台&r&r"
+			]
+			id: "39059CE3FDB7C0AF"
+			size: 1.0d
+			tasks: [{
+				id: "3546C264E90A4751"
+				item: {
+					Count: 1
+					id: "spectrum:resonant_pickaxe"
+					tag: {
+						Damage: 0
+						Enchantments: [{
+							id: "spectrum:resonance"
+							lvl: 1s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			title: "共振！"
+			x: 81.0d
+			y: -19.5d
+		}
+		{
+			hide_dependency_lines: true
+			id: "6EE4A3C156EC07BB"
+			size: 1.0d
+			tasks: [{
+				id: "364A48AB708C787B"
+				item: "spectrum:titration_barrel"
+				type: "item"
+			}]
+			title: "酿造系统"
+			x: 63.0d
+			y: 4.5d
+		}
+		{
+			hide_dependency_lines: true
+			id: "0E7767ECE457E2F3"
+			size: 1.0d
+			tasks: [{
+				id: "0D8A33E53FBCAF15"
+				title: "龙骨"
+				type: "checkmark"
+			}]
+			x: 69.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["70A2B9C0E3F34468"]
+			description: [
+				"该物品在后期解锁月长石核心后"
+				"可用于合成&5神秘的指南针吊坠&r"
+				"在&d深邃之域&r中会指向作者留下的彩蛋房间"
+				"该遗迹中的箱子只在取得这一物品的进度后才会解锁"
+				"该箱子中包含&b三级合成加速器，二级转换率提升器，二级反应催化器&r&4（皆为无法合成，只能在该箱子中开到的物品）&r以及大量月长石与缟玛瑙矿石"
+			]
+			id: "48F0AD77B113CDBB"
+			size: 1.0d
+			tasks: [{
+				id: "5C9B690905D992D7"
+				item: "spectrum:mysterious_locket"
+				type: "item"
+			}]
+			title: "神秘的指南针"
+			x: 33.0d
+			y: -28.5d
+		}
+		{
+			dependencies: ["59F90D803BEAEE73"]
+			description: [
+				"自然生成在龙陨之地群系"
+				"种植后右键可以收获&9火药&r"
+				"请使用&5精准采集&r进行采集"
+				"&4&m你也不想被炸的粉身碎骨吧&r&r"
+			]
+			id: "4BCCC7E47C321551"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1EEE821DFE731CFF"
+					item: "spectrum:doombloom_seed"
+					type: "item"
+				}
+				{
+					biome: "spectrum:dragonrot_swamp"
+					id: "3A993C85ECBC5184"
+					type: "biome"
+				}
+			]
+			title: "爆炸花种"
+			x: 75.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["146E544EE5C43363"]
+			description: ["&d&l看起来很吊的样子"]
+			hide: true
+			id: "02749477D72EADED"
+			rewards: [{
+				id: "75DB3D70EE3BEFC7"
+				type: "xp"
+				xp: 10
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "12D300EF6E8257AB"
+				item: {
+					Count: 1
+					id: "spectrum:multitool"
+					tag: {
+						Damage: 0
+						Enchantments: [{
+							id: "minecraft:efficiency"
+							lvl: 1s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			x: 9.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"4EC1ED8D46D5863B"
+				"371AE0856C10BE2C"
+			]
+			dependency_requirement: "one_started"
+			description: [
+				"光谱的一部分物品在你未解锁时会显示为别的方块"
+				"当你看到手拿圆石的末影人时"
+				"击杀他有概率掉落末影辐光"
+				"(可能在前期就已经获得）"
+				"其中使用末影辐光合成的最有用的便是"
+				"与苍绿碎片合成&d末地门拆卸装置&r"
+			]
+			id: "4166905D1B754777"
+			size: 1.0d
+			tasks: [{
+				id: "10A8C72DD1F628AC"
+				item: "spectrum:radiating_ender"
+				type: "item"
+			}]
+			title: "末影人提取物"
+			x: 12.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["371AE0856C10BE2C"]
+			description: ["本章还在修改，排版混乱且部分内容不全，还请见谅"]
+			id: "5E02E1FD044817B1"
+			shape: "hexagon"
+			subtitle: "树是栽了，但不好乘凉啊"
+			tasks: [{
+				id: "71B50CB485BA8E25"
+				type: "checkmark"
+			}]
+			title: "怎么这么疏？"
+			x: 9.5d
+			y: 17.0d
+		}
+	]
+	subtitle: ["Spectrum"]
+	title: "&d色彩与光影无限的探索时光"
+}

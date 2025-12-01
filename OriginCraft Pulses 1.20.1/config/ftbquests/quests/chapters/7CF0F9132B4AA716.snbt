@@ -1,0 +1,41 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7CF0F9132B4AA716"
+	group: "17F27AA84A0F1963"
+	icon: {
+		Count: 1
+		id: "automobility:automobile"
+		tag: {
+			Automobile: {
+				engine: "automobility:iron"
+				frame: "automobility:standard_light_blue"
+				isPrefab: 1b
+				wheels: "automobility:standard"
+			}
+			display: {
+				Name: "{\"translate\":\"prefab.automobility.standard_light_blue\",\"italic\":\"false\"}"
+			}
+		}
+	}
+	id: "7CF0F9132B4AA716"
+	order_index: 9
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["49363334E6795ED7"]
+		description: [
+			"&d作者：GRAINALCOHOL"
+			"&d版本：1.0"
+		]
+		hide: true
+		id: "0E1F1A866C47BBF4"
+		tasks: [{
+			id: "026229D515C2E3C8"
+			title: "NULL"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+	title: "飞车奇匠"
+}

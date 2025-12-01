@@ -1,0 +1,24 @@
+{
+	// attribute functions are able to compute child attributes based on an increment/decrement, or multiplication of a parent attribute.
+	"entries": {
+		"playerex:strength": {
+			"playerex:breaking_speed": {
+				"enabled": true,
+				"behavior": "Add",
+				"value": 0.4
+			},
+			"playerex:melee_crit_damage": {
+				"enabled": true,
+				"behavior": "Add",
+				"value": 0.005
+			}
+		},
+		"playerex:intelligence": {
+			"spell_power:haste": {
+				"enabled": false,
+				"behavior": "Add",
+				"value": 1.0
+			}
+		}
+	}
+}

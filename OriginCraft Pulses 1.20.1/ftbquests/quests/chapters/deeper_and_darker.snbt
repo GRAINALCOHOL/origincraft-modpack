@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "deeper_and_darker"
+	group: "17F27AA84A0F1963"
+	icon: "minecraft:sculk_catalyst"
+	id: "3ECBF3089891C5EC"
+	order_index: 7
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["49363334E6795ED7"]
+		hide: true
+		id: "4920733795C735B7"
+		rewards: [{
+			id: "1A15938EFB48BC59"
+			type: "xp"
+			xp: 50
+		}]
+		shape: "hexagon"
+		size: 3.0d
+		tasks: [{
+			dimension: "spectrum:deeper_down_dimension"
+			icon: "minecraft:sculk_catalyst"
+			id: "2451D597F151F10C"
+			type: "dimension"
+		}]
+		title: "Deeper and Darker"
+		x: 0.0d
+		y: 0.0d
+	}]
+	title: "Deeper and Darker"
+}
